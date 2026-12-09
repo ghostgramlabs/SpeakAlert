@@ -165,6 +165,12 @@ holds most of the delivery rules. In order, it:
    Dismiss.
 6. Schedules the next follow-up check if one is configured.
 
+The full-screen alert (`ReminderAlertActivity`, shown when "Lock-screen full-screen alert" is on
+and Android grants full-screen access) stacks bell, words and buttons in portrait. The bell's
+rings are sized to the space left, so they stay circles. In landscape below 480dp of height it
+uses two panes instead: the words on the left, the buttons on the right, and no bell. Stacked,
+the words were squeezed into a strip that showed only the dateline.
+
 Notification buttons (Done, Snooze, Play, Stop) are handled by `ReminderActionReceiver`.
 When the user deals with a reminder in the app instead, `ReminderAlertNotifications` clears its
 alert: on Done or delete (`onResolved`), on opening it or Home coming to the front (`onSeen`,

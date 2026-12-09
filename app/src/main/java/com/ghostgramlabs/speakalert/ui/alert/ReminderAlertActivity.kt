@@ -33,6 +33,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -80,6 +82,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -379,38 +382,8 @@ private fun ReminderAlertContent(
                     )
             )
 
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .statusBarsPadding()
-                .imePadding()
-        ) {
-            // The alarm face. It takes whatever height the words and buttons do not, so the
-            // screen is never a block of content stranded above an empty half - on a tall phone
-            // the rings simply breathe wider.
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .weight(1f)
-                    .padding(horizontal = 28.dp),
-                contentAlignment = Alignment.Center
-            ) {
-                AlertRings(modifier = Modifier.entering(0))
-                AlertBell(
-                    glow = glow,
-                    isFollowUp = isFollowUp,
-                    modifier = Modifier.entering(0)
-                )
-            }
-
-            Column(
-                modifier = Modifier
-                    .weight(1f, fill = false)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 28.dp)
-                    .padding(bottom = 24.dp),
-                verticalArrangement = Arrangement.Bottom
-            ) {
+        // The reminder's words, shared by both layouts.
+        val details: @Composable ColumnScope.() -> Unit = {
                 // Who and when, in that order, both quiet. The reminder is the headline; this is
                 // the dateline above it.
                 Text(
@@ -482,8 +455,8 @@ private fun ReminderAlertContent(
                     Spacer(modifier = Modifier.height(16.dp))
                     SpeakingIndicator()
                 }
-            }
-
+        }
+        val dock: @Composable (Modifier) -> Unit = { dockModifier ->
             AlertActionDock(
                 canPlayAgain = canPlayAgain,
                 isPlaying = isPlaying,
@@ -496,8 +469,82 @@ private fun ReminderAlertContent(
                 onSnoozeFive = onSnoozeFive,
                 onSnoozeTen = onSnoozeTen,
                 snoozeEnabled = snoozeEnabled,
-                modifier = Modifier.entering(4)
+                modifier = dockModifier
             )
+        }
+
+        val configuration = LocalConfiguration.current
+        if (configuration.screenWidthDp > configuration.screenHeightDp &&
+            configuration.screenHeightDp < SHORT_SCREEN_HEIGHT_DP
+        ) {
+            // Landscape on a phone: too short to stack bell, words and buttons, which left the
+            // reminder's own words scrolled out of sight under its dateline. The words take the
+            // left half and the buttons the right; the bell, which is decoration, is left out.
+            Row(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .statusBarsPadding()
+                    .navigationBarsPadding(),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .verticalScroll(rememberScrollState())
+                        .padding(start = 28.dp, end = 8.dp, top = 16.dp, bottom = 16.dp),
+                    verticalArrangement = Arrangement.Center,
+                    content = details
+                )
+                Box(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .verticalScroll(rememberScrollState()),
+                    contentAlignment = Alignment.Center
+                ) {
+                    dock(Modifier.padding(top = 16.dp).entering(4))
+                }
+            }
+        } else Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .statusBarsPadding()
+                .imePadding()
+        ) {
+            // The alarm face. It takes whatever height the words and buttons do not, so the
+            // screen is never a block of content stranded above an empty half - on a tall phone
+            // the rings simply breathe wider.
+            BoxWithConstraints(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f)
+                    .padding(horizontal = 28.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                // Square, and no larger than the space left, so the rings stay circles.
+                val ringSize = minOf(maxWidth, maxHeight, 300.dp)
+                AlertRings(modifier = Modifier.size(ringSize).entering(0))
+                if (maxHeight >= 96.dp) {
+                    AlertBell(
+                        glow = glow,
+                        isFollowUp = isFollowUp,
+                        modifier = Modifier.entering(0)
+                    )
+                }
+            }
+
+            Column(
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 28.dp)
+                    .padding(bottom = 24.dp),
+                verticalArrangement = Arrangement.Bottom,
+                content = details
+            )
+
+            dock(Modifier.entering(4))
         }
         }
     }
@@ -526,7 +573,7 @@ private fun AlertRings(modifier: Modifier = Modifier) {
         )
     }
 
-    Box(modifier = modifier.size(300.dp), contentAlignment = Alignment.Center) {
+    Box(modifier = modifier, contentAlignment = Alignment.Center) {
         waves.forEach { wave ->
             val progress = wave.value.sanitizeUnitFloat()
             Box(
@@ -808,3 +855,6 @@ private fun SnoozeActionButton(
         )
     }
 }
+
+/** Below this window height (dp) in landscape, the alert puts words and buttons side by side. */
+private const val SHORT_SCREEN_HEIGHT_DP = 480

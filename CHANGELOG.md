@@ -3,6 +3,15 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.57 - 2026-12-09
+
+- The lock-screen alert works in landscape. Turned sideways, it showed only "Text reminder" and
+  the time: the reminder's own words were scrolled out of sight, and the rings around the bell
+  were squashed into ovals. Landscape now puts the words, in large type, beside the buttons.
+  In portrait the rings stay round on short screens too.
+- 2.0.56 never reached Google Play, so this is the release that brings it (and 2.0.54 and
+  2.0.55) to Play users.
+
 ## 2.0.56 - 2026-12-09
 
 - The time picker can show scroll wheels for hour, minute and AM/PM instead of the clock dial,

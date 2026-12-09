@@ -1,0 +1,102 @@
+<en-US>
+• New: pick the time with scroll wheels instead of the clock, easier if its numbers are hard to tap. Switch in the time picker or in Settings
+• Turning the phone sideways no longer closes date and time pickers, and the lock-screen alert shows your reminder
+• Fixed: deleted or dismissed reminders coming back in Missed and Done, with repeated "missed" notifications
+• The New reminder tour now highlights each step clearly on every screen
+</en-US>
+<ar>
+• جديد: اختر الوقت بعجلات التمرير بدل الساعة، وهو أسهل إذا كان النقر على أرقامها صعبًا. بدّل من أداة اختيار الوقت أو من الإعدادات
+• تدوير الهاتف بالعرض لم يعد يغلق أدوات اختيار التاريخ والوقت، وتنبيه شاشة القفل يعرض تذكيرك
+• إصلاح: عودة التذكيرات المحذوفة أو المتجاهَلة إلى «الفائتة» و«المنجزة» مع تكرار إشعارات «فائت»
+• جولة «تذكير جديد» تُبرز الآن كل خطوة بوضوح على كل الشاشات
+</ar>
+<bn-BD>
+• নতুন: ঘড়ির বদলে স্ক্রল চাকায় সময় বাছুন, সংখ্যায় ট্যাপ করা কঠিন হলে সহজ। সময় বাছাই থেকে বা সেটিংসে বদলান
+• ফোন আড়াআড়ি ঘোরালে তারিখ ও সময় বাছাই আর বন্ধ হয় না, লক স্ক্রিন অ্যালার্টে রিমাইন্ডার দেখা যায়
+• ঠিক করা হয়েছে: মুছে ফেলা বা বাতিল করা রিমাইন্ডার বারবার “মিস হয়েছে” নোটিফিকেশনসহ “মিস হওয়া” ও “সম্পন্ন” তালিকায় ফিরে আসত
+• “নতুন রিমাইন্ডার” ট্যুর এখন প্রতিটি ধাপ সব স্ক্রিনে স্পষ্টভাবে দেখায়
+</bn-BD>
+<de-DE>
+• Neu: Uhrzeit mit Scrollrädern statt mit der Uhr wählen – einfacher, wenn die Zahlen schwer zu treffen sind. Umschaltbar in der Auswahl oder den Einstellungen
+• Im Querformat bleibt die Datums- und Zeitauswahl offen; der Sperrbildschirm zeigt die Erinnerung
+• Behoben: Gelöschte oder verworfene Erinnerungen kamen unter „Verpasst“ und „Erledigt“ zurück, mit wiederholten „Verpasst“-Benachrichtigungen
+• Die Tour für neue Erinnerungen hebt jetzt jeden Schritt auf jedem Bildschirm deutlich hervor
+</de-DE>
+<el-GR>
+• Νέο: επιλέξτε ώρα με τροχούς κύλισης αντί για το ρολόι, πιο εύκολο αν οι αριθμοί πατιούνται δύσκολα. Αλλαγή στην επιλογή ώρας ή στις Ρυθμίσεις
+• Σε οριζόντια θέση η επιλογή ημερομηνίας/ώρας μένει ανοιχτή και η ειδοποίηση κλειδώματος δείχνει την υπενθύμιση
+• Διόρθωση: διαγραμμένες ή απορριφθείσες υπενθυμίσεις επέστρεφαν στις «Χαμένες» και «Ολοκληρωμένες» με επαναλαμβανόμενες ειδοποιήσεις
+• Η περιήγηση «Νέα υπενθύμιση» επισημαίνει πλέον καθαρά κάθε βήμα σε κάθε οθόνη
+</el-GR>
+<es-ES>
+• Nuevo: elige la hora con ruedas en lugar del reloj, más fácil si cuesta tocar sus números. Cámbialo en el selector de hora o en Ajustes
+• Al girar el teléfono, los selectores siguen abiertos y la alerta de bloqueo muestra el recordatorio
+• Corregido: los recordatorios eliminados o descartados volvían a Perdidos y Hechos, con avisos de “perdido” repetidos
+• El recorrido de Nuevo recordatorio ahora resalta bien cada paso en cualquier pantalla
+</es-ES>
+<fr-FR>
+• Nouveau : l’heure se choisit aussi avec des roues, plus simple si les chiffres de l’horloge sont durs à toucher. Dans le sélecteur ou les Paramètres
+• En paysage, les sélecteurs restent ouverts et l’alerte verrouillée affiche le rappel
+• Corrigé : les rappels supprimés ou ignorés revenaient dans Manqués et Terminés, avec des notifications « manqué » répétées
+• La visite guidée « Nouveau rappel » met désormais bien en évidence chaque étape sur tous les écrans
+</fr-FR>
+<hi-IN>
+• नया: घड़ी की जगह स्क्रॉल व्हील से समय चुनें, अंकों पर टैप करना मुश्किल हो तो आसान। समय चुनते समय या सेटिंग में बदलें
+• फ़ोन आड़ा करने पर तारीख/समय चुनने की विंडो बंद नहीं होती, और लॉक-स्क्रीन अलर्ट रिमाइंडर दिखाता है
+• ठीक किया: हटाए या खारिज किए गए रिमाइंडर बार-बार “छूटा” सूचना के साथ “छूटे” और “पूर्ण” में लौट आते थे
+• “नया रिमाइंडर” टूर अब हर स्क्रीन पर हर चरण को साफ़ दिखाता है
+</hi-IN>
+<id>
+• Baru: pilih waktu dengan roda gulir, bukan jam, lebih mudah jika angkanya sulit diketuk. Ganti di pemilih waktu atau di Setelan
+• Memutar ponsel tidak lagi menutup pemilih tanggal dan waktu, dan peringatan layar kunci menampilkan pengingat
+• Diperbaiki: pengingat yang dihapus atau ditutup muncul lagi di Terlewat dan Selesai, dengan notifikasi “terlewat” berulang
+• Tur Pengingat baru kini menyorot setiap langkah dengan jelas di semua layar
+</id>
+<ja-JP>
+• 新機能：時計の代わりにスクロールで時刻を選べます。数字が押しにくい場合に便利です。時刻の選択画面または設定で切り替えられます
+• 横向きにしても日付・時刻の選択画面が閉じず、ロック画面のアラートにリマインダーが表示されます
+• 修正：削除・解除したリマインダーが「見逃し」と「完了」に戻り、見逃し通知が繰り返される問題
+• 「新しいリマインダー」のツアーが、どの画面でも各手順をはっきり示すように
+</ja-JP>
+<ml-IN>
+• പുതിയത്: ക്ലോക്കിനു പകരം സ്ക്രോൾ വീലുകളിൽ സമയം തിരഞ്ഞെടുക്കാം, അക്കങ്ങളിൽ ടാപ്പ് ചെയ്യാൻ ബുദ്ധിമുട്ടെങ്കിൽ എളുപ്പം. സമയം തിരഞ്ഞെടുക്കുമ്പോഴോ ക്രമീകരണങ്ങളിലോ മാറ്റാം
+• ഫോൺ ചെരിച്ചാലും തീയതി/സമയ തിരഞ്ഞെടുക്കൽ അടയില്ല, ലോക്ക് സ്ക്രീൻ അലേർട്ടിൽ ഓർമ്മപ്പെടുത്തൽ കാണാം
+• പരിഹരിച്ചു: ഇല്ലാതാക്കിയതോ ഒഴിവാക്കിയതോ ആയ റിമൈൻഡറുകൾ ആവർത്തിച്ചുള്ള അറിയിപ്പുകളോടെ “നഷ്‌ടമായവ”, “പൂർത്തിയായവ” എന്നിവയിൽ തിരിച്ചുവന്നിരുന്നു
+• “പുതിയ റിമൈൻഡർ” ടൂർ ഇപ്പോൾ ഓരോ ഘട്ടവും എല്ലാ സ്ക്രീനിലും വ്യക്തമായി കാണിക്കുന്നു
+</ml-IN>
+<pt-BR>
+• Novo: escolha o horário com rodas em vez do relógio, mais fácil se for difícil tocar nos números. Troque no seletor de horário ou nas Configurações
+• Ao girar o celular, os seletores continuam abertos e o alerta de bloqueio mostra o lembrete
+• Corrigido: lembretes excluídos ou dispensados voltavam em Perdidos e Concluídos, com avisos de “perdido” repetidos
+• O tour de Novo lembrete agora destaca cada etapa com clareza em qualquer tela
+</pt-BR>
+<ru-RU>
+• Новое: время можно выбрать прокруткой вместо циферблата — удобнее, если по цифрам трудно попасть. Переключается в окне выбора времени или в настройках
+• При повороте телефона выбор даты и времени не закрывается, а оповещение блокировки показывает напоминание
+• Исправлено: удалённые или закрытые напоминания возвращались в «Пропущенные» и «Выполненные» с повторными уведомлениями
+• Обучающий тур «Новое напоминание» теперь чётко выделяет каждый шаг на любом экране
+</ru-RU>
+<ta-IN>
+• புதியது: கடிகாரத்துக்குப் பதிலாக உருள் சக்கரங்களில் நேரத்தைத் தேர்வு செய்யலாம், எண்களைத் தொடுவது கடினமானால் எளிது. நேரத் தேர்விலோ அமைப்புகளிலோ மாற்றலாம்
+• தொலைபேசியைத் திருப்பினாலும் தேதி/நேரத் தேர்வு மூடாது; பூட்டுத் திரை எச்சரிக்கை நினைவூட்டலைக் காட்டும்
+• சரிசெய்யப்பட்டது: நீக்கிய அல்லது நிராகரித்த நினைவூட்டல்கள் திரும்பத் திரும்ப அறிவிப்புடன் “தவறியவை”, “முடிந்தவை” பட்டியல்களில் வந்தன
+• “புதிய நினைவூட்டல்” வழிகாட்டி இப்போது ஒவ்வொரு படியையும் எல்லா திரைகளிலும் தெளிவாகக் காட்டுகிறது
+</ta-IN>
+<te-IN>
+• కొత్తది: గడియారానికి బదులుగా స్క్రోల్ చక్రాలతో సమయం ఎంచుకోండి, అంకెలు తాకడం కష్టమైతే సులభం. సమయం ఎంపికలో లేదా సెట్టింగ్‌లలో మార్చండి
+• ఫోన్ అడ్డంగా తిప్పినా తేదీ/సమయం ఎంపిక మూసుకోదు, లాక్ స్క్రీన్ హెచ్చరికలో రిమైండర్ కనిపిస్తుంది
+• సరిచేశాం: తొలగించిన లేదా తీసివేసిన రిమైండర్‌లు పదే పదే నోటిఫికేషన్‌లతో “మిస్ అయినవి”, “పూర్తయినవి”లో తిరిగి వచ్చేవి
+• “కొత్త రిమైండర్” టూర్ ఇప్పుడు ప్రతి దశను అన్ని స్క్రీన్‌లలో స్పష్టంగా చూపిస్తుంది
+</te-IN>
+<tr-TR>
+• Yeni: Saati kadran yerine kaydırma tekerlekleriyle seçin; rakamlara dokunmak zorsa daha kolay. Saat seçicide veya Ayarlar’da değiştirin
+• Telefonu yan çevirince tarih ve saat seçiciler kapanmaz, kilit ekranı uyarısı hatırlatıcıyı gösterir
+• Düzeltildi: silinen veya kapatılan hatırlatıcılar tekrarlanan “kaçırıldı” bildirimleriyle Kaçırılan ve Tamamlanan sekmelerine geri geliyordu
+• Yeni hatırlatıcı turu artık her adımı her ekranda net biçimde vurguluyor
+</tr-TR>
+<vi>
+• Mới: chọn giờ bằng bánh xe cuộn thay cho đồng hồ, dễ hơn nếu khó chạm đúng số. Đổi trong phần chọn giờ hoặc trong Cài đặt
+• Xoay ngang điện thoại không còn đóng phần chọn ngày giờ, và cảnh báo màn hình khóa hiển thị lời nhắc
+• Đã sửa: lời nhắc đã xoá hoặc bỏ qua quay lại trong Bỏ lỡ và Đã xong, kèm thông báo “bị lỡ” lặp lại
+• Hướng dẫn Lời nhắc mới giờ làm nổi bật rõ từng bước trên mọi màn hình
+</vi>
