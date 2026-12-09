@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">Jede Uhrzeit als 17:30 statt 5:30 PM anzeigen.</string>
     <string name="set_week_start">Woche beginnt am</string>
     <string name="set_week_start_desc">Der erste Wochentag in der Datumsauswahl. Bei einem gewählten Tag wird die Datumsauswahl des Telefons verwendet.</string>
+    <string name="set_time_picker">Uhrzeitauswahl</string>
+    <string name="set_time_picker_desc">So wählst du eine Uhrzeit. Scrollräder sind einfacher, wenn die Zahlen der Uhr schwer zu treffen sind. Du kannst auch in der Auswahl selbst wechseln.</string>
+    <string name="set_time_picker_clock">Uhr</string>
+    <string name="set_time_picker_wheels">Scrollräder</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Einmalige Erinnerung</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">Schnellauswahl Uhrzeit</string>
     <string name="dtp_pick_date">Genaues Datum wählen</string>
     <string name="dtp_pick_time">Genaue Uhrzeit wählen</string>
+    <string name="dtp_switch_to_wheel">Stattdessen Scrollräder verwenden</string>
+    <string name="dtp_switch_to_clock">Stattdessen die Uhr verwenden</string>
+    <string name="dtp_am_pm">Vormittag oder Nachmittag</string>
     <string name="dtp_next_week">Nächste Woche</string>
     <string name="dtp_plus_10">+10 Min.</string>
     <string name="dtp_plus_30">+30 Min.</string>

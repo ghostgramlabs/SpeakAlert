@@ -629,6 +629,10 @@
     <string name="settings_24_hour_time_desc">सभी समय 5:30 PM के बजाय 17:30 के रूप में दिखाएँ।</string>
     <string name="set_week_start">सप्ताह की शुरुआत</string>
     <string name="set_week_start_desc">तारीख चुनने वाले कैलेंडर में सप्ताह का पहला दिन। कोई दिन चुनने पर आपके फ़ोन का अपना तारीख पिकर इस्तेमाल होता है।</string>
+    <string name="set_time_picker">समय चुनने का तरीका</string>
+    <string name="set_time_picker_desc">समय कैसे चुनें। घड़ी के अंक दबाना मुश्किल हो तो स्क्रॉल व्हील आसान है। चुनते समय भी बदल सकते हैं।</string>
+    <string name="set_time_picker_clock">घड़ी</string>
+    <string name="set_time_picker_wheels">स्क्रॉल व्हील</string>
 
     <!-- रिमाइंडर कार्ड और क्रियाएँ -->
     <string name="card_recur_onetime">एक बार का रिमाइंडर</string>
@@ -711,6 +715,9 @@
     <string name="dtp_quick_time">त्वरित समय</string>
     <string name="dtp_pick_date">सटीक दिनांक चुनें</string>
     <string name="dtp_pick_time">सटीक समय चुनें</string>
+    <string name="dtp_switch_to_wheel">स्क्रॉल व्हील का उपयोग करें</string>
+    <string name="dtp_switch_to_clock">घड़ी का उपयोग करें</string>
+    <string name="dtp_am_pm">AM या PM</string>
     <string name="dtp_next_week">अगला सप्ताह</string>
     <string name="dtp_plus_10">+10 मिनट</string>
     <string name="dtp_plus_30">+30 मिनट</string>

@@ -656,6 +656,10 @@
     <string name="settings_24_hour_time_desc">Показывать время как 17:30 вместо 5:30 PM.</string>
     <string name="set_week_start">Неделя начинается с</string>
     <string name="set_week_start_desc">Первый день недели в выборе даты. Если выбрать день, используется системный выбор даты телефона.</string>
+    <string name="set_time_picker">Выбор времени</string>
+    <string name="set_time_picker_desc">Как выбирать время. Прокрутка удобнее, если трудно попасть по цифрам циферблата. Переключиться можно и в самом окне выбора.</string>
+    <string name="set_time_picker_clock">Циферблат</string>
+    <string name="set_time_picker_wheels">Прокрутка</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Разовое напоминание</string>
@@ -738,6 +742,9 @@
     <string name="dtp_quick_time">Быстрый выбор времени</string>
     <string name="dtp_pick_date">Выбрать точную дату</string>
     <string name="dtp_pick_time">Выбрать точное время</string>
+    <string name="dtp_switch_to_wheel">Выбрать прокруткой</string>
+    <string name="dtp_switch_to_clock">Выбрать на циферблате</string>
+    <string name="dtp_am_pm">До или после полудня</string>
     <string name="dtp_next_week">Через неделю</string>
     <string name="dtp_plus_10">+10 мин</string>
     <string name="dtp_plus_30">+30 мин</string>

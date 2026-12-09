@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">Her saati 5:30 PM yerine 17:30 olarak gösterir.</string>
     <string name="set_week_start">Haftanın ilk günü</string>
     <string name="set_week_start_desc">Tarih seçicide haftanın ilk günü. Bir gün seçildiğinde telefonun kendi tarih seçicisi kullanılır.</string>
+    <string name="set_time_picker">Saat seçici</string>
+    <string name="set_time_picker_desc">Saati nasıl seçeceğiniz. Saat kadranındaki sayılara dokunmak zorsa kaydırma tekerlekleri daha kolaydır. Seçicinin içinden de geçiş yapabilirsiniz.</string>
+    <string name="set_time_picker_clock">Saat kadranı</string>
+    <string name="set_time_picker_wheels">Tekerlekler</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Tek seferlik hatırlatıcı</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">Hızlı saat</string>
     <string name="dtp_pick_date">Tam tarihi seç</string>
     <string name="dtp_pick_time">Tam saati seç</string>
+    <string name="dtp_switch_to_wheel">Kaydırma tekerleklerini kullan</string>
+    <string name="dtp_switch_to_clock">Saat kadranını kullan</string>
+    <string name="dtp_am_pm">ÖÖ veya ÖS</string>
     <string name="dtp_next_week">Gelecek hafta</string>
     <string name="dtp_plus_10">+10 dk</string>
     <string name="dtp_plus_30">+30 dk</string>

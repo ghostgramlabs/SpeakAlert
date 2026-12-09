@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">எல்லா நேரங்களையும் 5:30 PM க்குப் பதிலாக 17:30 எனக் காட்டு.</string>
     <string name="set_week_start">வாரம் தொடங்கும் நாள்</string>
     <string name="set_week_start_desc">தேதி தேர்வில் வாரத்தின் முதல் நாள். ஒரு நாளைத் தேர்ந்தெடுத்தால் உங்கள் போனின் சொந்த தேதி தேர்வி பயன்படும்.</string>
+    <string name="set_time_picker">நேரத் தேர்வு</string>
+    <string name="set_time_picker_desc">நேரத்தை எப்படித் தேர்வு செய்வது. கடிகார எண்களைத் தொடுவது கடினமாக இருந்தால் உருள் சக்கரங்கள் எளிது. தேர்வுக்குள்ளேயும் மாற்றலாம்.</string>
+    <string name="set_time_picker_clock">கடிகாரம்</string>
+    <string name="set_time_picker_wheels">உருள் சக்கரம்</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">ஒருமுறை நினைவூட்டல்</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">விரைவு நேரம்</string>
     <string name="dtp_pick_date">துல்லியமான தேதியைத் தேர்ந்தெடு</string>
     <string name="dtp_pick_time">துல்லியமான நேரத்தைத் தேர்ந்தெடு</string>
+    <string name="dtp_switch_to_wheel">உருள் சக்கரங்களைப் பயன்படுத்து</string>
+    <string name="dtp_switch_to_clock">கடிகாரத்தைப் பயன்படுத்து</string>
+    <string name="dtp_am_pm">AM அல்லது PM</string>
     <string name="dtp_next_week">அடுத்த வாரம்</string>
     <string name="dtp_plus_10">+10 நிமி</string>
     <string name="dtp_plus_30">+30 நிமி</string>

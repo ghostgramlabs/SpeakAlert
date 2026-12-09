@@ -646,6 +646,10 @@
     <string name="settings_24_hour_time_desc">Afficher chaque heure sous la forme 17:30 au lieu de 5:30 PM.</string>
     <string name="set_week_start">La semaine commence le</string>
     <string name="set_week_start_desc">Le premier jour de la semaine dans le sélecteur de date. Avec un jour choisi, c’est le sélecteur de date du téléphone qui est utilisé.</string>
+    <string name="set_time_picker">Sélecteur d’heure</string>
+    <string name="set_time_picker_desc">Comment choisir l’heure. Les roues sont plus simples si les chiffres de l’horloge sont difficiles à toucher. Vous pouvez aussi changer dans le sélecteur.</string>
+    <string name="set_time_picker_clock">Horloge</string>
+    <string name="set_time_picker_wheels">Roues</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Rappel ponctuel</string>
@@ -728,6 +732,9 @@
     <string name="dtp_quick_time">Heure rapide</string>
     <string name="dtp_pick_date">Choisir la date exacte</string>
     <string name="dtp_pick_time">Choisir l’heure exacte</string>
+    <string name="dtp_switch_to_wheel">Utiliser les roues de défilement</string>
+    <string name="dtp_switch_to_clock">Utiliser l’horloge</string>
+    <string name="dtp_am_pm">Matin ou après-midi</string>
     <string name="dtp_next_week">Semaine prochaine</string>
     <string name="dtp_plus_10">+10 min</string>
     <string name="dtp_plus_30">+30 min</string>

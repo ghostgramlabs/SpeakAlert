@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">ప్రతి సమయాన్ని 5:30 PMకి బదులు 17:30గా చూపు.</string>
     <string name="set_week_start">వారం మొదలయ్యే రోజు</string>
     <string name="set_week_start_desc">తేదీ ఎంపికలో వారంలో మొదటి రోజు. ఒక రోజును ఎంచుకుంటే మీ ఫోన్ సొంత తేదీ పికర్ వాడబడుతుంది.</string>
+    <string name="set_time_picker">సమయం ఎంపిక</string>
+    <string name="set_time_picker_desc">సమయాన్ని ఎలా ఎంచుకోవాలి. గడియారంలో అంకెలు నొక్కడం కష్టమైతే స్క్రోల్ చక్రాలు సులభం. ఎంపికలోనే మార్చుకోవచ్చు.</string>
+    <string name="set_time_picker_clock">గడియారం</string>
+    <string name="set_time_picker_wheels">స్క్రోల్ చక్రాలు</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">ఒక్కసారి రిమైండర్</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">త్వరిత సమయం</string>
     <string name="dtp_pick_date">ఖచ్చితమైన తేదీ ఎంచుకోండి</string>
     <string name="dtp_pick_time">ఖచ్చితమైన సమయం ఎంచుకోండి</string>
+    <string name="dtp_switch_to_wheel">స్క్రోల్ చక్రాలు ఉపయోగించండి</string>
+    <string name="dtp_switch_to_clock">గడియారం ఉపయోగించండి</string>
+    <string name="dtp_am_pm">AM లేదా PM</string>
     <string name="dtp_next_week">వచ్చే వారం</string>
     <string name="dtp_plus_10">+10 నిమి</string>
     <string name="dtp_plus_30">+30 నిమి</string>

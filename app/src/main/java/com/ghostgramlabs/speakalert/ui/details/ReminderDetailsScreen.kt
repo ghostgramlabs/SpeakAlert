@@ -220,9 +220,9 @@ fun ReminderDetailsScreen(
     
     // Reschedule Pickers
     var showRescheduleConfirmation by remember { mutableStateOf(false) }
-    var pendingRescheduleTime by remember { mutableStateOf<Long?>(null) }
-    var showRescheduleDatePicker by remember { mutableStateOf(false) }
-    var showRescheduleTimePicker by remember { mutableStateOf(false) }
+    var pendingRescheduleTime by rememberSaveable { mutableStateOf<Long?>(null) }
+    var showRescheduleDatePicker by rememberSaveable { mutableStateOf(false) }
+    var showRescheduleTimePicker by rememberSaveable { mutableStateOf(false) }
     val scheduleSummary = remember(item.nextTriggerAt) { DateUtils.formatDateTime(item.nextTriggerAt) }
     val recurrenceSummary = com.ghostgramlabs.speakalert.ui.util.localizedRecurrenceSummary(
         item.recurrenceType,
@@ -488,8 +488,8 @@ fun ReminderDetailsScreen(
                 // repeat options, Date and Time open their pickers and apply straight away. The
                 // end rule and missed handling belong to the repeat options, so they are shown
                 // here but edited through Repeat.
-                var showInlineDatePicker by remember { mutableStateOf(false) }
-                var showInlineTimePicker by remember { mutableStateOf(false) }
+                var showInlineDatePicker by rememberSaveable { mutableStateOf(false) }
+                var showInlineTimePicker by rememberSaveable { mutableStateOf(false) }
                 val openRecurrence = { showRecurrenceSheet = true }
 
                 SectionCard(title = stringResource(R.string.ae_section_schedule)) {

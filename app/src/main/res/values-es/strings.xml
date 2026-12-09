@@ -633,6 +633,10 @@
     <string name="settings_24_hour_time_desc">Muestra todas las horas como 17:30 en lugar de 5:30 p. m.</string>
     <string name="set_week_start">La semana empieza el</string>
     <string name="set_week_start_desc">El primer día de la semana en el selector de fecha. Si eliges un día, se usa el selector de fecha de tu teléfono.</string>
+    <string name="set_time_picker">Selector de hora</string>
+    <string name="set_time_picker_desc">Cómo eliges la hora. Las ruedas son más fáciles si cuesta tocar los números del reloj. También puedes cambiar dentro del selector.</string>
+    <string name="set_time_picker_clock">Reloj</string>
+    <string name="set_time_picker_wheels">Ruedas</string>
 
     <!-- Tarjeta de recordatorio y acciones -->
     <string name="card_recur_onetime">Recordatorio único</string>
@@ -715,6 +719,9 @@
     <string name="dtp_quick_time">Hora rápida</string>
     <string name="dtp_pick_date">Elegir fecha exacta</string>
     <string name="dtp_pick_time">Elegir hora exacta</string>
+    <string name="dtp_switch_to_wheel">Usar ruedas de desplazamiento</string>
+    <string name="dtp_switch_to_clock">Usar el reloj</string>
+    <string name="dtp_am_pm">a. m. o p. m.</string>
     <string name="dtp_next_week">Próxima semana</string>
     <string name="dtp_plus_10">+10 min</string>
     <string name="dtp_plus_30">+30 min</string>

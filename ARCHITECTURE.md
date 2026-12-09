@@ -82,6 +82,29 @@ and the lock-screen alert that hide Snooze are built synchronously. "Week starts
 (`WeekStartPreferences`) is stored the same way; a chosen day makes `shouldUseSystemDatePicker`
 pick the platform date dialog, the only one whose first weekday can be set.
 
+Every in-app time picker goes through `AppTimePickerDialog`. A full-width button under the picker
+switches between the clock dial (`TimePicker`) and scroll wheels (`WheelTimePicker`), because the
+dial's numbers sit close together and are easy to mis-tap. The choice is kept in
+SharedPreferences (`TimeEntryPreferences`) and is also the "Time picker" option in Settings >
+Language & appearance, so "Reset settings to defaults" returns it to the clock. Where the window
+is too short for the dial only the wheels show (three rows), with no switch. Material's
+`TimeInput` text fields are deliberately not used: in material3 1.1 a tap does not select a filled
+field, Backspace jumps fields and out-of-range digits are silently dropped. `WheelTimePicker` is a
+snapping `LazyColumn` per wheel (hour and minute loop) using the locale's digits (`NumberFormat`)
+and AM/PM words (`DateFormatSymbols`), with AM/PM first where the locale's pattern starts with it
+(Japanese, Korean, Chinese); each wheel is one TalkBack-adjustable control. Locales with
+non-Latin digits use the platform clock dialog (`shouldUseSystemDateTimePickers`), whose dial can
+show those digits; with wheels chosen, `SystemTimePickerDialog` shows `AppTimePickerDialog` in
+wheels-only mode instead, and its button switches back to the platform clock.
+
+The dialog's saved `hour`/`minute` are the only source of truth. The dial's `TimePickerState` is
+rebuilt from them whenever the dial appears and copies each change back, so a time survives a
+rotation that swaps dial for wheels (portrait to landscape). The dialog is capped at 560dp wide:
+uncapped, the full-width wheel band makes the window as wide as the display, and in landscape on
+a phone with a camera hole Android shifts that window sideways, off the screen edge. The flags
+that open date and time pickers use `rememberSaveable`, so an open picker survives rotation.
+Home's reschedule chain is the exception: it holds a `ReminderEntity`, which cannot be saved.
+
 "Reset settings to defaults" (Settings, Backup & restore) calls
 `SettingsRepository.resetToDefaults()`, which removes the keys in `USER_SETTING_KEYS` so every
 flow falls back to its declared default, then resets the SharedPreferences settings above and,

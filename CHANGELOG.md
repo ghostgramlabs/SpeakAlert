@@ -3,6 +3,26 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.56 - 2026-12-09
+
+- The time picker can show scroll wheels for hour, minute and AM/PM instead of the clock dial,
+  whose numbers sit close together and made it easy to pick the wrong time (suggested by a user).
+  A large "Use scroll wheels instead" / "Use the clock instead" button in the picker switches
+  between them, and Settings > Language & appearance > Time picker sets the same choice. It is
+  remembered until changed. The wheels snap to exact values, show each language's own digits and
+  AM/PM words (Arabic, Bengali, Japanese and so on), and follow the 24-hour setting. Short screens
+  such as landscape show the wheels instead of Material's typed fields, which could ignore digits
+  or silently turn minute 60 into 0.
+- Turning the phone no longer closes an open date or time picker. Before, every picker except
+  Home's reschedule closed on rotation and the time being chosen was lost. Now the picker stays
+  open with that time, and a time set on the clock carries over to the wheels shown in landscape
+  and back.
+- The time picker no longer runs off the edge of the screen in landscape on phones with a camera
+  hole (seen on Android 16). It is capped at the standard dialog width and stays centred.
+- The What's new sheet introduces the scroll wheels. Play users are still on 2.0.53, so it
+  keeps the "Deleted reminders stay gone" card, and the release notes still list the 2.0.54 and
+  2.0.55 changes.
+
 ## 2.0.55 - 2026-12-08
 
 - The New reminder tour highlights each step properly. "Choose when" ran under the navigation

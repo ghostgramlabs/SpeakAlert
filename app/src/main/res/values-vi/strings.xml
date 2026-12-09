@@ -640,6 +640,10 @@
     <string name="settings_24_hour_time_desc">Hiển thị giờ dạng 17:30 thay vì 5:30 PM.</string>
     <string name="set_week_start">Tuần bắt đầu vào</string>
     <string name="set_week_start_desc">Ngày đầu tuần trong bộ chọn ngày. Khi chọn một ngày, ứng dụng dùng bộ chọn ngày của điện thoại.</string>
+    <string name="set_time_picker">Cách chọn giờ</string>
+    <string name="set_time_picker_desc">Cách bạn chọn giờ. Bánh xe cuộn dễ hơn nếu khó chạm vào số trên đồng hồ. Bạn cũng có thể chuyển ngay trong lúc chọn.</string>
+    <string name="set_time_picker_clock">Đồng hồ</string>
+    <string name="set_time_picker_wheels">Bánh xe cuộn</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Lời nhắc một lần</string>
@@ -722,6 +726,9 @@
     <string name="dtp_quick_time">Giờ nhanh</string>
     <string name="dtp_pick_date">Chọn ngày chính xác</string>
     <string name="dtp_pick_time">Chọn giờ chính xác</string>
+    <string name="dtp_switch_to_wheel">Dùng bánh xe cuộn</string>
+    <string name="dtp_switch_to_clock">Dùng đồng hồ</string>
+    <string name="dtp_am_pm">SA hoặc CH</string>
     <string name="dtp_next_week">Tuần sau</string>
     <string name="dtp_plus_10">+10 phút</string>
     <string name="dtp_plus_30">+30 phút</string>

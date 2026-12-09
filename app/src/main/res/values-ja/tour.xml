@@ -18,6 +18,8 @@
     <string name="tour_replay_toast">次にリマインダーを追加するときにガイドが表示されます。</string>
     <string name="wn_tour_title">新しいリマインダーのガイド</string>
     <string name="wn_tour_desc">初めてリマインダーを追加するとき、短いガイドが各方法を案内します。声を録音する、音声ファイルを選ぶ、またはスマホが読み上げるメッセージを入力する。もう一度見るには、ホーム画面の ? をタップし、「新しいリマインダーのガイドを表示」をタップします。</string>
+    <string name="wn_wheels_title">スクロールで時刻を選択</string>
+    <string name="wn_wheels_desc">時計の数字が押しにくい場合は、スクロールで時と分を選べます。時刻の選択画面で「スクロールで選ぶ」をタップするか、設定で選んでください。選んだ方法は記憶されます。</string>
     <string name="wn_missedfix_title">削除したリマインダーが戻らなくなりました</string>
     <string name="wn_missedfix_desc">削除・解除したリマインダーが、再起動や時刻の変更のあとに「見逃し」通知とともに「見逃し」と「完了」に戻ることがありました。今後は戻らず、残っていた項目も削除されます。</string>
 </resources>

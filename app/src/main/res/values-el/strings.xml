@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">Εμφάνιση κάθε ώρας ως 17:30 αντί για 5:30 μ.μ.</string>
     <string name="set_week_start">Η εβδομάδα ξεκινά</string>
     <string name="set_week_start_desc">Η πρώτη ημέρα της εβδομάδας στην επιλογή ημερομηνίας. Αν επιλέξετε ημέρα, χρησιμοποιείται η επιλογή ημερομηνίας του τηλεφώνου σας.</string>
+    <string name="set_time_picker">Επιλογή ώρας</string>
+    <string name="set_time_picker_desc">Πώς επιλέγετε την ώρα. Οι τροχοί κύλισης είναι πιο εύκολοι αν οι αριθμοί του ρολογιού πατιούνται δύσκολα. Μπορείτε να αλλάξετε και μέσα από την επιλογή.</string>
+    <string name="set_time_picker_clock">Ρολόι</string>
+    <string name="set_time_picker_wheels">Τροχοί κύλισης</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Εφάπαξ υπενθύμιση</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">Γρήγορη ώρα</string>
     <string name="dtp_pick_date">Επιλογή ακριβούς ημερομηνίας</string>
     <string name="dtp_pick_time">Επιλογή ακριβούς ώρας</string>
+    <string name="dtp_switch_to_wheel">Χρήση τροχών κύλισης</string>
+    <string name="dtp_switch_to_clock">Χρήση ρολογιού</string>
+    <string name="dtp_am_pm">ΠΜ ή ΜΜ</string>
     <string name="dtp_next_week">Επόμενη εβδομάδα</string>
     <string name="dtp_plus_10">+10 λεπτά</string>
     <string name="dtp_plus_30">+30 λεπτά</string>

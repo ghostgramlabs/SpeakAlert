@@ -162,6 +162,7 @@ class SettingsViewModel(
             settingsRepository.resetToDefaults()
             com.ghostgramlabs.speakalert.util.SnoozePreferences.setSnoozeEnabled(appContext, true)
             com.ghostgramlabs.speakalert.util.WeekStartPreferences.setFirstDayOfWeek(appContext, 0)
+            com.ghostgramlabs.speakalert.util.TimeEntryPreferences.setPrefersWheel(appContext, false)
             if (com.ghostgramlabs.speakalert.util.AlarmDeliveryPreferences.useAlarmClock(appContext)) {
                 com.ghostgramlabs.speakalert.alarm.setAlarmClockDelivery(
                     appContext, false, reminderRepository, alarmScheduler

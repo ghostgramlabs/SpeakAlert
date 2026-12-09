@@ -1594,7 +1594,7 @@ private fun PauseRemindersSheet(
     onDismiss: () -> Unit,
     onPause: (Long) -> Unit
 ) {
-    var showEndTimePicker by remember { mutableStateOf(false) }
+    var showEndTimePicker by rememberSaveable { mutableStateOf(false) }
 
     if (showEndTimePicker) {
         val now = remember { java.util.Calendar.getInstance() }

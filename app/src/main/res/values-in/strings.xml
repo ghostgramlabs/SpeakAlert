@@ -640,6 +640,10 @@
     <string name="settings_24_hour_time_desc">Tampilkan setiap waktu sebagai 17:30, bukan 5:30 PM.</string>
     <string name="set_week_start">Minggu dimulai pada</string>
     <string name="set_week_start_desc">Hari pertama dalam seminggu di pemilih tanggal. Jika hari dipilih, pemilih tanggal bawaan ponsel yang dipakai.</string>
+    <string name="set_time_picker">Pemilih waktu</string>
+    <string name="set_time_picker_desc">Cara memilih waktu. Roda gulir lebih mudah jika angka jam sulit diketuk. Anda juga bisa beralih di dalam pemilih.</string>
+    <string name="set_time_picker_clock">Jam</string>
+    <string name="set_time_picker_wheels">Roda gulir</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Pengingat sekali</string>
@@ -722,6 +726,9 @@
     <string name="dtp_quick_time">Pilihan waktu cepat</string>
     <string name="dtp_pick_date">Pilih tanggal tertentu</string>
     <string name="dtp_pick_time">Pilih waktu tertentu</string>
+    <string name="dtp_switch_to_wheel">Gunakan roda gulir</string>
+    <string name="dtp_switch_to_clock">Gunakan jam</string>
+    <string name="dtp_am_pm">AM atau PM</string>
     <string name="dtp_next_week">Minggu depan</string>
     <string name="dtp_plus_10">+10 mnt</string>
     <string name="dtp_plus_30">+30 mnt</string>

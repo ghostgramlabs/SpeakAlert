@@ -648,6 +648,10 @@
     <string name="settings_24_hour_time_desc">عرض جميع الأوقات بصيغة 17:30 بدلاً من 5:30 م.</string>
     <string name="set_week_start">يبدأ الأسبوع يوم</string>
     <string name="set_week_start_desc">أول يوم في الأسبوع في منتقي التاريخ. عند اختيار يوم يُستخدم منتقي التاريخ الخاص بهاتفك.</string>
+    <string name="set_time_picker">أداة اختيار الوقت</string>
+    <string name="set_time_picker_desc">طريقة اختيار الوقت. عجلات التمرير أسهل إذا كان من الصعب لمس أرقام الساعة. يمكنك التبديل أيضًا من داخل أداة الاختيار.</string>
+    <string name="set_time_picker_clock">ساعة</string>
+    <string name="set_time_picker_wheels">عجلات تمرير</string>
 
     <!-- بطاقة التذكير والإجراءات -->
     <string name="card_recur_onetime">تذكير لمرة واحدة</string>
@@ -730,6 +734,9 @@
     <string name="dtp_quick_time">وقت سريع</string>
     <string name="dtp_pick_date">اختيار تاريخ محدد</string>
     <string name="dtp_pick_time">اختيار وقت محدد</string>
+    <string name="dtp_switch_to_wheel">استخدام عجلات التمرير بدلاً من ذلك</string>
+    <string name="dtp_switch_to_clock">استخدام الساعة بدلاً من ذلك</string>
+    <string name="dtp_am_pm">ص أو م</string>
     <string name="dtp_next_week">الأسبوع القادم</string>
     <string name="dtp_plus_10">+10 دقائق</string>
     <string name="dtp_plus_30">+30 دقيقة</string>

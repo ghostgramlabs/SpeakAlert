@@ -30,6 +30,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -528,6 +529,38 @@ fun SettingsScreen(
                     checked = use24HourTime,
                     onCheckedChange = viewModel::setUse24HourTime
                 )
+
+                // Time picker: clock dial or scroll wheels. The same choice the picker's own
+                // switch button saves, so changing it in either place changes both.
+                Spacer(Modifier.height(16.dp))
+                var pickerWheel by remember(settingsResetCount) {
+                    mutableStateOf(com.ghostgramlabs.speakalert.util.TimeEntryPreferences.prefersWheel(context))
+                }
+                Text(stringResource(R.string.set_time_picker), style = MaterialTheme.typography.bodyMedium)
+                Text(
+                    stringResource(R.string.set_time_picker_desc),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Row(
+                    modifier = Modifier.padding(top = 4.dp).fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    listOf(
+                        false to R.string.set_time_picker_clock,
+                        true to R.string.set_time_picker_wheels
+                    ).forEach { (wheel, label) ->
+                        SnoozeOptionChip(
+                            text = stringResource(label),
+                            isSelected = pickerWheel == wheel,
+                            onClick = {
+                                pickerWheel = wheel
+                                com.ghostgramlabs.speakalert.util.TimeEntryPreferences.setPrefersWheel(context, wheel)
+                            },
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                }
 
                 // Week starts on: the first weekday column in date pickers.
                 Spacer(Modifier.height(16.dp))
@@ -2175,7 +2208,7 @@ private fun TimePickerButton(
     onTimeSelected: (Int, Int) -> Unit
 ) {
     val context = LocalContext.current
-    var showPicker by remember { mutableStateOf(false) }
+    var showPicker by rememberSaveable { mutableStateOf(false) }
 
     OutlinedButton(
         onClick = { showPicker = true }

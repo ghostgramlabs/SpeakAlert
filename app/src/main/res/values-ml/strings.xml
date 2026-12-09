@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">എല്ലാ സമയവും 5:30 PM എന്നതിനു പകരം 17:30 എന്ന് കാണിക്കുക.</string>
     <string name="set_week_start">ആഴ്ച തുടങ്ങുന്നത്</string>
     <string name="set_week_start_desc">തീയതി തിരഞ്ഞെടുക്കുമ്പോൾ ആഴ്ചയിലെ ആദ്യ ദിവസം. ഒരു ദിവസം തിരഞ്ഞെടുത്താൽ നിങ്ങളുടെ ഫോണിന്റെ സ്വന്തം തീയതി പിക്കർ ഉപയോഗിക്കും.</string>
+    <string name="set_time_picker">സമയം തിരഞ്ഞെടുക്കൽ</string>
+    <string name="set_time_picker_desc">സമയം എങ്ങനെ തിരഞ്ഞെടുക്കണം. ക്ലോക്കിലെ അക്കങ്ങൾ തൊടാൻ പ്രയാസമാണെങ്കിൽ സ്ക്രോൾ വീലുകൾ എളുപ്പമാണ്. തിരഞ്ഞെടുക്കുമ്പോഴും മാറ്റാം.</string>
+    <string name="set_time_picker_clock">ക്ലോക്ക്</string>
+    <string name="set_time_picker_wheels">സ്ക്രോൾ വീൽ</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">ഒറ്റത്തവണ റിമൈൻഡർ</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">ദ്രുത സമയം</string>
     <string name="dtp_pick_date">കൃത്യമായ തീയതി തിരഞ്ഞെടുക്കുക</string>
     <string name="dtp_pick_time">കൃത്യമായ സമയം തിരഞ്ഞെടുക്കുക</string>
+    <string name="dtp_switch_to_wheel">സ്ക്രോൾ വീലുകൾ ഉപയോഗിക്കുക</string>
+    <string name="dtp_switch_to_clock">ക്ലോക്ക് ഉപയോഗിക്കുക</string>
+    <string name="dtp_am_pm">AM അല്ലെങ്കിൽ PM</string>
     <string name="dtp_next_week">അടുത്ത ആഴ്‌ച</string>
     <string name="dtp_plus_10">+10 മിനിറ്റ്</string>
     <string name="dtp_plus_30">+30 മിനിറ്റ്</string>

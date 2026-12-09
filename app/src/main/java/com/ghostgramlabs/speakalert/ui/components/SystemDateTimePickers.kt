@@ -3,6 +3,9 @@ package com.ghostgramlabs.speakalert.ui.components
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.graphics.luminance
@@ -84,6 +87,24 @@ fun SystemTimePickerDialog(
     onConfirm: (hour: Int, minute: Int) -> Unit,
 ) {
     val context = LocalContext.current
+    // "Scroll wheels" chosen as the time picker: the app's own wheels, which show these locales'
+    // digits in large type. Their switch button returns to this platform clock dialog.
+    var wheel by remember { mutableStateOf(com.ghostgramlabs.speakalert.util.TimeEntryPreferences.prefersWheel(context)) }
+    if (wheel) {
+        AppTimePickerDialog(
+            initialHour = initialHour,
+            initialMinute = initialMinute,
+            is24Hour = is24Hour,
+            onDismiss = onDismiss,
+            onConfirm = onConfirm,
+            allowDial = false,
+            onSwitchToClock = {
+                com.ghostgramlabs.speakalert.util.TimeEntryPreferences.setPrefersWheel(context, false)
+                wheel = false
+            }
+        )
+        return
+    }
     val pickerTheme = systemPickerTheme()
     val currentOnDismiss by rememberUpdatedState(onDismiss)
     val currentOnConfirm by rememberUpdatedState(onConfirm)

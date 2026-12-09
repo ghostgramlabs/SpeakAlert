@@ -650,6 +650,10 @@
     <string name="settings_24_hour_time_desc">Mostrar todos os horários como 17:30 em vez de 5:30 PM.</string>
     <string name="set_week_start">A semana começa em</string>
     <string name="set_week_start_desc">O primeiro dia da semana no seletor de data. Ao escolher um dia, é usado o seletor de data do seu celular.</string>
+    <string name="set_time_picker">Seletor de horário</string>
+    <string name="set_time_picker_desc">Como você escolhe o horário. As rodas são mais fáceis se for difícil tocar nos números do relógio. Também dá para trocar dentro do seletor.</string>
+    <string name="set_time_picker_clock">Relógio</string>
+    <string name="set_time_picker_wheels">Rodas</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">Lembrete único</string>
@@ -732,6 +736,9 @@
     <string name="dtp_quick_time">Horário rápido</string>
     <string name="dtp_pick_date">Escolher data exata</string>
     <string name="dtp_pick_time">Escolher horário exato</string>
+    <string name="dtp_switch_to_wheel">Usar rodas de rolagem</string>
+    <string name="dtp_switch_to_clock">Usar o relógio</string>
+    <string name="dtp_am_pm">AM ou PM</string>
     <string name="dtp_next_week">Próxima semana</string>
     <string name="dtp_plus_10">+10 min</string>
     <string name="dtp_plus_30">+30 min</string>

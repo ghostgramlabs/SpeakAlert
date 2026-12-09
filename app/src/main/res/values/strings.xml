@@ -647,6 +647,10 @@
     <string name="settings_24_hour_time_desc">Show every time as 17:30 instead of 5:30 PM.</string>
     <string name="set_week_start">Week starts on</string>
     <string name="set_week_start_desc">The first day of the week in the date picker. A chosen day uses the phone\'s own date picker.</string>
+    <string name="set_time_picker">Time picker</string>
+    <string name="set_time_picker_desc">How you choose a time. Scroll wheels are easier if the clock\'s numbers are hard to tap. You can also switch inside the picker.</string>
+    <string name="set_time_picker_clock">Clock</string>
+    <string name="set_time_picker_wheels">Scroll wheels</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">One-time reminder</string>
@@ -729,6 +733,9 @@
     <string name="dtp_quick_time">Quick time</string>
     <string name="dtp_pick_date">Pick exact date</string>
     <string name="dtp_pick_time">Pick exact time</string>
+    <string name="dtp_switch_to_wheel">Use scroll wheels instead</string>
+    <string name="dtp_switch_to_clock">Use the clock instead</string>
+    <string name="dtp_am_pm">AM or PM</string>
     <string name="dtp_next_week">Next week</string>
     <string name="dtp_plus_10">+10 min</string>
     <string name="dtp_plus_30">+30 min</string>

@@ -640,6 +640,10 @@
     <string name="settings_24_hour_time_desc">すべての時刻を 5:30 PM ではなく 17:30 のように表示します。</string>
     <string name="set_week_start">週の始まり</string>
     <string name="set_week_start_desc">日付選択での週の最初の曜日です。曜日を選ぶと、スマートフォン標準の日付選択が使われます。</string>
+    <string name="set_time_picker">時刻の選び方</string>
+    <string name="set_time_picker_desc">時刻の選び方です。時計の数字が押しにくい場合はスクロールが簡単です。選択画面の中でも切り替えられます。</string>
+    <string name="set_time_picker_clock">時計</string>
+    <string name="set_time_picker_wheels">スクロール</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">1回のみのリマインダー</string>
@@ -722,6 +726,9 @@
     <string name="dtp_quick_time">時刻のクイック選択</string>
     <string name="dtp_pick_date">日付を指定</string>
     <string name="dtp_pick_time">時刻を指定</string>
+    <string name="dtp_switch_to_wheel">スクロールで選ぶ</string>
+    <string name="dtp_switch_to_clock">時計で選ぶ</string>
+    <string name="dtp_am_pm">午前または午後</string>
     <string name="dtp_next_week">来週</string>
     <string name="dtp_plus_10">+10分</string>
     <string name="dtp_plus_30">+30分</string>

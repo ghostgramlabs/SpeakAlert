@@ -18,6 +18,8 @@
     <string name="tour_replay_toast">El recorrido aparecerá la próxima vez que añadas un recordatorio.</string>
     <string name="wn_tour_title">Un recorrido guiado para nuevos recordatorios</string>
     <string name="wn_tour_desc">La primera vez que añadas un recordatorio, un breve recorrido te señala cada opción: grabar tu voz, elegir un archivo de audio o escribir un mensaje para que el teléfono lo lea en voz alta. Para verlo de nuevo, toca ? en la pantalla principal y luego “Ver el recorrido de Nuevo recordatorio”.</string>
+    <string name="wn_wheels_title">Ruedas para elegir la hora</string>
+    <string name="wn_wheels_desc">Si cuesta tocar los números del reloj, elige la hora y los minutos con ruedas de desplazamiento. Toca «Usar ruedas de desplazamiento» en el selector de hora o actívalo en Ajustes. Se recuerda tu elección.</string>
     <string name="wn_missedfix_title">Los recordatorios eliminados ya no vuelven</string>
     <string name="wn_missedfix_desc">Los recordatorios que eliminabas o descartabas podían volver a Perdidos y Hechos, con nuevos avisos de “perdido” tras reiniciar o cambiar la hora. Ahora no vuelven y se borran las entradas que quedaban.</string>
 </resources>

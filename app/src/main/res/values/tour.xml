@@ -18,6 +18,8 @@
     <string name="tour_replay_toast">The tour will show the next time you add a reminder.</string>
     <string name="wn_tour_title">A guided tour for new reminders</string>
     <string name="wn_tour_desc">The first time you add a reminder, a short tour points at each option: record your voice, choose an audio file, or type a message for your phone to read out loud. To see it again, tap ? on the home screen, then “Show the New reminder tour”.</string>
+    <string name="wn_wheels_title">Scroll wheels for picking a time</string>
+    <string name="wn_wheels_desc">If the clock’s numbers are hard to tap, pick hour and minute on scroll wheels instead. Tap “Use scroll wheels instead” in the time picker, or choose it in Settings. Your choice is remembered.</string>
     <string name="wn_missedfix_title">Deleted reminders stay gone</string>
     <string name="wn_missedfix_desc">Reminders you deleted or dismissed could come back in Missed and Done, with “missed” notifications again after a restart or a clock change. They now stay gone, and leftover entries are cleared.</string>
 </resources>

@@ -645,6 +645,10 @@
     <string name="settings_24_hour_time_desc">সব সময় 5:30 PM-এর বদলে 17:30 হিসেবে দেখান।</string>
     <string name="set_week_start">সপ্তাহ শুরু হয়</string>
     <string name="set_week_start_desc">তারিখ বাছাইয়ে সপ্তাহের প্রথম দিন। কোনো দিন বেছে নিলে আপনার ফোনের নিজস্ব তারিখ বাছাই ব্যবহার হয়।</string>
+    <string name="set_time_picker">সময় বাছাই</string>
+    <string name="set_time_picker_desc">কীভাবে সময় বেছে নেবেন। ঘড়ির সংখ্যা চাপতে অসুবিধা হলে স্ক্রল চাকা সহজ। বাছাইয়ের ভেতর থেকেও বদলাতে পারেন।</string>
+    <string name="set_time_picker_clock">ঘড়ি</string>
+    <string name="set_time_picker_wheels">স্ক্রল চাকা</string>
 
     <!-- Reminder card and actions sheet -->
     <string name="card_recur_onetime">একবারের রিমাইন্ডার</string>
@@ -727,6 +731,9 @@
     <string name="dtp_quick_time">দ্রুত সময়</string>
     <string name="dtp_pick_date">সঠিক তারিখ বেছে নিন</string>
     <string name="dtp_pick_time">সঠিক সময় বেছে নিন</string>
+    <string name="dtp_switch_to_wheel">স্ক্রল চাকা ব্যবহার করুন</string>
+    <string name="dtp_switch_to_clock">ঘড়ি ব্যবহার করুন</string>
+    <string name="dtp_am_pm">AM বা PM</string>
     <string name="dtp_next_week">আগামী সপ্তাহ</string>
     <string name="dtp_plus_10">+10 মিনিট</string>
     <string name="dtp_plus_30">+30 মিনিট</string>
