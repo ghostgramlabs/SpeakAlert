@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">Tur, bir sonraki hatırlatıcı eklediğinde gösterilecek.</string>
     <string name="wn_tour_title">Yeni hatırlatıcılar için rehberli tur</string>
     <string name="wn_tour_desc">İlk kez hatırlatıcı eklediğinde kısa bir tur her seçeneği gösterir: sesini kaydet, ses dosyası seç ya da telefonun sesli okuyacağı bir mesaj yaz. Yeniden görmek için ana ekranda ?’ye, ardından “Yeni Hatırlatıcı turunu göster” seçeneğine dokun.</string>
+    <string name="wn_missedfix_title">Silinen hatırlatıcılar artık geri gelmiyor</string>
+    <string name="wn_missedfix_desc">Silinen veya kapatılan hatırlatıcılar, yeniden başlatma ya da saat değişikliğinden sonra yine “kaçırıldı” bildirimleriyle Kaçırılan ve Tamamlanan sekmelerine geri gelebiliyordu. Artık geri gelmiyorlar ve kalan kayıtlar temizleniyor.</string>
 </resources>

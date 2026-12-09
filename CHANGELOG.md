@@ -3,7 +3,24 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.54 - 2026-12-08
+
+- Fixed one-time reminders coming back after you deleted or dismissed them. Three gaps added up:
+  deleting a reminder left its Missed entries behind, and the Missed tab listed them anyway;
+  tapping ✕ on a missed snooze or follow-up only hid the entry, leaving the reminder active and
+  overdue; and the check that runs after a restart or clock change (which some phones do several
+  times a day) reported such a reminder as missed again each time, notification included. Deleting
+  now removes its Missed entries, ✕ marks an overdue one-time reminder done, the check reports a
+  miss once, and leftover entries from earlier versions are cleared.
+- Smaller and faster: the release build no longer keeps all of Compose, Media3 and Gson from
+  being optimised, which cut the app's code by 44%. Play flagged the old rules for memory use and
+  slow starts on phones with 3-4 GB of RAM.
+- Edge-to-edge without deprecated APIs: the app no longer sets status and navigation bar colors,
+  which Android 15 ignores, and uses a newer `enableEdgeToEdge()` (androidx.activity 1.10.1).
+- What's new, for people updating from 2.0.53, describes the fix above.
+
 ## 2.0.53 - 2026-12-08
+
 
 - The first time you add a reminder, a short tour dims the screen and points at each part in turn:
   record your voice, choose an audio file, or type a message for the phone to read out loud, then

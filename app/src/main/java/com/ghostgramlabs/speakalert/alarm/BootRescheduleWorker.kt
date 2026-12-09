@@ -80,7 +80,16 @@ class BootRescheduleWorker internal constructor(
                 // STRICT BOOT CHECK:
                 // If triggerTime is in the past (<= now), we CANNOT schedule it via AlarmManager
                 // because it would fire immediately and trigger the FGS restriction.
-                if (triggerTime > now) {
+                // A one-time reminder that already fired or was already reported missed stays
+                // active until Done, so every restart and clock change finds it overdue again.
+                // Reporting it each time re-added it to Missed and repeated the notification.
+                val oneTimeAlreadyHandled = reminder.recurrenceType == RecurrenceType.NONE &&
+                    triggerTime <= now &&
+                    reminder.lastFiredAt?.let { it >= triggerTime } == true
+
+                if (oneTimeAlreadyHandled) {
+                    FileLogger.log("BOOT_WORKER: One-time reminder ${reminder.id} already handled at ${reminder.lastFiredAt}; not reported again")
+                } else if (triggerTime > now) {
                     // Future reminder: Schedule normally. These fire via AlarmManager
                     // in their own broadcast context (NOT BOOT_COMPLETED), so they
                     // can safely start foreground services and autoplay.

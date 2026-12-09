@@ -415,11 +415,11 @@ class MainActivity : ComponentActivity() {
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
-                                    // For people coming from 2.0.52 (in production): the Add
-                                    // Reminder tour is 2.0.53's only change.
+                                    // For people coming from 2.0.53 (in production): the
+                                    // Missed/Done fix is 2.0.54's user-facing change.
                                     WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_tour_title),
-                                        description = stringResource(R.string.wn_tour_desc)
+                                        title = stringResource(R.string.wn_missedfix_title),
+                                        description = stringResource(R.string.wn_missedfix_desc)
                                     )
                                 }
                                 Button(

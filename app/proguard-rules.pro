@@ -16,15 +16,21 @@
 -keep class com.ghostgramlabs.speakalert.data.backup.ReminderBackupManager$BackupReminder { *; }
 -keepattributes Signature
 -keepattributes *Annotation*
--keep class com.google.gson.** { *; }
+# Gson's own recommended rules (it bundles them only from 2.11). Keeping all of com.google.gson
+# instead stopped R8 from shrinking it at all.
+-keep class * extends com.google.gson.TypeAdapter
+-keep class * implements com.google.gson.TypeAdapterFactory
+-keep class * implements com.google.gson.JsonSerializer
+-keep class * implements com.google.gson.JsonDeserializer
+-keepclassmembers,allowobfuscation class * {
+    @com.google.gson.annotations.SerializedName <fields>;
+}
+-keep,allowobfuscation,allowshrinking class com.google.gson.reflect.TypeToken
+-keep,allowobfuscation,allowshrinking class * extends com.google.gson.reflect.TypeToken
 
-# --- Jetpack Compose ---
--keep class androidx.compose.material3.** { *; }
--keep class androidx.compose.ui.** { *; }
-
-# --- Media3 / ExoPlayer ---
--keep class androidx.media3.exoplayer.** { *; }
--keep class androidx.media3.session.** { *; }
+# Compose and Media3 ship their own R8 rules. Keeping whole packages of them here (as earlier
+# versions did) left R8 unable to shrink or optimise the app's largest libraries, which Play
+# flagged as costing memory and startup time, and kept Media3's unused network artwork loader.
 
 # --- General Android ---
 -keepattributes SourceFile,LineNumberTable

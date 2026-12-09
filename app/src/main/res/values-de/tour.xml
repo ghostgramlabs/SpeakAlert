@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">Die Tour erscheint, wenn du das nächste Mal eine Erinnerung hinzufügst.</string>
     <string name="wn_tour_title">Eine geführte Tour für neue Erinnerungen</string>
     <string name="wn_tour_desc">Wenn du zum ersten Mal eine Erinnerung hinzufügst, zeigt dir eine kurze Tour jede Möglichkeit: Stimme aufnehmen, Audiodatei wählen oder eine Nachricht tippen, die dein Handy laut vorliest. Um sie erneut zu sehen, tippe auf dem Startbildschirm auf ? und dann auf „Tour für neue Erinnerungen zeigen“.</string>
+    <string name="wn_missedfix_title">Gelöschte Erinnerungen bleiben weg</string>
+    <string name="wn_missedfix_desc">Gelöschte oder verworfene Erinnerungen konnten unter Verpasst und Erledigt zurückkehren, mit erneuten „Verpasst“-Benachrichtigungen nach einem Neustart oder einer Zeitänderung. Jetzt bleiben sie weg, und übrig gebliebene Einträge werden entfernt.</string>
 </resources>

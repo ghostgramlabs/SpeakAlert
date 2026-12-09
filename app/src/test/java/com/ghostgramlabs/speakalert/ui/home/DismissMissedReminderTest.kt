@@ -17,6 +17,7 @@ import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
@@ -140,5 +141,42 @@ class DismissMissedReminderTest {
             "next trigger must be in the future, got ${updated.nextTriggerAt} vs $now",
             updated.nextTriggerAt > now
         )
+    }
+
+    @Test
+    fun `dismissing a follow-up miss completes the overdue one-time reminder`() = runTest {
+        // The row holds the follow-up's time, not the reminder's: this used to drop only the
+        // row and leave the reminder active, so every restart reported it missed again.
+        val now = System.currentTimeMillis()
+        val reminder = ReminderEntity(id = 3, nextTriggerAt = now - 3_600_000L)
+        whenever(repository.getReminder(3)).thenReturn(reminder)
+        viewModel.dismissMissedReminder(MissedReminderEntity(
+            id = 97, reminderId = 3, title = "Follow-up", scheduledTime = now - 600_000L
+        ))
+        advanceUntilIdle()
+        val saved = argumentCaptor<ReminderEntity>()
+        verify(repository).updateReminder(saved.capture())
+        assertTrue(saved.firstValue.isCompleted)
+        verify(missedRepository).deleteMissedReminderByReminderId(3)
+    }
+
+    @Test
+    fun `deleting a reminder removes its missed entries`() = runTest {
+        val reminder = ReminderEntity(id = 4, nextTriggerAt = System.currentTimeMillis() - 60_000L)
+        viewModel.deleteReminder(reminder)
+        advanceUntilIdle()
+        verify(missedRepository).deleteMissedReminderByReminderId(4)
+        verify(repository).deleteReminder(reminder)
+    }
+
+    @Test
+    fun `entries of deleted or finished one-time reminders are stale`() {
+        val entry = MissedReminderEntity(id = 1, reminderId = 5, title = "x", scheduledTime = 0)
+        assertTrue(isStaleMissedEntry(entry, emptyList()))
+        assertTrue(isStaleMissedEntry(entry, listOf(ReminderEntity(id = 5, nextTriggerAt = 0, isCompleted = true))))
+        assertFalse(isStaleMissedEntry(entry, listOf(ReminderEntity(id = 5, nextTriggerAt = 0))))
+        assertFalse(isStaleMissedEntry(entry, listOf(
+            ReminderEntity(id = 5, nextTriggerAt = 0, isCompleted = true, recurrenceType = RecurrenceType.DAILY)
+        )))
     }
 }

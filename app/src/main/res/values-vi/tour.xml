@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">Hướng dẫn sẽ hiện vào lần tới bạn thêm lời nhắc.</string>
     <string name="wn_tour_title">Hướng dẫn cho lời nhắc mới</string>
     <string name="wn_tour_desc">Lần đầu bạn thêm lời nhắc, một hướng dẫn ngắn sẽ chỉ từng lựa chọn: ghi âm giọng nói, chọn tệp âm thanh, hoặc gõ tin nhắn để điện thoại đọc to. Để xem lại, chạm ? trên màn hình chính, rồi chạm “Xem hướng dẫn Lời nhắc mới”.</string>
+    <string name="wn_missedfix_title">Lời nhắc đã xoá không còn quay lại</string>
+    <string name="wn_missedfix_desc">Lời nhắc đã xoá hoặc bỏ qua có thể quay lại trong Bỏ lỡ và Đã xong, kèm thông báo “bị lỡ” mới sau khi khởi động lại hoặc đổi giờ. Giờ chúng không quay lại nữa, và các mục còn sót được xoá.</string>
 </resources>

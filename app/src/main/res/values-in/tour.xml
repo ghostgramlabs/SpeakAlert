@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">Tur akan muncul saat Anda menambahkan pengingat berikutnya.</string>
     <string name="wn_tour_title">Tur terpandu untuk pengingat baru</string>
     <string name="wn_tour_desc">Saat pertama kali menambahkan pengingat, tur singkat menunjukkan setiap pilihan: rekam suara, pilih file audio, atau ketik pesan untuk dibacakan ponsel. Untuk melihatnya lagi, ketuk ? di layar utama, lalu “Tampilkan tur Pengingat Baru”.</string>
+    <string name="wn_missedfix_title">Pengingat yang dihapus tidak kembali lagi</string>
+    <string name="wn_missedfix_desc">Pengingat yang dihapus atau ditutup bisa muncul lagi di Terlewat dan Selesai, dengan notifikasi “terlewat” lagi setelah ponsel dimulai ulang atau jam berubah. Sekarang tidak kembali, dan entri yang tersisa dihapus.</string>
 </resources>

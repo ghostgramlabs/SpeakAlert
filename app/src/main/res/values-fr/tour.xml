@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">La visite s’affichera la prochaine fois que vous ajouterez un rappel.</string>
     <string name="wn_tour_title">Une visite guidée pour les nouveaux rappels</string>
     <string name="wn_tour_desc">La première fois que vous ajoutez un rappel, une courte visite montre chaque option : enregistrer votre voix, choisir un fichier audio ou taper un message que le téléphone lira à voix haute. Pour la revoir, touchez ? sur l’écran d’accueil, puis « Revoir la visite de Nouveau rappel ».</string>
+    <string name="wn_missedfix_title">Les rappels supprimés ne reviennent plus</string>
+    <string name="wn_missedfix_desc">Les rappels supprimés ou ignorés pouvaient réapparaître dans Manqués et Terminés, avec de nouvelles notifications « manqué » après un redémarrage ou un changement d’heure. Ils ne reviennent plus, et les entrées restantes sont effacées.</string>
 </resources>

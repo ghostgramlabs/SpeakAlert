@@ -141,6 +141,35 @@ class BootRescheduleWorkerTest {
     }
 
     @Test
+    fun `doWork does not report an already handled one-time reminder again on a clock change`() = runTest {
+        // Clock syncs send TIME_CHANGED several times a day on some phones; each one used to add
+        // the same overdue one-time reminder to Missed again and show its notification again.
+        val due = System.currentTimeMillis() - 3_600_000L
+        val reminder = ReminderEntity(
+            id = 12L,
+            title = "Call bank",
+            nextTriggerAt = due,
+            lastFiredAt = due + 1_000L
+        )
+        whenever(repository.getAllActiveReminders()).thenReturn(listOf(reminder))
+        whenever(workerParams.inputData).thenReturn(
+            workDataOf(BootRescheduleWorker.KEY_TRIGGER_ACTION to Intent.ACTION_TIME_CHANGED)
+        )
+
+        mockConstruction(NotificationHelper::class.java).use { notificationMocks ->
+            val worker = BootRescheduleWorker(app, workerParams, requestWidgetUpdate = {})
+
+            assertTrue(worker.doWork() is ListenableWorker.Result.Success)
+            verify(notificationMocks.constructed().single(), never()).showNotification(
+                any(), any(), any(), any(), any(), any(), any(), any(), any(), any(), any(), any(), any(),
+                anyOrNull()
+            )
+            verify(missedRepository, never()).insertMissedReminder(any())
+            verify(repository, never()).updateReminder(any())
+        }
+    }
+
+    @Test
     fun `doWork suppresses overdue follow up notification during boot restart`() = runTest {
         val now = System.currentTimeMillis()
         val reminder = ReminderEntity(

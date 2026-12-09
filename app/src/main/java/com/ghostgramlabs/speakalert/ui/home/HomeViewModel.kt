@@ -80,12 +80,27 @@ class HomeViewModel(
 
     private var lastDeletedReminder: ReminderEntity? = null
 
+    init {
+        // Remove Missed entries left behind by older versions, which kept them after the
+        // reminder was deleted or completed, so they no longer count anywhere (widget, review).
+        viewModelScope.launch {
+            combine(repository.getAllRemindersStream(), missedRepository.allMissedReminders) { r, m ->
+                m.filter { isStaleMissedEntry(it, r) }
+            }.collect { stale ->
+                stale.forEach { missedRepository.deleteMissedReminderById(it.id) }
+            }
+        }
+    }
+
 
     val uiState: StateFlow<HomeUiState> = combine(
         repository.getAllRemindersStream(),
         missedRepository.allMissedReminders,
         settingsRepository.speakTextIfNoVoice
-    ) { reminders, missed, isTtsEnabled ->
+    ) { reminders, allMissed, isTtsEnabled ->
+        // An entry is only worth showing while its reminder is still waiting on the user: not
+        // once the reminder is deleted, and not once a one-time reminder is done.
+        val missed = allMissed.filter { !isStaleMissedEntry(it, reminders) }
         val missedReminderIds = missed.map { it.reminderId }.toSet()
         // Keep one-time reminders in a single place: if it already has a Missed entry,
         // show it only in Missed tab (not in Active tabs).
@@ -172,9 +187,14 @@ class HomeViewModel(
 
                 // The inbox row describes one occurrence, not every future use of this ID.
                 // Editing/rescheduling or automatic recurrence may already have replaced it.
-                if (reminder.isCompleted ||
-                    (reminder.nextTriggerAt != missed.scheduledTime &&
-                        reminder.snoozeUntil != missed.scheduledTime)) {
+                // A one-time reminder that is still overdue is that occurrence, though, even when
+                // the row recorded a snooze or follow-up time: leaving it active let the restart
+                // check report it as missed again, notification included.
+                val sameOccurrence = reminder.nextTriggerAt == missed.scheduledTime ||
+                    reminder.snoozeUntil == missed.scheduledTime
+                val oneTimeStillOverdue = reminder.recurrenceType == RecurrenceType.NONE &&
+                    (reminder.snoozeUntil ?: reminder.nextTriggerAt) <= now
+                if (reminder.isCompleted || (!sameOccurrence && !oneTimeStillOverdue)) {
                     missedRepository.deleteMissedReminderById(missed.id)
                     return@forEach
                 }
@@ -189,6 +209,8 @@ class HomeViewModel(
                     alarmScheduler.cancel(reminder)
                     alertNotifications.onResolved(reminder.id)
                     repository.updateReminder(updated)
+                    // Done covers every row for it (a miss and its follow-up can both be listed).
+                    missedRepository.deleteMissedReminderByReminderId(reminder.id)
                 } else if (reminder.nextTriggerAt <= now) {
                     var updated = reminder.copy(
                         lastFiredAt = now,
@@ -338,7 +360,9 @@ class HomeViewModel(
             // Cancel any scheduled alarm first
             alarmScheduler.cancel(reminder)
             alertNotifications.onResolved(reminder.id)
-            // Then delete from database
+            // Then delete from database, with its Missed entries: nothing links the two tables,
+            // so they would otherwise keep a deleted reminder in the Missed tab.
+            missedRepository.deleteMissedReminderByReminderId(reminder.id)
             repository.deleteReminder(reminder)
         }
     }
@@ -535,3 +559,12 @@ data class QuietHoursWindow(
     val endHour: Int,
     val endMinute: Int
 )
+
+/**
+ * A Missed entry whose reminder no longer needs the user: deleted, or a one-time reminder already
+ * done. A finished recurring series keeps its entries, which describe occurrences of their own.
+ */
+internal fun isStaleMissedEntry(entry: MissedReminderEntity, reminders: List<ReminderEntity>): Boolean {
+    val reminder = reminders.firstOrNull { it.id == entry.reminderId } ?: return true
+    return reminder.recurrenceType == RecurrenceType.NONE && reminder.isCompleted
+}

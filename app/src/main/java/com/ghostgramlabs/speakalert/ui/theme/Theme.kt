@@ -98,11 +98,11 @@ fun VoiceReminderTheme(
     val view = LocalView.current
     if (!view.isInEditMode) {
         SideEffect {
+            // enableEdgeToEdge() makes the bars transparent and the app draws behind them. Bar
+            // colors are not set here: the window color setters are deprecated, ignored from
+            // Android 15, and Play flags them. Only the icon shade follows the in-app theme,
+            // which can differ from the system's.
             val window = (view.context as Activity).window
-            window.statusBarColor = colorScheme.background.toArgb()
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                window.navigationBarColor = colorScheme.background.toArgb()
-            }
             WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !darkTheme
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 WindowCompat.getInsetsController(window, view).isAppearanceLightNavigationBars = !darkTheme

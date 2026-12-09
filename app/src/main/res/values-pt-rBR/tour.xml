@@ -18,4 +18,6 @@
     <string name="tour_replay_toast">O tour aparecerá na próxima vez que você adicionar um lembrete.</string>
     <string name="wn_tour_title">Um tour guiado para novos lembretes</string>
     <string name="wn_tour_desc">Na primeira vez que você adicionar um lembrete, um tour rápido aponta cada opção: gravar sua voz, escolher um arquivo de áudio ou digitar uma mensagem para o celular ler em voz alta. Para ver de novo, toque em ? na tela inicial e depois em “Mostrar o tour de Novo lembrete”.</string>
+    <string name="wn_missedfix_title">Lembretes excluídos não voltam mais</string>
+    <string name="wn_missedfix_desc">Lembretes excluídos ou dispensados podiam voltar em Perdidos e Concluídos, com novos avisos de “perdido” após reiniciar ou mudar o relógio. Agora não voltam, e as entradas que sobraram são apagadas.</string>
 </resources>

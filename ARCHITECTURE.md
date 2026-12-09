@@ -45,6 +45,12 @@ All paths are under `app/src/main/java/com/ghostgramlabs/speakalert/`.
 
 The database (`AppDatabase`) has two tables.
 
+Missed entries (`missed_reminders`) are not linked to `reminders` by a foreign key, so whatever
+deletes a reminder also deletes its entries (`deleteMissedReminderByReminderId`), and Home hides
+and clears entries whose reminder is gone or is a completed one-time reminder
+(`isStaleMissedEntry`). `BootRescheduleWorker` reports an overdue one-time reminder only once:
+when `lastFiredAt` is at or after its trigger time, it has already fired or been reported.
+
 **`reminders`** ([ReminderEntity](app/src/main/java/com/ghostgramlabs/speakalert/data/model/ReminderEntity.kt)) holds one row per reminder:
 
 - Content: `title`, `reminderText` (spoken by TTS), `audioPath` (a recording or a chosen audio file)

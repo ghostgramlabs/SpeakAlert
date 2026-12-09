@@ -65,6 +65,8 @@ class ReminderDetailsViewModel(
                 stopAudio()
                 scheduler.cancel(it)
                 alertNotifications.onResolved(it.id)
+                // Its Missed entries go too, or the Missed tab keeps showing a deleted reminder.
+                missedRepository?.deleteMissedReminderByReminderId(it.id)
                 repository.deleteReminder(it)
                 onDeleted()
             }
