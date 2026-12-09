@@ -180,8 +180,12 @@ and reports working / alternative voice / not working / no engine. Its download 
 
 ### 4. Reboot and clock changes
 
-Alarms do not survive a reboot. `BootReceiver` handles `BOOT_COMPLETED`, `TIME_CHANGED` and
-`TIMEZONE_CHANGED` by enqueuing `BootRescheduleWorker`. Android 15 forbids starting a
+Alarms do not survive a reboot. `BootReceiver` handles `BOOT_COMPLETED` and `TIMEZONE_CHANGED`
+by enqueuing `BootRescheduleWorker`. It does not listen for a clock change (`TIME_SET`) on
+purpose: RTC alarms follow the wall clock, so Android re-evaluates them itself and rings any that
+became due; the worker would report those as missed at the same moment, and phones send
+`TIME_SET` for every automatic network-time correction. (Older versions declared a
+`TIME_CHANGED` action in the manifest, which is not a real broadcast and never fired.) Android 15 forbids starting a
 `mediaPlayback` foreground service from a boot broadcast, so the worker:
 
 - reschedules future reminders normally, and
@@ -208,6 +212,11 @@ User-facing text belongs in `res/values/strings.xml`, with translations in `res/
 The Add Reminder spotlight tour (`ui/components/SpotlightTour.kt`) keeps its text in
 `res/values*/tour.xml`. A screen tags elements with `Modifier.spotlightTarget(state, key)`, and
 `SpotlightTour` dims the screen, cuts out the current target, scrolls it into view and points at it.
+Mark the scrolling container with `Modifier.spotlightViewport(state, scrollState)` (before
+`verticalScroll`) so each target is centred, leaving room for the tip card. Targets record their
+unclipped position (`positionInRoot` + size): `boundsInRoot` is clipped to the screen, so a target
+below the fold would report an empty box. The ring is clamped to the visible area inside the
+system bars.
 Steps whose target is not composed (a section hidden in Settings) are skipped. Whether it has run
 is the `add_reminder_tour_shown` preference: app bookkeeping, so "Reset settings" keeps it, and
 Help turns it back off to show the tour again.

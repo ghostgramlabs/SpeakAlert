@@ -63,6 +63,7 @@ import com.ghostgramlabs.speakalert.ui.components.SpotlightStep
 import com.ghostgramlabs.speakalert.ui.components.SpotlightTour
 import com.ghostgramlabs.speakalert.ui.components.rememberSpotlightTourState
 import com.ghostgramlabs.speakalert.ui.components.spotlightTarget
+import com.ghostgramlabs.speakalert.ui.components.spotlightViewport
 import com.ghostgramlabs.speakalert.ui.components.SystemDatePickerDialog
 import com.ghostgramlabs.speakalert.ui.components.SystemTimePickerDialog
 import com.ghostgramlabs.speakalert.ui.components.shouldUseSystemDateTimePickers
@@ -267,6 +268,7 @@ fun AddEditReminderScreen(
             )
         }
     ) { innerPadding ->
+        val formScrollState = rememberScrollState()
         PremiumScreenBackground(
             modifier = Modifier
                 .padding(innerPadding)
@@ -275,7 +277,8 @@ fun AddEditReminderScreen(
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .verticalScroll(rememberScrollState())
+                    .spotlightViewport(tourState, formScrollState)
+                    .verticalScroll(formScrollState)
                     .imePadding()
                     .padding(horizontal = 16.dp),
                 verticalArrangement = Arrangement.spacedBy(16.dp)
@@ -595,9 +598,7 @@ fun AddEditReminderScreen(
                     Spacer(modifier = Modifier.height(14.dp))
 
                     Surface(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .spotlightTarget(tourState, TOUR_SCHEDULE),
+                        modifier = Modifier.fillMaxWidth(),
                         shape = RoundedCornerShape(20.dp),
                         color = MaterialTheme.colorScheme.surfaceColorAtElevation(1.dp),
                         border = androidx.compose.foundation.BorderStroke(
@@ -606,6 +607,9 @@ fun AddEditReminderScreen(
                         )
                     ) {
                         Column {
+                    // The tour's "Choose when" step points at date, time and repeat only: the
+                    // whole card is taller than the space left beside the tip on most phones.
+                    Column(modifier = Modifier.spotlightTarget(tourState, TOUR_SCHEDULE)) {
                     // Date Row
                     ScheduleRow(
                         icon = Icons.Outlined.CalendarMonth,
@@ -674,6 +678,8 @@ fun AddEditReminderScreen(
                         )
                     }
                     
+                    }
+
                     // Loop Toggle
                     Divider(
                         modifier = Modifier.padding(horizontal = 16.dp),

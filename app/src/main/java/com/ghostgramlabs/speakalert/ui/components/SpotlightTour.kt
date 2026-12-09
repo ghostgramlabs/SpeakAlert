@@ -1,6 +1,7 @@
 package com.ghostgramlabs.speakalert.ui.components
 
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -36,6 +37,10 @@ import androidx.compose.ui.composed
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.unit.toSize
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.CompositingStrategy
@@ -45,6 +50,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.boundsInRoot
+import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
@@ -70,7 +76,20 @@ data class SpotlightStep(val targetKey: String, val title: String, val body: Str
 class SpotlightTourState {
     internal val bounds = mutableStateMapOf<String, Rect>()
     internal val requesters = mutableStateMapOf<String, BringIntoViewRequester>()
+    internal var scrollState: ScrollState? = null
+    internal var viewport by mutableStateOf<Rect?>(null)
 }
+
+/**
+ * Marks the scrolling container the targets live in. Put it before `verticalScroll(scrollState)`
+ * so it measures the visible area, not the whole content. With it the tour centres each target
+ * in view; without it, it falls back to the minimal scroll of bringIntoView.
+ */
+fun Modifier.spotlightViewport(state: SpotlightTourState, scrollState: ScrollState): Modifier =
+    this.onGloballyPositioned {
+        state.scrollState = scrollState
+        state.viewport = it.boundsInRoot()
+    }
 
 @Composable
 fun rememberSpotlightTourState(): SpotlightTourState = remember { SpotlightTourState() }
@@ -88,7 +107,9 @@ fun Modifier.spotlightTarget(state: SpotlightTourState, key: String): Modifier =
     }
     this
         .bringIntoViewRequester(requester)
-        .onGloballyPositioned { state.bounds[key] = it.boundsInRoot() }
+        // Not boundsInRoot(): that is clipped to what is on screen, so a target below the fold
+        // reports an empty box and the tour could neither scroll to it nor ring it.
+        .onGloballyPositioned { state.bounds[key] = Rect(it.positionInRoot(), it.size.toSize()) }
 }
 
 /**
@@ -112,20 +133,47 @@ fun SpotlightTour(
     var index by rememberSaveable { mutableStateOf(0) }
     val step = available[index.coerceIn(0, available.lastIndex)]
 
+    val density = LocalDensity.current
+    val scrollMarginPx = with(density) { 24.dp.toPx() }
     LaunchedEffect(step.targetKey) {
-        state.requesters[step.targetKey]?.bringIntoView()
+        val scroll = state.scrollState
+        val viewport = state.viewport
+        val bounds = state.bounds[step.targetKey]
+        if (scroll != null && viewport != null && bounds != null) {
+            // Centre the target where the page allows it, so the tip card has room on one side.
+            // A target taller than the view is aligned to the top, below a small margin.
+            val delta = if (bounds.height + 2 * scrollMarginPx > viewport.height) {
+                bounds.top - viewport.top - scrollMarginPx
+            } else {
+                bounds.center.y - viewport.center.y
+            }
+            scroll.animateScrollTo((scroll.value + delta.roundToInt()).coerceIn(0, scroll.maxValue))
+        } else {
+            state.requesters[step.targetKey]?.bringIntoView()
+        }
     }
 
     var overlayOrigin by remember { mutableStateOf(Offset.Zero) }
-    val density = LocalDensity.current
+    var overlaySize by remember { mutableStateOf(Size.Zero) }
     val padPx = with(density) { 8.dp.toPx() }
+    val edgePx = with(density) { 4.dp.toPx() }
+    val safeTop = WindowInsets.safeDrawing.getTop(density) + edgePx
+    val safeBottom = WindowInsets.safeDrawing.getBottom(density) + edgePx
     val target = state.bounds[step.targetKey]?.let {
-        Rect(
+        val padded = Rect(
             left = it.left - overlayOrigin.x - padPx,
             top = it.top - overlayOrigin.y - padPx,
             right = it.right - overlayOrigin.x + padPx,
             bottom = it.bottom - overlayOrigin.y + padPx
         )
+        // Keep the ring on the visible screen: a target that runs off an edge or under a system
+        // bar is ringed only where it can be seen, never cut off mid-stroke.
+        if (overlaySize == Size.Zero) padded else Rect(
+            left = padded.left.coerceAtLeast(edgePx),
+            top = padded.top.coerceAtLeast(safeTop),
+            right = padded.right.coerceAtMost(overlaySize.width - edgePx),
+            bottom = padded.bottom.coerceAtMost(overlaySize.height - safeBottom)
+        ).takeIf { r -> r.width > 0f && r.height > 0f }
     }
     val ringColor = MaterialTheme.colorScheme.primary
     val arrowColor = Color.White
@@ -133,7 +181,10 @@ fun SpotlightTour(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .onGloballyPositioned { overlayOrigin = it.boundsInRoot().topLeft }
+            .onGloballyPositioned {
+                overlayOrigin = it.boundsInRoot().topLeft
+                overlaySize = it.size.toSize()
+            }
             // Swallow every touch: the screen behind is for looking at, not using, mid-tour.
             .pointerInput(Unit) { detectTapGestures { } }
     ) {
@@ -147,8 +198,8 @@ fun SpotlightTour(
         val cardTopPx = when {
             target == null -> (screenHeightPx - cardHeightPx) / 2f
             tipBelow -> (target.bottom + gapPx)
-                .coerceAtMost(screenHeightPx - cardHeightPx - marginPx)
-            else -> (target.top - gapPx - cardHeightPx).coerceAtLeast(marginPx)
+                .coerceAtMost(screenHeightPx - cardHeightPx - marginPx - safeBottom)
+            else -> (target.top - gapPx - cardHeightPx).coerceAtLeast(marginPx + safeTop)
         }
 
         Canvas(

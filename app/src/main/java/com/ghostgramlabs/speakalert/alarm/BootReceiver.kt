@@ -12,7 +12,13 @@ import com.ghostgramlabs.speakalert.widget.SpeakAlertWidgetUpdater
 import kotlinx.coroutines.launch
 
 /**
- * Receiver for BOOT_COMPLETED, TIME_CHANGED, and TIMEZONE_CHANGED broadcasts.
+ * Receiver for BOOT_COMPLETED and TIMEZONE_CHANGED broadcasts.
+ *
+ * Deliberately NOT registered for a clock change (Intent.ACTION_TIME_CHANGED, whose action string
+ * is "android.intent.action.TIME_SET"). Alarms set with RTC_WAKEUP follow the wall clock, so
+ * Android itself re-evaluates them when the time is set and rings any that became due. Running
+ * the worker as well would report those same reminders as missed while they ring, and phones
+ * send TIME_SET for every automatic network-time correction, not only manual changes.
  *
  * IMPORTANT: On Android 15+, BOOT_COMPLETED receivers CANNOT start restricted
  * foreground service types (including mediaPlayback). To comply, this receiver
@@ -23,7 +29,6 @@ import kotlinx.coroutines.launch
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action == Intent.ACTION_BOOT_COMPLETED ||
-            intent.action == Intent.ACTION_TIME_CHANGED ||
             intent.action == Intent.ACTION_TIMEZONE_CHANGED
         ) {
             val pendingResult = goAsync()

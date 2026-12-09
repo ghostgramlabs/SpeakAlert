@@ -1,0 +1,85 @@
+<en-US>
+• Fixed: deleted or dismissed reminders coming back in Missed and Done, with repeated "missed" notifications
+• Smaller and faster to start
+• The New reminder tour now highlights each step clearly on every screen
+</en-US>
+<ar>
+• إصلاح: عودة التذكيرات المحذوفة أو المتجاهَلة إلى «الفائتة» و«المنجزة» مع تكرار إشعارات «فائت»
+• أصغر حجمًا وأسرع في الفتح
+• جولة «تذكير جديد» تُبرز الآن كل خطوة بوضوح على كل الشاشات
+</ar>
+<bn-BD>
+• ঠিক করা হয়েছে: মুছে ফেলা বা বাতিল করা রিমাইন্ডার বারবার “মিস হয়েছে” নোটিফিকেশনসহ “মিস হওয়া” ও “সম্পন্ন” তালিকায় ফিরে আসত
+• আকারে ছোট, খোলে দ্রুত
+• “নতুন রিমাইন্ডার” ট্যুর এখন প্রতিটি ধাপ সব স্ক্রিনে স্পষ্টভাবে দেখায়
+</bn-BD>
+<de-DE>
+• Behoben: Gelöschte oder verworfene Erinnerungen kamen unter „Verpasst“ und „Erledigt“ zurück, mit wiederholten „Verpasst“-Benachrichtigungen
+• Kleiner und startet schneller
+• Die Tour für neue Erinnerungen hebt jetzt jeden Schritt auf jedem Bildschirm deutlich hervor
+</de-DE>
+<el-GR>
+• Διόρθωση: διαγραμμένες ή απορριφθείσες υπενθυμίσεις επέστρεφαν στις «Χαμένες» και «Ολοκληρωμένες» με επαναλαμβανόμενες ειδοποιήσεις
+• Μικρότερη και ταχύτερη στο άνοιγμα
+• Η περιήγηση «Νέα υπενθύμιση» επισημαίνει πλέον καθαρά κάθε βήμα σε κάθε οθόνη
+</el-GR>
+<es-ES>
+• Corregido: los recordatorios eliminados o descartados volvían a Perdidos y Hechos, con avisos de “perdido” repetidos
+• Más ligera y abre más rápido
+• El recorrido de Nuevo recordatorio ahora resalta bien cada paso en cualquier pantalla
+</es-ES>
+<fr-FR>
+• Corrigé : les rappels supprimés ou ignorés revenaient dans Manqués et Terminés, avec des notifications « manqué » répétées
+• Plus légère et plus rapide à ouvrir
+• La visite guidée « Nouveau rappel » met désormais bien en évidence chaque étape sur tous les écrans
+</fr-FR>
+<hi-IN>
+• ठीक किया: हटाए या खारिज किए गए रिमाइंडर बार-बार “छूटा” सूचना के साथ “छूटे” और “पूर्ण” में लौट आते थे
+• छोटा और तेज़ी से खुलने वाला ऐप
+• “नया रिमाइंडर” टूर अब हर स्क्रीन पर हर चरण को साफ़ दिखाता है
+</hi-IN>
+<id>
+• Diperbaiki: pengingat yang dihapus atau ditutup muncul lagi di Terlewat dan Selesai, dengan notifikasi “terlewat” berulang
+• Lebih kecil dan lebih cepat dibuka
+• Tur Pengingat baru kini menyorot setiap langkah dengan jelas di semua layar
+</id>
+<ja-JP>
+• 修正：削除・解除したリマインダーが「見逃し」と「完了」に戻り、見逃し通知が繰り返される問題
+• サイズを小さくし、起動を高速化
+• 「新しいリマインダー」のツアーが、どの画面でも各手順をはっきり示すように
+</ja-JP>
+<ml-IN>
+• പരിഹരിച്ചു: ഇല്ലാതാക്കിയതോ ഒഴിവാക്കിയതോ ആയ റിമൈൻഡറുകൾ ആവർത്തിച്ചുള്ള അറിയിപ്പുകളോടെ “നഷ്‌ടമായവ”, “പൂർത്തിയായവ” എന്നിവയിൽ തിരിച്ചുവന്നിരുന്നു
+• വലിപ്പം കുറഞ്ഞു, വേഗത്തിൽ തുറക്കുന്നു
+• “പുതിയ റിമൈൻഡർ” ടൂർ ഇപ്പോൾ ഓരോ ഘട്ടവും എല്ലാ സ്ക്രീനിലും വ്യക്തമായി കാണിക്കുന്നു
+</ml-IN>
+<pt-BR>
+• Corrigido: lembretes excluídos ou dispensados voltavam em Perdidos e Concluídos, com avisos de “perdido” repetidos
+• Mais leve e abre mais rápido
+• O tour de Novo lembrete agora destaca cada etapa com clareza em qualquer tela
+</pt-BR>
+<ru-RU>
+• Исправлено: удалённые или закрытые напоминания возвращались в «Пропущенные» и «Выполненные» с повторными уведомлениями
+• Меньше размер, быстрее запуск
+• Обучающий тур «Новое напоминание» теперь чётко выделяет каждый шаг на любом экране
+</ru-RU>
+<ta-IN>
+• சரிசெய்யப்பட்டது: நீக்கிய அல்லது நிராகரித்த நினைவூட்டல்கள் திரும்பத் திரும்ப அறிவிப்புடன் “தவறியவை”, “முடிந்தவை” பட்டியல்களில் வந்தன
+• அளவில் சிறியது, வேகமாகத் திறக்கும்
+• “புதிய நினைவூட்டல்” வழிகாட்டி இப்போது ஒவ்வொரு படியையும் எல்லா திரைகளிலும் தெளிவாகக் காட்டுகிறது
+</ta-IN>
+<te-IN>
+• సరిచేశాం: తొలగించిన లేదా తీసివేసిన రిమైండర్‌లు పదే పదే నోటిఫికేషన్‌లతో “మిస్ అయినవి”, “పూర్తయినవి”లో తిరిగి వచ్చేవి
+• పరిమాణం తగ్గింది, వేగంగా తెరుచుకుంటుంది
+• “కొత్త రిమైండర్” టూర్ ఇప్పుడు ప్రతి దశను అన్ని స్క్రీన్‌లలో స్పష్టంగా చూపిస్తుంది
+</te-IN>
+<tr-TR>
+• Düzeltildi: silinen veya kapatılan hatırlatıcılar tekrarlanan “kaçırıldı” bildirimleriyle Kaçırılan ve Tamamlanan sekmelerine geri geliyordu
+• Daha küçük, daha hızlı açılıyor
+• Yeni hatırlatıcı turu artık her adımı her ekranda net biçimde vurguluyor
+</tr-TR>
+<vi>
+• Đã sửa: lời nhắc đã xoá hoặc bỏ qua quay lại trong Bỏ lỡ và Đã xong, kèm thông báo “bị lỡ” lặp lại
+• Nhẹ hơn và mở nhanh hơn
+• Hướng dẫn Lời nhắc mới giờ làm nổi bật rõ từng bước trên mọi màn hình
+</vi>

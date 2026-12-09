@@ -3,6 +3,18 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.55 - 2026-12-08
+
+- The New reminder tour highlights each step properly. "Choose when" ran under the navigation
+  bar and covered the whole schedule card, and the ring around Save went past the screen edges.
+  Steps further down the page were measured as empty while still off screen, so the tour could
+  not scroll to them. Each step is now centred on screen with room for its tip, "Choose when"
+  points at just date, time and repeat, and the ring always stays inside the visible screen.
+- The first Google Play release since 2.0.53: it also brings everything in 2.0.54 below.
+- Removed a clock-change entry from the manifest that never matched a real broadcast. Android
+  already rings alarms that a clock change makes due; listening for it as well would have
+  reported those reminders as missed while they rang. No change in behaviour.
+
 ## 2.0.54 - 2026-12-08
 
 - Fixed one-time reminders coming back after you deleted or dismissed them. Three gaps added up:
