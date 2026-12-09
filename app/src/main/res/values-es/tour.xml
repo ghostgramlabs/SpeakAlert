@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Omitir</string>
+    <string name="tour_done">Entendido</string>
+    <string name="tour_voice_title">Graba tu voz</string>
+    <string name="tour_voice_body">Toca el micrófono y di tu recordatorio. A la hora que elijas, SpeakAlert reproduce tu propia voz.</string>
+    <string name="tour_audio_title">O usa un archivo de audio</string>
+    <string name="tour_audio_body">Elige una canción, un sonido o un mensaje de voz que ya tengas en tu teléfono. Se reproduce cuando suena el recordatorio.</string>
+    <string name="tour_typed_title">O simplemente escríbelo</string>
+    <string name="tour_typed_body">Escribe lo que quieres escuchar, por ejemplo “Tomar la medicina”. Tu teléfono lo lee en voz alta a la hora del recordatorio. Si también grabaste tu voz o elegiste un archivo, se reproduce eso en su lugar.</string>
+    <string name="tour_typed_body_speech_off">Escribe tu recordatorio, por ejemplo “Tomar la medicina”. Aparece en pantalla a la hora del recordatorio. Para escucharlo en voz alta, activa “Leer recordatorios escritos automáticamente” en Ajustes.</string>
+    <string name="tour_schedule_title">Elige cuándo</string>
+    <string name="tour_schedule_body">Pon la fecha y la hora. Usa Repetir para recordatorios diarios, semanales y más.</string>
+    <string name="tour_save_title">Guárdalo</string>
+    <string name="tour_save_body">Toca Guardar. ¡Listo! A esa hora, SpeakAlert dirá tu recordatorio.</string>
+    <string name="tour_replay">Ver el recorrido de Nuevo recordatorio</string>
+    <string name="tour_replay_toast">El recorrido aparecerá la próxima vez que añadas un recordatorio.</string>
+    <string name="wn_tour_title">Un recorrido guiado para nuevos recordatorios</string>
+    <string name="wn_tour_desc">La primera vez que añadas un recordatorio, un breve recorrido te señala cada opción: grabar tu voz, elegir un archivo de audio o escribir un mensaje para que el teléfono lo lea en voz alta. Para verlo de nuevo, toca ? en la pantalla principal y luego “Ver el recorrido de Nuevo recordatorio”.</string>
+</resources>

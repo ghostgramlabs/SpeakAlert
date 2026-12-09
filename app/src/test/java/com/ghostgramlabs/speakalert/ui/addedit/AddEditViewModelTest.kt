@@ -98,6 +98,7 @@ class AddEditViewModelTest {
         whenever(settingsRepository.showAudioFileSection).thenReturn(MutableStateFlow(true))
         whenever(settingsRepository.showTypedReminderSection).thenReturn(MutableStateFlow(true))
         whenever(settingsRepository.showShortLabelSection).thenReturn(MutableStateFlow(true))
+        whenever(settingsRepository.addReminderTourShown).thenReturn(MutableStateFlow(true))
         whenever(settingsRepository.defaultMissedPolicy).thenReturn(MutableStateFlow("SKIP_TO_NEXT"))
         
         viewModel = AddEditViewModel(

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">এড়িয়ে যান</string>
+    <string name="tour_done">বুঝেছি</string>
+    <string name="tour_voice_title">নিজের কণ্ঠ রেকর্ড করুন</string>
+    <string name="tour_voice_body">মাইকে ট্যাপ করে রিমাইন্ডারটি বলুন। আপনার বেছে নেওয়া সময়ে SpeakAlert আপনার নিজের কণ্ঠ শোনাবে।</string>
+    <string name="tour_audio_title">অথবা অডিও ফাইল ব্যবহার করুন</string>
+    <string name="tour_audio_body">ফোনে আগে থেকে রাখা কোনো গান, শব্দ বা ভয়েস মেসেজ বেছে নিন। রিমাইন্ডার বাজলে সেটি চলবে।</string>
+    <string name="tour_typed_title">অথবা শুধু লিখে দিন</string>
+    <string name="tour_typed_body">যা শুনতে চান তা লিখুন, যেমন “ওষুধ খেতে হবে”। রিমাইন্ডারের সময় ফোন এটি জোরে পড়ে শোনাবে। কণ্ঠ রেকর্ড করলে বা ফাইল বেছে নিলে তার বদলে সেটিই চলবে।</string>
+    <string name="tour_typed_body_speech_off">রিমাইন্ডার লিখুন, যেমন “ওষুধ খেতে হবে”। রিমাইন্ডারের সময় এটি স্ক্রিনে দেখাবে। জোরে শুনতে চাইলে সেটিংসে “লেখা রিমাইন্ডার নিজে থেকে পড়ে শোনান” চালু করুন।</string>
+    <string name="tour_schedule_title">কখন, বেছে নিন</string>
+    <string name="tour_schedule_body">তারিখ ও সময় ঠিক করুন। প্রতিদিন, প্রতি সপ্তাহ ইত্যাদির জন্য পুনরাবৃত্তি ব্যবহার করুন।</string>
+    <string name="tour_save_title">সংরক্ষণ করুন</string>
+    <string name="tour_save_body">“সংরক্ষণ করুন”-এ ট্যাপ করুন। ব্যস: সেই সময়ে SpeakAlert আপনার রিমাইন্ডার বলবে।</string>
+    <string name="tour_replay">নতুন রিমাইন্ডার ট্যুর দেখান</string>
+    <string name="tour_replay_toast">পরের বার রিমাইন্ডার যোগ করলে ট্যুরটি দেখাবে।</string>
+    <string name="wn_tour_title">নতুন রিমাইন্ডারের জন্য গাইডেড ট্যুর</string>
+    <string name="wn_tour_desc">প্রথমবার রিমাইন্ডার যোগ করলে একটি ছোট ট্যুর প্রতিটি বিকল্প দেখায়: নিজের কণ্ঠ রেকর্ড করুন, অডিও ফাইল বেছে নিন, বা এমন মেসেজ লিখুন যা ফোন জোরে পড়ে শোনাবে। আবার দেখতে হোম স্ক্রিনে ?-এ ট্যাপ করুন, তারপর “নতুন রিমাইন্ডার ট্যুর দেখান”।</string>
+</resources>

@@ -59,6 +59,10 @@ import com.ghostgramlabs.speakalert.domain.models.RecurrenceType
 import com.ghostgramlabs.speakalert.ui.components.PremiumHeaderCard
 import com.ghostgramlabs.speakalert.ui.components.PremiumScreenBackground
 import com.ghostgramlabs.speakalert.ui.components.SectionCard
+import com.ghostgramlabs.speakalert.ui.components.SpotlightStep
+import com.ghostgramlabs.speakalert.ui.components.SpotlightTour
+import com.ghostgramlabs.speakalert.ui.components.rememberSpotlightTourState
+import com.ghostgramlabs.speakalert.ui.components.spotlightTarget
 import com.ghostgramlabs.speakalert.ui.components.SystemDatePickerDialog
 import com.ghostgramlabs.speakalert.ui.components.SystemTimePickerDialog
 import com.ghostgramlabs.speakalert.ui.components.shouldUseSystemDateTimePickers
@@ -213,6 +217,9 @@ fun AddEditReminderScreen(
         )
     }
 
+    val tourState = rememberSpotlightTourState()
+    val showTour by viewModel.showAddReminderTour.collectAsState()
+    Box(modifier = Modifier.fillMaxSize()) {
     Scaffold(
         containerColor = Color.Transparent,
         topBar = {
@@ -318,7 +325,8 @@ fun AddEditReminderScreen(
                         playbackProgress = uiState.playbackProgress,
                         onSeek = { viewModel.seekTo(it) },
                         recordingElapsedSeconds = uiState.recordingElapsedSeconds,
-                        currentAmplitude = uiState.currentAmplitude
+                        currentAmplitude = uiState.currentAmplitude,
+                        modifier = Modifier.spotlightTarget(tourState, TOUR_VOICE)
                         )
                     }
 
@@ -335,7 +343,9 @@ fun AddEditReminderScreen(
                     // 3. Choose Audio File section (new feature extension)
                     if (showAudioFileSection) {
                         Surface(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .spotlightTarget(tourState, TOUR_AUDIO_FILE),
                         shape = RoundedCornerShape(20.dp),
                         color = MaterialTheme.colorScheme.surfaceColorAtElevation(1.dp),
                         border = androidx.compose.foundation.BorderStroke(
@@ -477,7 +487,8 @@ fun AddEditReminderScreen(
                         placeholder = { Text(stringResource(R.string.ae_msg_placeholder)) },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 120.dp, max = 200.dp),
+                            .heightIn(min = 120.dp, max = 200.dp)
+                            .spotlightTarget(tourState, TOUR_TYPED),
                         minLines = 4,
                         maxLines = 6,
                         shape = RoundedCornerShape(12.dp),
@@ -584,7 +595,9 @@ fun AddEditReminderScreen(
                     Spacer(modifier = Modifier.height(14.dp))
 
                     Surface(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .spotlightTarget(tourState, TOUR_SCHEDULE),
                         shape = RoundedCornerShape(20.dp),
                         color = MaterialTheme.colorScheme.surfaceColorAtElevation(1.dp),
                         border = androidx.compose.foundation.BorderStroke(
@@ -897,7 +910,8 @@ fun AddEditReminderScreen(
                 onClick = { viewModel.saveReminder() },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 56.dp),
+                    .heightIn(min = 56.dp)
+                    .spotlightTarget(tourState, TOUR_SAVE),
                 enabled = !uiState.isSaving && !uiState.saveCompleted,
                 shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(
@@ -927,7 +941,53 @@ fun AddEditReminderScreen(
         }
         }
     }
+
+    // First new reminder only: walk through the three ways to give a reminder its sound, then
+    // when it fires and how to save. Help > "Show the Add Reminder tour" brings it back.
+    if (showTour && reminderId == -1L && !uiState.isRecording && !uiState.saveCompleted) {
+        SpotlightTour(
+            state = tourState,
+            steps = listOf(
+                SpotlightStep(
+                    TOUR_VOICE,
+                    stringResource(R.string.tour_voice_title),
+                    stringResource(R.string.tour_voice_body)
+                ),
+                SpotlightStep(
+                    TOUR_AUDIO_FILE,
+                    stringResource(R.string.tour_audio_title),
+                    stringResource(R.string.tour_audio_body)
+                ),
+                SpotlightStep(
+                    TOUR_TYPED,
+                    stringResource(R.string.tour_typed_title),
+                    stringResource(
+                        if (uiState.isTextToSpeechEnabled) R.string.tour_typed_body
+                        else R.string.tour_typed_body_speech_off
+                    )
+                ),
+                SpotlightStep(
+                    TOUR_SCHEDULE,
+                    stringResource(R.string.tour_schedule_title),
+                    stringResource(R.string.tour_schedule_body)
+                ),
+                SpotlightStep(
+                    TOUR_SAVE,
+                    stringResource(R.string.tour_save_title),
+                    stringResource(R.string.tour_save_body)
+                )
+            ),
+            onFinish = { viewModel.markAddReminderTourShown() }
+        )
+    }
+    }
 }
+
+private const val TOUR_VOICE = "voice"
+private const val TOUR_AUDIO_FILE = "audio_file"
+private const val TOUR_TYPED = "typed"
+private const val TOUR_SCHEDULE = "schedule"
+private const val TOUR_SAVE = "save"
 
 @Composable
 private fun ScheduleRow(

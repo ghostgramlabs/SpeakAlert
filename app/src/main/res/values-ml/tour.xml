@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">ഒഴിവാക്കുക</string>
+    <string name="tour_done">മനസ്സിലായി</string>
+    <string name="tour_voice_title">നിങ്ങളുടെ ശബ്ദം റെക്കോർഡ് ചെയ്യുക</string>
+    <string name="tour_voice_body">മൈക്കിൽ ടാപ്പ് ചെയ്ത് റിമൈൻഡർ പറയുക. നിങ്ങൾ തിരഞ്ഞെടുത്ത സമയത്ത് SpeakAlert നിങ്ങളുടെ സ്വന്തം ശബ്ദം കേൾപ്പിക്കും.</string>
+    <string name="tour_audio_title">അല്ലെങ്കിൽ ഓഡിയോ ഫയൽ ഉപയോഗിക്കുക</string>
+    <string name="tour_audio_body">ഫോണിൽ ഇതിനകം ഉള്ള പാട്ട്, ശബ്ദം അല്ലെങ്കിൽ വോയ്സ് മെസേജ് തിരഞ്ഞെടുക്കുക. റിമൈൻഡർ വരുമ്പോൾ അത് പ്ലേ ചെയ്യും.</string>
+    <string name="tour_typed_title">അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്താൽ മതി</string>
+    <string name="tour_typed_body">കേൾക്കേണ്ടത് എഴുതുക, ഉദാ. “മരുന്ന് കഴിക്കണം”. റിമൈൻഡർ സമയത്ത് ഫോൺ അത് ഉറക്കെ വായിക്കും. ശബ്ദം റെക്കോർഡ് ചെയ്യുകയോ ഫയൽ തിരഞ്ഞെടുക്കുകയോ ചെയ്തിട്ടുണ്ടെങ്കിൽ, പകരം അതാണ് പ്ലേ ചെയ്യുക.</string>
+    <string name="tour_typed_body_speech_off">റിമൈൻഡർ എഴുതുക, ഉദാ. “മരുന്ന് കഴിക്കണം”. റിമൈൻഡർ സമയത്ത് അത് സ്ക്രീനിൽ കാണിക്കും. ഉറക്കെ കേൾക്കാൻ ക്രമീകരണങ്ങളിൽ “എഴുതിയ റിമൈൻഡറുകൾ തനിയെ വായിച്ചുകേൾപ്പിക്കുക” ഓണാക്കുക.</string>
+    <string name="tour_schedule_title">എപ്പോൾ എന്ന് തിരഞ്ഞെടുക്കുക</string>
+    <string name="tour_schedule_body">തീയതിയും സമയവും സജ്ജമാക്കുക. ദിവസവും, എല്ലാ ആഴ്ചയും മറ്റും ആവർത്തിക്കാൻ ആവർത്തനം ഉപയോഗിക്കുക.</string>
+    <string name="tour_save_title">സേവ് ചെയ്യുക</string>
+    <string name="tour_save_body">സേവ് ടാപ്പ് ചെയ്യുക. അത്ര തന്നെ: ആ സമയത്ത് SpeakAlert നിങ്ങളുടെ റിമൈൻഡർ പറയും.</string>
+    <string name="tour_replay">പുതിയ റിമൈൻഡർ ടൂർ കാണിക്കുക</string>
+    <string name="tour_replay_toast">അടുത്ത തവണ റിമൈൻഡർ ചേർക്കുമ്പോൾ ടൂർ കാണിക്കും.</string>
+    <string name="wn_tour_title">പുതിയ റിമൈൻഡറുകൾക്ക് ഗൈഡഡ് ടൂർ</string>
+    <string name="wn_tour_desc">ആദ്യമായി റിമൈൻഡർ ചേർക്കുമ്പോൾ, ഒരു ചെറിയ ടൂർ ഓരോ ഓപ്ഷനും കാണിക്കും: ശബ്ദം റെക്കോർഡ് ചെയ്യുക, ഓഡിയോ ഫയൽ തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ ഫോൺ ഉറക്കെ വായിക്കുന്ന സന്ദേശം ടൈപ്പ് ചെയ്യുക. വീണ്ടും കാണാൻ ഹോം സ്ക്രീനിൽ ? ടാപ്പ് ചെയ്ത് “പുതിയ റിമൈൻഡർ ടൂർ കാണിക്കുക” ടാപ്പ് ചെയ്യുക.</string>
+</resources>

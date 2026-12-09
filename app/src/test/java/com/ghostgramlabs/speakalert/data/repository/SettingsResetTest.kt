@@ -37,6 +37,7 @@ class SettingsResetTest {
         repository.setPauseRemindersUntil(123_456L)
         repository.setLastWhatsNewVersionShown("2.0.46")
         repository.setBatteryOptimizationPromptShown(true)
+        repository.setAddReminderTourShown(true)
 
         repository.resetToDefaults()
 
@@ -56,5 +57,6 @@ class SettingsResetTest {
         assertEquals(123_456L, repository.pauseRemindersUntil.first())
         assertEquals("2.0.46", repository.lastWhatsNewVersionShown.first())
         assertTrue(repository.batteryOptimizationPromptShown.first())
+        assertTrue(repository.addReminderTourShown.first())
     }
 }

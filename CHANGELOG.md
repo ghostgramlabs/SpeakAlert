@@ -3,6 +3,15 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.53 - 2026-12-08
+
+- The first time you add a reminder, a short tour dims the screen and points at each part in turn:
+  record your voice, choose an audio file, or type a message for the phone to read out loud, then
+  pick the time and save. Skip ends it at any step. Help > "Show the New reminder tour" brings it
+  back the next time you add a reminder. Sections hidden in Settings > Reminder form are left out,
+  and the typed-message tip says how to turn on spoken text when it is off. In all 17 languages.
+- What's new describes the tour for people updating from 2.0.52.
+
 ## 2.0.52 - 2026-11-22
 
 - SpeakAlert can be installed on tablets, desktops and TVs without a microphone: the microphone is

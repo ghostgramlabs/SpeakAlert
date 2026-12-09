@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Bỏ qua</string>
+    <string name="tour_done">Đã hiểu</string>
+    <string name="tour_voice_title">Ghi âm giọng của bạn</string>
+    <string name="tour_voice_body">Chạm vào micrô và nói lời nhắc. Đến giờ bạn chọn, SpeakAlert phát lại chính giọng của bạn.</string>
+    <string name="tour_audio_title">Hoặc dùng tệp âm thanh</string>
+    <string name="tour_audio_body">Chọn một bài hát, âm thanh hoặc tin nhắn thoại đã có trong điện thoại. Tệp sẽ phát khi lời nhắc đến giờ.</string>
+    <string name="tour_typed_title">Hoặc chỉ cần gõ</string>
+    <string name="tour_typed_body">Viết điều bạn muốn nghe, ví dụ “Uống thuốc”. Điện thoại sẽ đọc to vào giờ nhắc. Nếu bạn cũng đã ghi âm giọng hoặc chọn tệp, thì tệp đó sẽ phát thay thế.</string>
+    <string name="tour_typed_body_speech_off">Viết lời nhắc, ví dụ “Uống thuốc”. Lời nhắc hiện trên màn hình khi đến giờ. Để nghe đọc to, hãy bật “Tự động đọc lời nhắc văn bản” trong Cài đặt.</string>
+    <string name="tour_schedule_title">Chọn thời gian</string>
+    <string name="tour_schedule_body">Đặt ngày và giờ. Dùng Lặp lại để nhắc mỗi ngày, mỗi tuần và hơn thế.</string>
+    <string name="tour_save_title">Lưu lại</string>
+    <string name="tour_save_body">Chạm Lưu. Vậy là xong: đến giờ đó, SpeakAlert sẽ nói lời nhắc của bạn.</string>
+    <string name="tour_replay">Xem hướng dẫn Lời nhắc mới</string>
+    <string name="tour_replay_toast">Hướng dẫn sẽ hiện vào lần tới bạn thêm lời nhắc.</string>
+    <string name="wn_tour_title">Hướng dẫn cho lời nhắc mới</string>
+    <string name="wn_tour_desc">Lần đầu bạn thêm lời nhắc, một hướng dẫn ngắn sẽ chỉ từng lựa chọn: ghi âm giọng nói, chọn tệp âm thanh, hoặc gõ tin nhắn để điện thoại đọc to. Để xem lại, chạm ? trên màn hình chính, rồi chạm “Xem hướng dẫn Lời nhắc mới”.</string>
+</resources>

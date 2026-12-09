@@ -71,6 +71,8 @@ class SettingsRepository internal constructor(
         val BATTERY_OPTIMIZATION_PROMPT_SHOWN = booleanPreferencesKey("battery_optimization_prompt_shown")
         val BATTERY_GUIDANCE_DISMISSED = booleanPreferencesKey("battery_guidance_dismissed")
         val LAST_WHATS_NEW_VERSION_SHOWN = stringPreferencesKey("last_whats_new_version_shown")
+        /** The Add Reminder spotlight tour ran (finished or skipped); Help can show it again. */
+        val ADD_REMINDER_TOUR_SHOWN = booleanPreferencesKey("add_reminder_tour_shown")
 
         // In-app rating prompt tracking
         val APP_OPEN_COUNT = intPreferencesKey("app_open_count")
@@ -404,6 +406,12 @@ class SettingsRepository internal constructor(
     suspend fun resetToDefaults() {
         dataStore.edit { prefs -> USER_SETTING_KEYS.forEach { prefs.remove(it) } }
         cacheClockOverride(null)
+    }
+
+    val addReminderTourShown: Flow<Boolean> = dataStore.data.map { it[ADD_REMINDER_TOUR_SHOWN] ?: false }
+
+    suspend fun setAddReminderTourShown(shown: Boolean) {
+        dataStore.edit { it[ADD_REMINDER_TOUR_SHOWN] = shown }
     }
 
     val lastBootTimestamp: Flow<Long> = dataStore.data.map { it[LAST_BOOT_TIMESTAMP] ?: 0L }

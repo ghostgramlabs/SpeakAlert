@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Skip</string>
+    <string name="tour_done">Got it</string>
+    <string name="tour_voice_title">Record your voice</string>
+    <string name="tour_voice_body">Tap the microphone and say your reminder. At the time you pick, SpeakAlert plays your own voice back to you.</string>
+    <string name="tour_audio_title">Or use an audio file</string>
+    <string name="tour_audio_body">Pick a song, sound or voice message already saved on your phone. It plays when the reminder goes off.</string>
+    <string name="tour_typed_title">Or just type it</string>
+    <string name="tour_typed_body">Write what you want to hear, like “Take your medicine”. Your phone reads it out loud at the reminder time. If you also recorded your voice or chose a file, that plays instead.</string>
+    <string name="tour_typed_body_speech_off">Write your reminder, like “Take your medicine”. It shows on screen at the reminder time. To hear it read out loud, turn on “Speak typed reminders automatically” in Settings.</string>
+    <string name="tour_schedule_title">Choose when</string>
+    <string name="tour_schedule_body">Set the date and time. Use Repeat for reminders every day, every week and more.</string>
+    <string name="tour_save_title">Save it</string>
+    <string name="tour_save_body">Tap Save. That’s it: at that time, SpeakAlert speaks your reminder.</string>
+    <string name="tour_replay">Show the New reminder tour</string>
+    <string name="tour_replay_toast">The tour will show the next time you add a reminder.</string>
+    <string name="wn_tour_title">A guided tour for new reminders</string>
+    <string name="wn_tour_desc">The first time you add a reminder, a short tour points at each option: record your voice, choose an audio file, or type a message for your phone to read out loud. To see it again, tap ? on the home screen, then “Show the New reminder tour”.</string>
+</resources>

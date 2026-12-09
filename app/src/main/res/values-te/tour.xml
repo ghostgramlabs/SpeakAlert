@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">దాటవేయి</string>
+    <string name="tour_done">అర్థమైంది</string>
+    <string name="tour_voice_title">మీ గొంతు రికార్డ్ చేయండి</string>
+    <string name="tour_voice_body">మైక్‌ను ట్యాప్ చేసి మీ రిమైండర్ చెప్పండి. మీరు ఎంచుకున్న సమయంలో SpeakAlert మీ సొంత గొంతునే వినిపిస్తుంది.</string>
+    <string name="tour_audio_title">లేదా ఆడియో ఫైల్ ఉపయోగించండి</string>
+    <string name="tour_audio_body">ఫోన్‌లో ఇప్పటికే ఉన్న పాట, శబ్దం లేదా వాయిస్ మెసేజ్‌ను ఎంచుకోండి. రిమైండర్ మోగినప్పుడు అది ప్లే అవుతుంది.</string>
+    <string name="tour_typed_title">లేదా టైప్ చేయండి</string>
+    <string name="tour_typed_body">మీరు వినాలనుకున్నది రాయండి, ఉదా. “మందు వేసుకోవాలి”. రిమైండర్ సమయంలో ఫోన్ దాన్ని బిగ్గరగా చదివి వినిపిస్తుంది. మీరు గొంతు రికార్డ్ చేసినా లేదా ఫైల్ ఎంచుకున్నా, దాని బదులు అదే ప్లే అవుతుంది.</string>
+    <string name="tour_typed_body_speech_off">మీ రిమైండర్ రాయండి, ఉదా. “మందు వేసుకోవాలి”. రిమైండర్ సమయంలో అది స్క్రీన్‌పై కనిపిస్తుంది. బిగ్గరగా వినాలంటే సెట్టింగ్‌లలో “రాసిన రిమైండర్‌లను ఆటోమేటిక్‌గా చదివి వినిపించు” ఆన్ చేయండి.</string>
+    <string name="tour_schedule_title">ఎప్పుడో ఎంచుకోండి</string>
+    <string name="tour_schedule_body">తేదీ, సమయం సెట్ చేయండి. రోజూ, ప్రతి వారం వంటి వాటికి పునరావృతం ఉపయోగించండి.</string>
+    <string name="tour_save_title">సేవ్ చేయండి</string>
+    <string name="tour_save_body">“సేవ్ చేయి”ని ట్యాప్ చేయండి. అంతే: ఆ సమయంలో SpeakAlert మీ రిమైండర్ చెబుతుంది.</string>
+    <string name="tour_replay">కొత్త రిమైండర్ టూర్ చూపించు</string>
+    <string name="tour_replay_toast">తర్వాతిసారి రిమైండర్ జోడించినప్పుడు టూర్ కనిపిస్తుంది.</string>
+    <string name="wn_tour_title">కొత్త రిమైండర్‌ల కోసం గైడెడ్ టూర్</string>
+    <string name="wn_tour_desc">మొదటిసారి రిమైండర్ జోడించినప్పుడు, ఒక చిన్న టూర్ ప్రతి ఎంపికను చూపిస్తుంది: మీ గొంతు రికార్డ్ చేయడం, ఆడియో ఫైల్ ఎంచుకోవడం, లేదా ఫోన్ బిగ్గరగా చదివే మెసేజ్ టైప్ చేయడం. మళ్లీ చూడాలంటే హోమ్ స్క్రీన్‌పై ? ట్యాప్ చేసి, ఆపై “కొత్త రిమైండర్ టూర్ చూపించు” ట్యాప్ చేయండి.</string>
+</resources>

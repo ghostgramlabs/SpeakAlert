@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">تخطٍّ</string>
+    <string name="tour_done">فهمت</string>
+    <string name="tour_voice_title">سجّل صوتك</string>
+    <string name="tour_voice_body">اضغط على الميكروفون وقل تذكيرك. في الوقت الذي تختاره، يشغّل SpeakAlert صوتك أنت.</string>
+    <string name="tour_audio_title">أو استخدم ملفًا صوتيًا</string>
+    <string name="tour_audio_body">اختر أغنية أو صوتًا أو رسالة صوتية محفوظة على هاتفك. يُشغَّل عند حلول التذكير.</string>
+    <string name="tour_typed_title">أو اكتبه ببساطة</string>
+    <string name="tour_typed_body">اكتب ما تريد سماعه، مثل «تناول الدواء». يقرؤه هاتفك بصوت عالٍ في وقت التذكير. إذا سجّلت صوتك أيضًا أو اخترت ملفًا، فسيُشغَّل بدلًا منه.</string>
+    <string name="tour_typed_body_speech_off">اكتب تذكيرك، مثل «تناول الدواء». يظهر على الشاشة في وقت التذكير. لسماعه بصوت عالٍ، فعّل «نطق التذكيرات المكتوبة تلقائيًا» في الإعدادات.</string>
+    <string name="tour_schedule_title">اختر الوقت</string>
+    <string name="tour_schedule_body">حدّد التاريخ والوقت. استخدم التكرار لتذكيرات يومية أو أسبوعية وغيرها.</string>
+    <string name="tour_save_title">احفظه</string>
+    <string name="tour_save_body">اضغط حفظ. هذا كل شيء: في ذلك الوقت، ينطق SpeakAlert تذكيرك.</string>
+    <string name="tour_replay">عرض جولة تذكير جديد</string>
+    <string name="tour_replay_toast">ستظهر الجولة في المرة القادمة التي تضيف فيها تذكيرًا.</string>
+    <string name="wn_tour_title">جولة إرشادية للتذكيرات الجديدة</string>
+    <string name="wn_tour_desc">عند إضافة تذكير لأول مرة، تعرض جولة قصيرة كل خيار: تسجيل صوتك أو اختيار ملف صوتي أو كتابة رسالة يقرؤها هاتفك بصوت عالٍ. لمشاهدتها مجددًا، اضغط ? في الشاشة الرئيسية ثم «عرض جولة تذكير جديد».</string>
+</resources>

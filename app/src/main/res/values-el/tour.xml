@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Παράλειψη</string>
+    <string name="tour_done">Εντάξει</string>
+    <string name="tour_voice_title">Ηχογραφήστε τη φωνή σας</string>
+    <string name="tour_voice_body">Πατήστε το μικρόφωνο και πείτε την υπενθύμισή σας. Την ώρα που θα επιλέξετε, το SpeakAlert παίζει τη δική σας φωνή.</string>
+    <string name="tour_audio_title">Ή χρησιμοποιήστε αρχείο ήχου</string>
+    <string name="tour_audio_body">Επιλέξτε ένα τραγούδι, έναν ήχο ή ένα φωνητικό μήνυμα που υπάρχει ήδη στο τηλέφωνο. Παίζει όταν χτυπήσει η υπενθύμιση.</string>
+    <string name="tour_typed_title">Ή απλώς πληκτρολογήστε</string>
+    <string name="tour_typed_body">Γράψτε αυτό που θέλετε να ακούσετε, π.χ. «Πάρε το φάρμακο». Το τηλέφωνο το διαβάζει δυνατά την ώρα της υπενθύμισης. Αν ηχογραφήσατε και φωνή ή επιλέξατε αρχείο, παίζει εκείνο.</string>
+    <string name="tour_typed_body_speech_off">Γράψτε την υπενθύμισή σας, π.χ. «Πάρε το φάρμακο». Εμφανίζεται στην οθόνη την ώρα της υπενθύμισης. Για να τη διαβάζει δυνατά, ενεργοποιήστε την «Αυτόματη εκφώνηση υπενθυμίσεων κειμένου» στις Ρυθμίσεις.</string>
+    <string name="tour_schedule_title">Επιλέξτε πότε</string>
+    <string name="tour_schedule_body">Ορίστε ημερομηνία και ώρα. Με την Επανάληψη, η υπενθύμιση έρχεται κάθε μέρα, κάθε εβδομάδα και άλλα.</string>
+    <string name="tour_save_title">Αποθηκεύστε</string>
+    <string name="tour_save_body">Πατήστε Αποθήκευση. Αυτό ήταν: εκείνη την ώρα, το SpeakAlert εκφωνεί την υπενθύμισή σας.</string>
+    <string name="tour_replay">Εμφάνιση ξενάγησης «Νέα υπενθύμιση»</string>
+    <string name="tour_replay_toast">Η ξενάγηση θα εμφανιστεί την επόμενη φορά που θα προσθέσετε υπενθύμιση.</string>
+    <string name="wn_tour_title">Ξενάγηση για νέες υπενθυμίσεις</string>
+    <string name="wn_tour_desc">Την πρώτη φορά που προσθέτετε υπενθύμιση, μια σύντομη ξενάγηση δείχνει κάθε επιλογή: ηχογράφηση φωνής, επιλογή αρχείου ήχου ή μήνυμα που θα διαβάσει δυνατά το τηλέφωνο. Για να τη δείτε ξανά, πατήστε ? στην αρχική οθόνη και μετά «Εμφάνιση ξενάγησης «Νέα υπενθύμιση»».</string>
+</resources>

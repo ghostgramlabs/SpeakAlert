@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">छोड़ें</string>
+    <string name="tour_done">समझ गए</string>
+    <string name="tour_voice_title">अपनी आवाज़ रिकॉर्ड करें</string>
+    <string name="tour_voice_body">माइक पर टैप करें और अपना रिमाइंडर बोलें। आपके चुने समय पर SpeakAlert आपकी अपनी आवाज़ सुनाता है।</string>
+    <string name="tour_audio_title">या कोई ऑडियो फ़ाइल चुनें</string>
+    <string name="tour_audio_body">फ़ोन में पहले से सेव कोई गाना, आवाज़ या वॉइस मैसेज चुनें। रिमाइंडर बजने पर वही चलेगा।</string>
+    <string name="tour_typed_title">या बस लिख दें</string>
+    <string name="tour_typed_body">जो सुनना चाहते हैं वह लिखें, जैसे “दवा लेनी है”। रिमाइंडर के समय फ़ोन इसे ज़ोर से पढ़कर सुनाता है। अगर आपने आवाज़ भी रिकॉर्ड की है या फ़ाइल चुनी है, तो उसकी जगह वही चलेगी।</string>
+    <string name="tour_typed_body_speech_off">अपना रिमाइंडर लिखें, जैसे “दवा लेनी है”। रिमाइंडर के समय यह स्क्रीन पर दिखेगा। इसे ज़ोर से सुनने के लिए सेटिंग्स में “लिखे रिमाइंडर अपने-आप पढ़कर सुनाएं” चालू करें।</string>
+    <string name="tour_schedule_title">समय चुनें</string>
+    <string name="tour_schedule_body">तारीख और समय सेट करें। रोज़, हर हफ़्ते और ऐसे ही रिमाइंडर के लिए दोहराएं का इस्तेमाल करें।</string>
+    <string name="tour_save_title">सहेजें</string>
+    <string name="tour_save_body">“सहेजें” पर टैप करें। बस इतना ही: उस समय SpeakAlert आपका रिमाइंडर बोलेगा।</string>
+    <string name="tour_replay">नए रिमाइंडर का टूर दिखाएं</string>
+    <string name="tour_replay_toast">अगली बार रिमाइंडर जोड़ने पर टूर दिखेगा।</string>
+    <string name="wn_tour_title">नए रिमाइंडर के लिए गाइडेड टूर</string>
+    <string name="wn_tour_desc">पहली बार रिमाइंडर जोड़ने पर एक छोटा टूर हर विकल्प दिखाता है: अपनी आवाज़ रिकॉर्ड करें, ऑडियो फ़ाइल चुनें, या ऐसा संदेश लिखें जिसे फ़ोन ज़ोर से पढ़ेगा। इसे फिर देखने के लिए होम स्क्रीन पर ? पर टैप करें, फिर “नए रिमाइंडर का टूर दिखाएं” पर।</string>
+</resources>

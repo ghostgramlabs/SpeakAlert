@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">スキップ</string>
+    <string name="tour_done">わかった</string>
+    <string name="tour_voice_title">声を録音する</string>
+    <string name="tour_voice_body">マイクをタップしてリマインダーを話してください。選んだ時刻に、SpeakAlert があなた自身の声を再生します。</string>
+    <string name="tour_audio_title">または音声ファイルを使う</string>
+    <string name="tour_audio_body">スマホに保存済みの曲、音、ボイスメッセージを選びます。リマインダーの時刻に再生されます。</string>
+    <string name="tour_typed_title">または文字で入力する</string>
+    <string name="tour_typed_body">聞きたい内容を書きます（例：「薬を飲む」）。リマインダーの時刻にスマホが読み上げます。声の録音やファイルもある場合は、そちらが再生されます。</string>
+    <string name="tour_typed_body_speech_off">リマインダーを書きます（例：「薬を飲む」）。時刻になると画面に表示されます。読み上げるには、設定で「テキストリマインダーを自動で読み上げる」をオンにしてください。</string>
+    <string name="tour_schedule_title">時刻を選ぶ</string>
+    <string name="tour_schedule_body">日付と時刻を設定します。毎日・毎週などは「繰り返し」を使います。</string>
+    <string name="tour_save_title">保存する</string>
+    <string name="tour_save_body">「保存」をタップ。これで完了です。その時刻に SpeakAlert がリマインダーを話します。</string>
+    <string name="tour_replay">新しいリマインダーのガイドを表示</string>
+    <string name="tour_replay_toast">次にリマインダーを追加するときにガイドが表示されます。</string>
+    <string name="wn_tour_title">新しいリマインダーのガイド</string>
+    <string name="wn_tour_desc">初めてリマインダーを追加するとき、短いガイドが各方法を案内します。声を録音する、音声ファイルを選ぶ、またはスマホが読み上げるメッセージを入力する。もう一度見るには、ホーム画面の ? をタップし、「新しいリマインダーのガイドを表示」をタップします。</string>
+</resources>

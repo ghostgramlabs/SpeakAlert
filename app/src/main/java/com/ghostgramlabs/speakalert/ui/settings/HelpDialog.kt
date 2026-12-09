@@ -23,7 +23,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.platform.LocalContext
+import android.widget.Toast
+import com.ghostgramlabs.speakalert.VoiceReminderApp
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.res.stringResource
@@ -78,6 +83,21 @@ fun HelpDialog(
 
             OutlinedButton(onClick = { showQuickStart = true }, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(R.string.quick_title))
+            }
+            val context = LocalContext.current
+            val scope = rememberCoroutineScope()
+            OutlinedButton(
+                onClick = {
+                    // The tour runs on the Add Reminder screen, so arm it and say where it appears.
+                    scope.launch {
+                        (context.applicationContext as VoiceReminderApp).container
+                            .settingsRepository.setAddReminderTourShown(false)
+                    }
+                    Toast.makeText(context, context.getString(R.string.tour_replay_toast), Toast.LENGTH_LONG).show()
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(stringResource(R.string.tour_replay))
             }
 
             Column(

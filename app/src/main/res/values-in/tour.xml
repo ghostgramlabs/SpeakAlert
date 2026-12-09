@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Lewati</string>
+    <string name="tour_done">Mengerti</string>
+    <string name="tour_voice_title">Rekam suara Anda</string>
+    <string name="tour_voice_body">Ketuk mikrofon lalu ucapkan pengingat Anda. Pada waktu yang dipilih, SpeakAlert memutar suara Anda sendiri.</string>
+    <string name="tour_audio_title">Atau gunakan file audio</string>
+    <string name="tour_audio_body">Pilih lagu, suara, atau pesan suara yang sudah tersimpan di ponsel. File itu diputar saat pengingat berbunyi.</string>
+    <string name="tour_typed_title">Atau cukup ketik</string>
+    <string name="tour_typed_body">Tulis apa yang ingin Anda dengar, misalnya “Minum obat”. Ponsel membacakannya dengan suara keras saat waktu pengingat. Jika Anda juga merekam suara atau memilih file, itulah yang diputar.</string>
+    <string name="tour_typed_body_speech_off">Tulis pengingat Anda, misalnya “Minum obat”. Pengingat muncul di layar saat waktunya. Agar dibacakan dengan suara keras, aktifkan “Bacakan pengingat ketikan otomatis” di Setelan.</string>
+    <string name="tour_schedule_title">Pilih kapan</string>
+    <string name="tour_schedule_body">Atur tanggal dan waktu. Gunakan Ulangi untuk pengingat harian, mingguan, dan lainnya.</string>
+    <string name="tour_save_title">Simpan</string>
+    <string name="tour_save_body">Ketuk Simpan. Selesai: pada waktu itu, SpeakAlert mengucapkan pengingat Anda.</string>
+    <string name="tour_replay">Tampilkan tur Pengingat Baru</string>
+    <string name="tour_replay_toast">Tur akan muncul saat Anda menambahkan pengingat berikutnya.</string>
+    <string name="wn_tour_title">Tur terpandu untuk pengingat baru</string>
+    <string name="wn_tour_desc">Saat pertama kali menambahkan pengingat, tur singkat menunjukkan setiap pilihan: rekam suara, pilih file audio, atau ketik pesan untuk dibacakan ponsel. Untuk melihatnya lagi, ketuk ? di layar utama, lalu “Tampilkan tur Pengingat Baru”.</string>
+</resources>

@@ -1,0 +1,51 @@
+<en-US>
+• New: a short guided tour the first time you add a reminder. It shows how to record your voice, pick an audio file, or type a message for your phone to read aloud.
+</en-US>
+<ar>
+• جديد: جولة إرشادية قصيرة عند إضافة أول تذكير. توضّح كيف تسجّل صوتك أو تختار ملفًا صوتيًا أو تكتب رسالة يقرؤها هاتفك بصوت عالٍ.
+</ar>
+<bn-BD>
+• নতুন: প্রথম রিমাইন্ডার যোগ করার সময় একটি ছোট গাইডেড ট্যুর। কণ্ঠ রেকর্ড, অডিও ফাইল বাছাই বা ফোনে জোরে পড়ার মেসেজ লেখা কীভাবে করবেন, তা দেখায়।
+</bn-BD>
+<de-DE>
+• Neu: eine kurze Tour, wenn du die erste Erinnerung hinzufügst. Sie zeigt, wie du deine Stimme aufnimmst, eine Audiodatei wählst oder eine Nachricht tippst, die dein Handy vorliest.
+</de-DE>
+<el-GR>
+• Νέο: μια σύντομη ξενάγηση στην πρώτη υπενθύμιση. Δείχνει πώς να ηχογραφήσετε τη φωνή σας, να επιλέξετε αρχείο ήχου ή να γράψετε μήνυμα που θα διαβάσει δυνατά το τηλέφωνο.
+</el-GR>
+<es-ES>
+• Nuevo: un breve recorrido guiado al añadir tu primer recordatorio. Muestra cómo grabar tu voz, elegir un archivo de audio o escribir un mensaje para que el teléfono lo lea en voz alta.
+</es-ES>
+<fr-FR>
+• Nouveau : une courte visite guidée lors de votre premier rappel. Elle montre comment enregistrer votre voix, choisir un fichier audio ou taper un message que le téléphone lira à voix haute.
+</fr-FR>
+<hi-IN>
+• नया: पहला रिमाइंडर जोड़ते समय एक छोटा गाइडेड टूर। यह दिखाता है कि आवाज़ कैसे रिकॉर्ड करें, ऑडियो फ़ाइल कैसे चुनें, या ऐसा संदेश कैसे लिखें जिसे फ़ोन ज़ोर से पढ़े।
+</hi-IN>
+<id>
+• Baru: tur singkat saat Anda menambahkan pengingat pertama. Tur ini menunjukkan cara merekam suara, memilih file audio, atau mengetik pesan untuk dibacakan ponsel.
+</id>
+<ja-JP>
+• 新機能：初めてリマインダーを追加するときの短いガイド。声の録音、音声ファイルの選択、スマホが読み上げるメッセージの入力方法を案内します。
+</ja-JP>
+<ml-IN>
+• പുതിയത്: ആദ്യ റിമൈൻഡർ ചേർക്കുമ്പോൾ ഒരു ചെറിയ ഗൈഡഡ് ടൂർ. ശബ്ദം റെക്കോർഡ് ചെയ്യാനും ഓഡിയോ ഫയൽ തിരഞ്ഞെടുക്കാനും ഫോൺ ഉറക്കെ വായിക്കുന്ന സന്ദേശം ടൈപ്പ് ചെയ്യാനും എങ്ങനെയെന്ന് കാണിക്കുന്നു.
+</ml-IN>
+<pt-BR>
+• Novo: um tour rápido ao adicionar seu primeiro lembrete. Mostra como gravar sua voz, escolher um arquivo de áudio ou digitar uma mensagem para o celular ler em voz alta.
+</pt-BR>
+<ru-RU>
+• Новое: короткий обзор при добавлении первого напоминания. Он показывает, как записать голос, выбрать аудиофайл или написать текст, который телефон прочитает вслух.
+</ru-RU>
+<ta-IN>
+• புதியது: முதல் நினைவூட்டலைச் சேர்க்கும்போது ஒரு சிறு வழிகாட்டும் சுற்றுலா. குரலைப் பதிவுசெய்வது, ஆடியோ கோப்பைத் தேர்வது, ஃபோன் உரக்க வாசிக்கும் செய்தியை எழுதுவது எப்படி எனக் காட்டும்.
+</ta-IN>
+<te-IN>
+• కొత్తది: మొదటి రిమైండర్ జోడించేటప్పుడు ఒక చిన్న గైడెడ్ టూర్. గొంతు రికార్డ్ చేయడం, ఆడియో ఫైల్ ఎంచుకోవడం, ఫోన్ బిగ్గరగా చదివే మెసేజ్ టైప్ చేయడం ఎలాగో చూపిస్తుంది.
+</te-IN>
+<tr-TR>
+• Yeni: ilk hatırlatıcını eklerken kısa bir rehberli tur. Sesini kaydetmeyi, ses dosyası seçmeyi ya da telefonun sesli okuyacağı bir mesaj yazmayı gösterir.
+</tr-TR>
+<vi>
+• Mới: hướng dẫn ngắn khi bạn thêm lời nhắc đầu tiên. Chỉ cách ghi âm giọng nói, chọn tệp âm thanh hoặc gõ tin nhắn để điện thoại đọc to.
+</vi>

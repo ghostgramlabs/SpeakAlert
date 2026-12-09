@@ -26,6 +26,8 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -120,6 +122,15 @@ class AddEditViewModel(
     private var initializedReminderId: Long? = null
     private var originalCreatedAt: Long? = null
     
+    /** True until the user has finished or skipped the Add Reminder spotlight tour once. */
+    val showAddReminderTour: StateFlow<Boolean> = settingsRepository.addReminderTourShown
+        .map { !it }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, false)
+
+    fun markAddReminderTourShown() {
+        viewModelScope.launch { settingsRepository.setAddReminderTourShown(true) }
+    }
+
     companion object {
         const val MAX_RECORDING_SECONDS = 5 * 60 // 5 minutes
     }

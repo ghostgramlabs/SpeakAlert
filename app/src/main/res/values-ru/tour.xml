@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Пропустить</string>
+    <string name="tour_done">Понятно</string>
+    <string name="tour_voice_title">Запишите свой голос</string>
+    <string name="tour_voice_body">Нажмите на микрофон и произнесите напоминание. В выбранное время SpeakAlert воспроизведёт ваш собственный голос.</string>
+    <string name="tour_audio_title">Или выберите аудиофайл</string>
+    <string name="tour_audio_body">Выберите песню, звук или голосовое сообщение, сохранённое на телефоне. Оно прозвучит, когда сработает напоминание.</string>
+    <string name="tour_typed_title">Или просто напишите</string>
+    <string name="tour_typed_body">Напишите, что хотите услышать, например «Принять лекарство». В назначенное время телефон прочитает это вслух. Если вы также записали голос или выбрали файл, прозвучит он.</string>
+    <string name="tour_typed_body_speech_off">Напишите напоминание, например «Принять лекарство». В назначенное время оно появится на экране. Чтобы слышать его вслух, включите «Автоматически озвучивать текст» в Настройках.</string>
+    <string name="tour_schedule_title">Выберите время</string>
+    <string name="tour_schedule_body">Укажите дату и время. «Повтор» — для напоминаний каждый день, каждую неделю и не только.</string>
+    <string name="tour_save_title">Сохраните</string>
+    <string name="tour_save_body">Нажмите «Сохранить». Готово: в это время SpeakAlert произнесёт ваше напоминание.</string>
+    <string name="tour_replay">Показать обзор экрана «Новое напоминание»</string>
+    <string name="tour_replay_toast">Обзор появится, когда вы в следующий раз добавите напоминание.</string>
+    <string name="wn_tour_title">Подсказки для новых напоминаний</string>
+    <string name="wn_tour_desc">Когда вы впервые добавляете напоминание, короткий обзор показывает каждый вариант: записать голос, выбрать аудиофайл или написать текст, который телефон прочитает вслух. Чтобы посмотреть его снова, нажмите ? на главном экране, затем «Показать обзор экрана «Новое напоминание»».</string>
+</resources>

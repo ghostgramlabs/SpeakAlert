@@ -33,7 +33,8 @@ hear it even when the phone is in your pocket or across the room.
 ## Features
 
 - **Reminders that talk.** Record your voice, type text for text-to-speech, or pick any audio
-  file. Speech uses the reminder's own language (a Hindi reminder is spoken in Hindi).
+  file. Speech uses the reminder's own language (a Hindi reminder is spoken in Hindi). A short
+  tour on the first new reminder points at each option and explains what it does.
 - **Flexible repeats.** Daily, weekly, monthly (by date, last day, or a weekday such as the last
   Thursday), yearly, or custom intervals (every 30 minutes, every 3 days). Repeats can end never,
   on a date, or after a number of times.

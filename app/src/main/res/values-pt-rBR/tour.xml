@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Pular</string>
+    <string name="tour_done">Entendi</string>
+    <string name="tour_voice_title">Grave sua voz</string>
+    <string name="tour_voice_body">Toque no microfone e diga seu lembrete. No horário escolhido, o SpeakAlert toca a sua própria voz.</string>
+    <string name="tour_audio_title">Ou use um arquivo de áudio</string>
+    <string name="tour_audio_body">Escolha uma música, um som ou uma mensagem de voz já salva no celular. Ela toca quando o lembrete dispara.</string>
+    <string name="tour_typed_title">Ou simplesmente digite</string>
+    <string name="tour_typed_body">Escreva o que você quer ouvir, como “Tomar o remédio”. O celular lê em voz alta no horário do lembrete. Se você também gravou sua voz ou escolheu um arquivo, ele toca no lugar.</string>
+    <string name="tour_typed_body_speech_off">Escreva seu lembrete, como “Tomar o remédio”. Ele aparece na tela no horário do lembrete. Para ouvi-lo em voz alta, ative “Falar lembretes digitados automaticamente” em Configurações.</string>
+    <string name="tour_schedule_title">Escolha quando</string>
+    <string name="tour_schedule_body">Defina a data e a hora. Use Repetir para lembretes diários, semanais e mais.</string>
+    <string name="tour_save_title">Salve</string>
+    <string name="tour_save_body">Toque em Salvar. Pronto: nesse horário, o SpeakAlert fala o seu lembrete.</string>
+    <string name="tour_replay">Mostrar o tour de Novo lembrete</string>
+    <string name="tour_replay_toast">O tour aparecerá na próxima vez que você adicionar um lembrete.</string>
+    <string name="wn_tour_title">Um tour guiado para novos lembretes</string>
+    <string name="wn_tour_desc">Na primeira vez que você adicionar um lembrete, um tour rápido aponta cada opção: gravar sua voz, escolher um arquivo de áudio ou digitar uma mensagem para o celular ler em voz alta. Para ver de novo, toque em ? na tela inicial e depois em “Mostrar o tour de Novo lembrete”.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Atla</string>
+    <string name="tour_done">Anladım</string>
+    <string name="tour_voice_title">Sesini kaydet</string>
+    <string name="tour_voice_body">Mikrofona dokun ve hatırlatıcını söyle. Seçtiğin saatte SpeakAlert kendi sesini sana dinletir.</string>
+    <string name="tour_audio_title">Ya da bir ses dosyası kullan</string>
+    <string name="tour_audio_body">Telefonunda kayıtlı bir şarkı, ses ya da sesli mesaj seç. Hatırlatıcı çaldığında o oynatılır.</string>
+    <string name="tour_typed_title">Ya da sadece yaz</string>
+    <string name="tour_typed_body">Duymak istediğini yaz, örneğin “İlacını al”. Telefonun hatırlatıcı saatinde bunu sesli okur. Sesini de kaydettiysen ya da dosya seçtiysen, onun yerine o çalar.</string>
+    <string name="tour_typed_body_speech_off">Hatırlatıcını yaz, örneğin “İlacını al”. Hatırlatıcı saatinde ekranda görünür. Sesli okunmasını istersen Ayarlar’da “Yazılı hatırlatıcıları otomatik seslendir” seçeneğini aç.</string>
+    <string name="tour_schedule_title">Ne zaman olacağını seç</string>
+    <string name="tour_schedule_body">Tarihi ve saati ayarla. Her gün, her hafta ve daha fazlası için Yinele’yi kullan.</string>
+    <string name="tour_save_title">Kaydet</string>
+    <string name="tour_save_body">Kaydet’e dokun. Bu kadar: o saatte SpeakAlert hatırlatıcını söyler.</string>
+    <string name="tour_replay">Yeni Hatırlatıcı turunu göster</string>
+    <string name="tour_replay_toast">Tur, bir sonraki hatırlatıcı eklediğinde gösterilecek.</string>
+    <string name="wn_tour_title">Yeni hatırlatıcılar için rehberli tur</string>
+    <string name="wn_tour_desc">İlk kez hatırlatıcı eklediğinde kısa bir tur her seçeneği gösterir: sesini kaydet, ses dosyası seç ya da telefonun sesli okuyacağı bir mesaj yaz. Yeniden görmek için ana ekranda ?’ye, ardından “Yeni Hatırlatıcı turunu göster” seçeneğine dokun.</string>
+</resources>

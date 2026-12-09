@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Überspringen</string>
+    <string name="tour_done">Verstanden</string>
+    <string name="tour_voice_title">Stimme aufnehmen</string>
+    <string name="tour_voice_body">Tippe auf das Mikrofon und sprich deine Erinnerung. Zur gewählten Zeit spielt SpeakAlert deine eigene Stimme ab.</string>
+    <string name="tour_audio_title">Oder eine Audiodatei nutzen</string>
+    <string name="tour_audio_body">Wähle ein Lied, einen Ton oder eine Sprachnachricht, die schon auf deinem Handy ist. Sie wird abgespielt, wenn die Erinnerung kommt.</string>
+    <string name="tour_typed_title">Oder einfach eintippen</string>
+    <string name="tour_typed_body">Schreib, was du hören möchtest, etwa „Medikament nehmen“. Dein Handy liest es zur Erinnerungszeit laut vor. Hast du auch deine Stimme aufgenommen oder eine Datei gewählt, wird stattdessen diese abgespielt.</string>
+    <string name="tour_typed_body_speech_off">Schreib deine Erinnerung, etwa „Medikament nehmen“. Sie erscheint zur Erinnerungszeit auf dem Bildschirm. Damit sie laut vorgelesen wird, schalte in den Einstellungen „Getippte Erinnerungen automatisch vorlesen“ ein.</string>
+    <string name="tour_schedule_title">Zeitpunkt wählen</string>
+    <string name="tour_schedule_body">Lege Datum und Uhrzeit fest. Mit Wiederholen erinnert dich die App täglich, wöchentlich und mehr.</string>
+    <string name="tour_save_title">Speichern</string>
+    <string name="tour_save_body">Tippe auf Speichern. Fertig: Zu dieser Zeit spricht SpeakAlert deine Erinnerung.</string>
+    <string name="tour_replay">Tour für neue Erinnerungen zeigen</string>
+    <string name="tour_replay_toast">Die Tour erscheint, wenn du das nächste Mal eine Erinnerung hinzufügst.</string>
+    <string name="wn_tour_title">Eine geführte Tour für neue Erinnerungen</string>
+    <string name="wn_tour_desc">Wenn du zum ersten Mal eine Erinnerung hinzufügst, zeigt dir eine kurze Tour jede Möglichkeit: Stimme aufnehmen, Audiodatei wählen oder eine Nachricht tippen, die dein Handy laut vorliest. Um sie erneut zu sehen, tippe auf dem Startbildschirm auf ? und dann auf „Tour für neue Erinnerungen zeigen“.</string>
+</resources>

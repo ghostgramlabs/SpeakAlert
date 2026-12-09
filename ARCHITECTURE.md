@@ -199,6 +199,13 @@ User-facing text belongs in `res/values/strings.xml`, with translations in `res/
 `RtlMirror` and start/end rather than left/right. The in-app language picker uses
 `AppCompatDelegate.setApplicationLocales`.
 
+The Add Reminder spotlight tour (`ui/components/SpotlightTour.kt`) keeps its text in
+`res/values*/tour.xml`. A screen tags elements with `Modifier.spotlightTarget(state, key)`, and
+`SpotlightTour` dims the screen, cuts out the current target, scrolls it into view and points at it.
+Steps whose target is not composed (a section hidden in Settings) are skipped. Whether it has run
+is the `add_reminder_tour_shown` preference: app bookkeeping, so "Reset settings" keeps it, and
+Help turns it back off to show the tour again.
+
 ## Testing
 
 Unit tests in `app/src/test` run on the JVM with JUnit 4, Mockito and coroutines-test, and
