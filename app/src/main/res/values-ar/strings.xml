@@ -937,6 +937,9 @@
     <string name="set_voice_check_missing">تعذّر تشغيل صوت للغة %1$s. تحقق من اتصالك أو نزّل صوتًا لهذه اللغة، ثم حاول مرة أخرى.</string>
     <string name="set_voice_check_no_engine">تحويل النص إلى كلام غير متاح. تحقق من إعدادات تحويل النص إلى كلام في هاتفك، ثم حاول مرة أخرى.</string>
     <string name="set_voice_download">تنزيل الأصوات</string>
+    <string name="ae_voice_missing">لا يستطيع هذا الهاتف قراءة التذكيرات باللغة %1$s بصوت عالٍ بعد. نزّل الصوت، أو سجّل صوتك بدلاً من ذلك. وحتى ذلك الحين، سيُصدر هذا التذكير نغمة المنبّه.</string>
+    <string name="ae_voice_no_engine">لا يتوفر في هذا الهاتف تحويل النص إلى كلام، لذا لا يمكن قراءة التذكيرات المكتوبة بصوت عالٍ. ثبّت محرك كلام، أو سجّل صوتك بدلاً من ذلك. وحتى ذلك الحين، سيُصدر هذا التذكير نغمة المنبّه.</string>
+    <string name="ae_voice_get_engine">تنزيل محرك الكلام</string>
     <string name="set_voice_check_again">التحقق مرة أخرى</string>
     <string name="set_voice_settings_unavailable">تعذّر فتح إعدادات تحويل النص إلى كلام في الهاتف.</string>
     <string name="set_reset_defaults">استعادة الإعدادات الافتراضية</string>

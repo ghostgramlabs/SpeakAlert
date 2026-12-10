@@ -173,6 +173,15 @@ class ReminderPlaybackService : Service(), TextToSpeech.OnInitListener, SensorEv
             return
         }
         FileLogger.log("SERVICE: TTS failed with no voice left to try")
+        speechUnavailable()
+    }
+
+    /**
+     * The reminder cannot be spoken at all: no voice could read it, or the phone has no working
+     * text-to-speech engine (common on budget phones). It still has to be heard, so the alarm tone
+     * plays instead of silence. Previews (no reminder id) just stop.
+     */
+    private fun speechUnavailable() {
         broadcastPlaybackStatus(isPlaying = false)
         // Private listening must never turn into a loud tone on the speaker.
         if (isTtsMode && !privatePlaybackEnabled && currentReminderId > 0L) {
@@ -666,7 +675,7 @@ class ReminderPlaybackService : Service(), TextToSpeech.OnInitListener, SensorEv
         FileLogger.log("SERVICE: speakTts called with text='${text.take(30)}'")
         if (ttsInitializationFailed) {
             FileLogger.log("SERVICE: Cannot speak: TTS initialization failed")
-            stopSelf()
+            speechUnavailable()
             return
         }
         
@@ -724,7 +733,7 @@ class ReminderPlaybackService : Service(), TextToSpeech.OnInitListener, SensorEv
             if (!isTtsInitialized && pendingTtsText != null) {
                 FileLogger.log("SERVICE: TTS did not initialize within ${TTS_INIT_TIMEOUT_MS}ms, stopping")
                 pendingTtsText = null
-                stopSelf()
+                speechUnavailable()
             }
         }
     }
@@ -780,7 +789,7 @@ class ReminderPlaybackService : Service(), TextToSpeech.OnInitListener, SensorEv
     private fun speakNow(text: String, resetVoices: Boolean = false) {
         if (readyTts == null) {
             FileLogger.log("SERVICE: TTS not ready in speakNow")
-            stopSelf()
+            speechUnavailable()
             return
         }
         val params = android.os.Bundle()
@@ -1206,7 +1215,7 @@ class ReminderPlaybackService : Service(), TextToSpeech.OnInitListener, SensorEv
             // failure must only terminate a request that is actually using TTS.
             if (isTtsMode) {
                 pendingTtsText = null
-                stopSelf()
+                speechUnavailable()
             }
         }
     }

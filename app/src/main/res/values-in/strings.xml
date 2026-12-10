@@ -919,6 +919,9 @@
     <string name="set_voice_check_missing">Suara untuk %1$s tidak dapat diputar. Periksa koneksi atau unduh suara untuk bahasa ini, lalu coba lagi.</string>
     <string name="set_voice_check_no_engine">Fitur teks ke ucapan tidak tersedia. Periksa setelan teks ke ucapan ponsel, lalu coba lagi.</string>
     <string name="set_voice_download">Unduh suara</string>
+    <string name="ae_voice_missing">Ponsel ini belum dapat membacakan pengingat dalam %1$s. Unduh suaranya, atau rekam suara Anda sendiri. Sampai saat itu, pengingat ini membunyikan nada alarm.</string>
+    <string name="ae_voice_no_engine">Ponsel ini tidak memiliki text-to-speech, jadi pengingat yang diketik tidak dapat dibacakan. Pasang mesin suara, atau rekam suara Anda sendiri. Sampai saat itu, pengingat ini membunyikan nada alarm.</string>
+    <string name="ae_voice_get_engine">Dapatkan mesin suara</string>
     <string name="set_voice_check_again">Periksa lagi</string>
     <string name="set_voice_settings_unavailable">Tidak dapat membuka setelan text-to-speech ponsel.</string>
     <string name="set_reset_defaults">Setel ulang setelan ke default</string>

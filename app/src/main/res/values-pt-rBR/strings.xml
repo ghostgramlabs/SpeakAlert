@@ -933,6 +933,9 @@
     <string name="set_voice_check_missing">Não foi possível reproduzir a voz para %1$s. Verifique sua conexão ou baixe uma voz nesse idioma e tente novamente.</string>
     <string name="set_voice_check_no_engine">A conversão de texto em fala está indisponível. Verifique as configurações de texto em fala do celular e tente novamente.</string>
     <string name="set_voice_download">Baixar vozes</string>
+    <string name="ae_voice_missing">Este celular ainda não consegue ler lembretes em %1$s em voz alta. Baixe a voz ou grave sua própria voz. Até lá, este lembrete tocará o som de alarme.</string>
+    <string name="ae_voice_no_engine">Este celular não tem conversão de texto em voz, então lembretes digitados não podem ser lidos em voz alta. Instale um mecanismo de voz ou grave sua própria voz. Até lá, este lembrete tocará o som de alarme.</string>
+    <string name="ae_voice_get_engine">Obter mecanismo de voz</string>
     <string name="set_voice_check_again">Verificar novamente</string>
     <string name="set_voice_settings_unavailable">Não foi possível abrir as configurações de conversão de texto em voz do telefone.</string>
     <string name="set_reset_defaults">Restaurar configurações padrão</string>

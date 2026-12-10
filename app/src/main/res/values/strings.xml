@@ -929,6 +929,9 @@
     <string name="set_voice_check_missing">Could not play a voice for %1$s. Check your connection or download a voice for this language, then try again.</string>
     <string name="set_voice_check_no_engine">Text-to-speech is unavailable. Check your phone’s text-to-speech settings, then try again.</string>
     <string name="set_voice_download">Download voices</string>
+    <string name="ae_voice_missing">This phone can’t read reminders in %1$s aloud yet. Download the voice, or record your voice instead. Until then, this reminder plays the alarm tone.</string>
+    <string name="ae_voice_no_engine">This phone has no text-to-speech, so typed reminders can’t be read aloud. Install a speech engine, or record your voice instead. Until then, this reminder plays the alarm tone.</string>
+    <string name="ae_voice_get_engine">Get speech engine</string>
     <string name="set_voice_check_again">Check again</string>
     <string name="set_voice_settings_unavailable">Couldn\'t open the phone\'s text-to-speech settings.</string>
     <string name="set_reset_defaults">Reset settings to defaults</string>

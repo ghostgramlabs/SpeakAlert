@@ -519,6 +519,17 @@ fun AddEditReminderScreen(
                             unfocusedBorderColor = MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
                         )
                         )
+                        // Typed text is read aloud only when there is no recording or audio file.
+                        if (uiState.reminderText.isNotBlank() && uiState.recordedAudioPath == null &&
+                            uiState.isTextToSpeechEnabled
+                        ) {
+                            val ttsLanguageMode by viewModel.ttsLanguageMode.collectAsState()
+                            TypedReminderVoiceWarning(
+                                text = uiState.reminderText,
+                                ttsLanguageMode = ttsLanguageMode,
+                                modifier = Modifier.padding(top = 8.dp)
+                            )
+                        }
                     }
 
                     if (uiState.showError) {

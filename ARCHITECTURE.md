@@ -200,12 +200,21 @@ with another voice of the same language from `TtsLanguageSupport.nextVoice` (up 
 offline voices, then one network voice), then with the next candidate language, then the
 engine's own default. The engine's "not installed" voice flag only orders that list; it is not
 reliable enough to exclude a voice. If nothing can speak, `ToneAlertPlayer` sounds the alarm
-tone for a minute so the reminder is still heard; private playback skips the tone.
+tone for a minute so the reminder is still heard; private playback skips the tone. The same
+`speechUnavailable()` path covers a phone with no working engine at all (initialisation fails,
+or never completes within 20 s), which budget phones and some regional builds ship with; those
+cases used to stop the service silently. Previews have no reminder id and just stop.
 
-`TtsVoiceCheck` answers the same question ahead of time for Settings (`SpokenVoiceCheck`): it
-synthesises one word to a file, silently, with the default voice and then the alternatives,
-and reports working / alternative voice / not working / no engine. Its download button sends
-`ACTION_INSTALL_TTS_DATA` to the engine, falling back to the system text-to-speech settings.
+`TtsVoiceCheck` answers the same question ahead of time: it synthesises one word to a file,
+silently, with the default voice and then the alternatives, and reports working / alternative
+voice / not working / no engine. Settings shows it for the "Spoken language" choice
+(`SpokenVoiceCheck`). The reminder editor runs it too (`TypedReminderVoiceWarning`) for a typed
+reminder that will be read aloud (no recording or audio file attached), in the language the
+service would pick for that text, rechecked when that language changes and when the screen
+resumes. It shows nothing while checking or when the voice works; otherwise it explains that the
+reminder will sound the alarm tone and suggests recording instead. Its download button sends
+`ACTION_INSTALL_TTS_DATA` to the engine, falling back to the system text-to-speech settings;
+with no engine at all it opens Google's free speech engine (`com.google.android.tts`) on Play.
 
 ### 4. Reboot and clock changes
 

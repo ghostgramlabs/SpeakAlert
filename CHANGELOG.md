@@ -3,6 +3,16 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.58 - 2026-12-10
+
+- Typed reminders warn when the phone cannot read them aloud. If there is no voice for the
+  message's language, or no text-to-speech at all (common on budget phones), a note under the
+  message says so, offers a button to download the voice or get Google's free speech engine,
+  and suggests recording your voice instead. Before, the only hint was deep in Settings.
+- A typed reminder on a phone with no working text-to-speech now sounds the alarm tone instead
+  of staying silent. The tone already played when a voice failed; a missing or broken speech
+  engine stopped without any sound.
+
 ## 2.0.57 - 2026-12-09
 
 - The lock-screen alert works in landscape. Turned sideways, it showed only "Text reminder" and

@@ -919,6 +919,9 @@
     <string name="set_voice_check_missing">%1$sの音声を再生できませんでした。接続を確認するか、この言語の音声をダウンロードして、もう一度お試しください。</string>
     <string name="set_voice_check_no_engine">テキストの読み上げを利用できません。スマートフォンの読み上げ設定を確認して、もう一度お試しください。</string>
     <string name="set_voice_download">音声をダウンロード</string>
+    <string name="ae_voice_missing">このスマートフォンはまだ%1$sのリマインダーを読み上げられません。音声をダウンロードするか、代わりに自分の声を録音してください。それまでは、このリマインダーではアラーム音が鳴ります。</string>
+    <string name="ae_voice_no_engine">このスマートフォンには音声読み上げ機能がないため、入力したリマインダーを読み上げられません。音声エンジンをインストールするか、代わりに自分の声を録音してください。それまでは、このリマインダーではアラーム音が鳴ります。</string>
+    <string name="ae_voice_get_engine">音声エンジンを入手</string>
     <string name="set_voice_check_again">もう一度確認</string>
     <string name="set_voice_settings_unavailable">スマートフォンのテキスト読み上げ設定を開けませんでした。</string>
     <string name="set_reset_defaults">設定を初期状態に戻す</string>

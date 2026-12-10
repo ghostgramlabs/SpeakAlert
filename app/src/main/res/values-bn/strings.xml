@@ -926,6 +926,9 @@
     <string name="set_voice_check_missing">%1$s-এর ভয়েস চালানো যায়নি। সংযোগ পরীক্ষা করুন অথবা এই ভাষার একটি ভয়েস ডাউনলোড করে আবার চেষ্টা করুন।</string>
     <string name="set_voice_check_no_engine">লেখা পড়ে শোনানোর সুবিধা এখন পাওয়া যাচ্ছে না। ফোনের টেক্সট-টু-স্পিচ সেটিংস পরীক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="set_voice_download">ভয়েস ডাউনলোড করুন</string>
+    <string name="ae_voice_missing">এই ফোন এখনও %1$s-এ রিমাইন্ডার পড়ে শোনাতে পারে না। ভয়েসটি ডাউনলোড করুন, অথবা এর বদলে নিজের কণ্ঠ রেকর্ড করুন। ততক্ষণ এই রিমাইন্ডারে অ্যালার্ম টোন বাজবে।</string>
+    <string name="ae_voice_no_engine">এই ফোনে টেক্সট-টু-স্পিচ নেই, তাই লেখা রিমাইন্ডার পড়ে শোনানো যাবে না। একটি স্পিচ ইঞ্জিন ইনস্টল করুন, অথবা এর বদলে নিজের কণ্ঠ রেকর্ড করুন। ততক্ষণ এই রিমাইন্ডারে অ্যালার্ম টোন বাজবে।</string>
+    <string name="ae_voice_get_engine">স্পিচ ইঞ্জিন নিন</string>
     <string name="set_voice_check_again">আবার পরীক্ষা করুন</string>
     <string name="set_voice_settings_unavailable">ফোনের টেক্সট-টু-স্পিচ সেটিংস খোলা যায়নি।</string>
     <string name="set_reset_defaults">সেটিংস ডিফল্টে ফেরান</string>

@@ -919,6 +919,9 @@
     <string name="set_voice_check_missing">Không phát được giọng đọc cho %1$s. Hãy kiểm tra kết nối hoặc tải giọng đọc cho ngôn ngữ này rồi thử lại.</string>
     <string name="set_voice_check_no_engine">Tính năng chuyển văn bản thành giọng nói không khả dụng. Hãy kiểm tra phần cài đặt chuyển văn bản thành giọng nói của điện thoại rồi thử lại.</string>
     <string name="set_voice_download">Tải giọng đọc</string>
+    <string name="ae_voice_missing">Điện thoại này chưa thể đọc to lời nhắc bằng %1$s. Hãy tải giọng đọc, hoặc ghi âm giọng của bạn thay thế. Trước khi đó, lời nhắc này sẽ phát chuông báo thức.</string>
+    <string name="ae_voice_no_engine">Điện thoại này không có chuyển văn bản thành giọng nói, nên không thể đọc to lời nhắc đã nhập. Hãy cài một công cụ giọng nói, hoặc ghi âm giọng của bạn thay thế. Trước khi đó, lời nhắc này sẽ phát chuông báo thức.</string>
+    <string name="ae_voice_get_engine">Tải công cụ giọng nói</string>
     <string name="set_voice_check_again">Kiểm tra lại</string>
     <string name="set_voice_settings_unavailable">Không thể mở cài đặt chuyển văn bản thành giọng nói của điện thoại.</string>
     <string name="set_reset_defaults">Đặt lại cài đặt mặc định</string>

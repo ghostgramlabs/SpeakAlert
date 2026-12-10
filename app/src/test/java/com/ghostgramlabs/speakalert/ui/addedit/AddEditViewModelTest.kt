@@ -92,6 +92,7 @@ class AddEditViewModelTest {
         // Mock Settings
         whenever(settingsRepository.appVolume).thenReturn(MutableStateFlow(1.0f))
         whenever(settingsRepository.speakTextIfNoVoice).thenReturn(MutableStateFlow(true))
+        whenever(settingsRepository.ttsLanguageMode).thenReturn(MutableStateFlow(0))
         whenever(settingsRepository.showVoiceRecordingSection).thenReturn(MutableStateFlow(true))
         whenever(settingsRepository.experimentalVoiceEnhancementEnabled)
             .thenReturn(experimentalVoiceEnhancementEnabled)

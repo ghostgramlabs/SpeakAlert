@@ -105,8 +105,11 @@ class AddEditViewModel(
             SharingStarted.Eagerly,
             false
         )
+    /** The "Spoken language" setting, for checking that a typed reminder can be read aloud. */
+    val ttsLanguageMode: StateFlow<Int> =
+        settingsRepository.ttsLanguageMode.stateIn(viewModelScope, SharingStarted.Eagerly, 0)
     private val appContext = context
-    
+
     // Audio
     private val audioDir = File(context.filesDir, "reminders").apply { mkdirs() }
     private val tempDir = File(context.cacheDir, "temp_recordings").apply { mkdirs() }

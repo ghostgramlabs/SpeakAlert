@@ -927,6 +927,9 @@
     <string name="set_voice_check_missing">Impossible de lire le texte avec une voix pour %1$s. Vérifiez votre connexion ou téléchargez une voix dans cette langue, puis réessayez.</string>
     <string name="set_voice_check_no_engine">La synthèse vocale est indisponible. Vérifiez les paramètres de synthèse vocale de votre téléphone, puis réessayez.</string>
     <string name="set_voice_download">Télécharger des voix</string>
+    <string name="ae_voice_missing">Ce téléphone ne peut pas encore lire à voix haute les rappels en %1$s. Téléchargez la voix ou enregistrez plutôt votre voix. D’ici là, ce rappel fera sonner l’alarme.</string>
+    <string name="ae_voice_no_engine">Ce téléphone n’a pas de synthèse vocale : les rappels écrits ne peuvent pas être lus à voix haute. Installez un moteur de synthèse vocale ou enregistrez plutôt votre voix. D’ici là, ce rappel fera sonner l’alarme.</string>
+    <string name="ae_voice_get_engine">Obtenir un moteur vocal</string>
     <string name="set_voice_check_again">Vérifier à nouveau</string>
     <string name="set_voice_settings_unavailable">Impossible d\'ouvrir les paramètres de synthèse vocale du téléphone.</string>
     <string name="set_reset_defaults">Rétablir les paramètres par défaut</string>
