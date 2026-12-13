@@ -525,37 +525,7 @@
     <string name="rate_prompt_never">No thanks</string>
 
     <!-- Help guide -->
-    <string name="help_intro">Everything important about creating, playing, repeating, and recovering reminders in %1$s.</string>
-    <string name="help_s1_title">When a reminder alerts</string>
-    <string name="help_s1_content">Every alert — on the lock screen and in the notification — shows clear buttons:\n- Done: marks the task complete. For a repeating reminder it clears only this time and keeps future repeats.\n- Silence: stops the alarm sound but keeps the reminder on screen, so you can decide later.\n- Snooze: reminds you again after a short delay (5 or 10 minutes on the full-screen alert).\n- Play / Speak: appears when nothing is playing, so you can hear a voice or text reminder again.\nTip: Done is the only action that completes a task. Silence just quiets the sound.</string>
-    <string name="help_s2_title">Creating reminders</string>
-    <string name="help_s2_content">- Voice first: Tap the Mic to record a quick spoken reminder.\n- Audio file: Pick an existing audio file from your device.\n- Reminder message: Shown in the app and notifications.\n- Voice notes and audio files take priority over spoken typed text.\n- Typed reminders are spoken automatically only for text-only reminders when automatic spoken text is enabled.\n- Short label: Optional name for easier scanning in lists.\n- Schedule: Pick date, time, repeat, follow-up check, and save.</string>
-    <string name="help_s3_title">Playback and preview</string>
-    <string name="help_s3_content">- Add Reminder lets you preview recorded voice and selected audio before saving.\n- Reminder details lets you play, stop, and seek through voice notes and audio files.\n- Text-only reminders can still be spoken manually from the app or notification.\n- Tone-only mode uses the reminder tone instead of spoken playback.\n- You can choose a tone-only alert sound in Settings, and %1$s falls back to the default alarm tone if that sound becomes unavailable.</string>
-    <string name="help_s4_title">Home and quick actions</string>
-    <string name="help_s4_content">- Today, Upcoming, Missed, and Done tabs group reminders by state.\n- Tap a card to open full reminder details.\n- Use the copy button to duplicate an existing reminder.\n- Card actions include Play reminder, Done, and the three-dot sheet for Edit, Mark done, Stop recurring, or Delete.</string>
-    <string name="help_s18_title">Pausing reminders and Home notices</string>
-    <string name="help_s18_content">- Tap the pause button on the Home screen to hold all reminders for an hour, four hours, the rest of today, or until a time you choose.\n- Every pause has an end time. Home shows it, with Resume to end it early.\n- A paused reminder does not alert, but it still appears in the Missed tab.\n- A pause also overrides Alert even during DND, because it means you do not want the reminder at all right now.\n- Home warns you when this phone is allowed to stop %1$s in the background, and shows your quiet hours window while it is on.</string>
-    <string name="help_s5_title">Repeating reminders</string>
-    <string name="help_s5_content">- Repeat modes: Daily, Weekly, Monthly, Yearly, or Custom.\n- The selected date and time become the first occurrence.\n- Repeats can end forever, by exact date and time, or after a number of occurrences.\n- Marking done on a repeating reminder clears only the current occurrence.</string>
-    <string name="help_s6_title">Notifications and full-screen alerts</string>
-    <string name="help_s6_content">- The reminder notification shows three quick buttons: Done, Snooze, and either Silence (while it is playing) or Play/Speak (to hear it again).\n- Done marks the reminder complete; Silence only stops the sound and leaves the reminder so you can act later.\n- Swiping the notification away also marks the current occurrence done.\n- When enabled in Settings, a lock-screen full-screen alert can appear with the same Done, Silence, Snooze, and Play again actions.</string>
-    <string name="help_s7_title">Missed and restored reminders</string>
-    <string name="help_s7_content">- Missed reminders stay in the Missed tab until you review them.\n- On app open, a missed reminder recovery sheet may offer quick playback of the latest missed reminder.\n- Past reminders can be restored, rescheduled, or replayed from their action sheets.</string>
-    <string name="help_s8_title">Playback settings</string>
-    <string name="help_s8_content">- Auto-play reminder audio starts voice note or audio file playback when a reminder fires.\n- Speak typed reminders automatically controls spoken text for text-only reminders only.\n- Spoken language sets the voice for spoken reminders: Auto-detect matches the reminder\'s own language (so a Hindi reminder is read in Hindi), or you can force Device language or English. The chosen language\'s voice must be installed in your phone\'s Text-to-speech settings.\n- Manual playback still works even if automatic spoken text is off.\n- Private playback tries connected hearing aids, Bluetooth, or wired headphones first. If none are connected, it uses the phone earpiece instead of the speaker.\n- Loop playback keeps audio repeating until you stop it or the loop timeout is reached.\n- Follow-up check asks again until the reminder is marked done.\n- Quiet hours can silence reminder playback during selected times.</string>
-    <string name="help_s9_title">Tone-only mode and reliability</string>
-    <string name="help_s9_content">- Tone-only mode uses a clear alarm tone instead of voice or TTS.\n- You can choose a custom tone-only alert sound, or keep the default alarm tone.\n- Alert even during DND lets %1$s try to play important reminders while Do Not Disturb is active.\n- When Alert even during DND is off, reminders blocked by DND go to Missed instead of playing.\n- This setting does not turn your phone\'s DND mode on or off. Android DND access is required before notification bypass becomes active.\n- When enabled, reminders use alarm-priority audio. Some phone routines can still block alarms if the system mode silences alarm audio.\n- If the selected sound is missing later, %1$s automatically falls back to the default alarm tone.\n- Use tone-only mode if your phone delays, suppresses, or stops spoken playback.\n- Settings &gt; Reminder check has step-by-step battery help for phones with aggressive background restrictions.\n- Keep notifications, exact alarms, and battery settings enabled for the best reminder reliability.</string>
-    <string name="help_s10_title">Widgets and Wear OS</string>
-    <string name="help_s10_content">- Quick Reminder widget opens Add Reminder directly.\n- Upcoming widget shows upcoming reminders and missed reminders.\n- Wear OS support depends on phone notifications and watch sync being enabled.</string>
-    <string name="help_s11_title">After device restart</string>
-    <string name="help_s11_content">- Future reminders are rescheduled automatically after restart.\n- Past-due reminders go through the missed reminder flow instead of firing unexpectedly on boot.</string>
-    <string name="help_s13_title">Follow-up checks</string>
-    <string name="help_s13_content">- A follow-up check asks \"Did you complete …?\" a few minutes after a reminder fires.\n- By default it keeps repeating until you mark the reminder done. You can set a repeat limit in Settings &gt; Snooze &amp; follow-up if you want it to stop on its own.\n- Done and Snooze end the current follow-up cycle; Quiet Time also stops follow-ups.\n- Follow-up checks continue after a device restart until done or the limit is reached.</string>
-    <string name="help_s14_title">Backup and import</string>
-    <string name="help_s14_content">- Back up reminders in Settings saves all upcoming reminders, including voice recordings, to a single file you choose.\n- Import reminders restores them on this or another device.\n- Imports skip exact duplicates and expired one-time reminders; recurring reminders continue from their next occurrence.\n- Imported reminders are scheduled immediately.</string>
-    <string name="help_s12_title">Keep reminders on screen until done</string>
-    <string name="help_s12_content">- Turn on Settings &gt; When a reminder rings &gt; Keep reminder on screen until done to pin the reminder notification so it isn\'t swiped away by accident.\n- While it is on, a swipe only silences the sound and leaves the reminder pending — it stays until you tap Done or Snooze.\n- Marking Done always works from the notification, the full-screen alert, or the reminder card, and it stops any follow-up re-alerts.\n- Pair it with a follow-up check so the reminder also re-alerts on a timer until it is completed.</string>
+    <string name="help_intro">Tap a question to see the answer.</string>
 
     <!-- What's new sheet -->
     <string name="action_continue">Continue</string>
@@ -631,12 +601,6 @@
     <string name="fsr_title">Allow full-screen alerts again</string>
     <string name="fsr_message">Lock-screen reminder alerts are still turned on in %1$s, but Android full-screen access is off. This can happen after reinstall or restore.</string>
     <!-- Version 2.0.34 help and startup highlights -->
-    <string name="help_s15_title">Customize the reminder form</string>
-    <string name="help_s15_content">- Open Settings &gt; Reminder form to show or hide Voice recording, Choose audio file, Typed reminder, and Short label.\n- Every switch works independently. If all three input methods are hidden, Add Reminder tells you which setting to turn back on.\n- When editing, a hidden section appears automatically if that reminder already contains its content.</string>
-    <string name="help_s16_title">Choose your voice recording mode</string>
-    <string name="help_s16_content">- Open Settings &gt; Reminder form &gt; Experimental voice enhancement.\n- Off (the default) keeps the original raw MIC/AAC recording behavior with no post-processing.\n- On enables the newer recorder safeguards, silence notice, background-noise cleanup, and voice-level normalization. Results and processing time can vary by device.\n- Silent takes are still available to preview and save.</string>
-    <string name="help_s17_title">More reliable reminder playback</string>
-    <string name="help_s17_content">- Reminder playback now starts its required Android foreground notification immediately, including on newer Android versions and phones with slower background startup.\n- This prevents the system timeout that could stop a reminder before its sound or voice begins.\n- Keep notification permission, exact alarms, and the recommended battery settings enabled for best reliability.</string>
     <string name="wn_form_title">Your reminder form, your way</string>
     <string name="wn_form_desc">In Settings &gt; Reminder form, independently show or hide Voice recording, Choose audio file, Typed reminder, and Short label.</string>
     <string name="wn_recording_title">Optional experimental voice enhancement</string>
@@ -645,6 +609,12 @@
     <string name="wn_reliability_desc">Reminder playback now starts safely and immediately in the foreground, preventing startup timeouts seen on some Android 12 and Android 16 devices.</string>
     <string name="settings_24_hour_time">Use 24-hour time</string>
     <string name="settings_24_hour_time_desc">Show every time as 17:30 instead of 5:30 PM.</string>
+    <string name="set_tap_sounds">Tap sounds</string>
+    <string name="set_tap_sounds_desc">Play a click when you tap a button or option. Silent when your phone is on silent or vibrate.</string>
+    <string name="set_strong_vibration">Strong vibration</string>
+    <string name="set_strong_vibration_desc">Vibrate hard, again and again, while a reminder rings, until you choose %1$s, %2$s or %3$s (up to 10 minutes). Helps if you might not hear it.</string>
+    <string name="set_flash_alert">Flash the light</string>
+    <string name="set_flash_alert_desc">Blink the camera flashlight while a reminder rings, so you can see it from across the room.</string>
     <string name="set_week_start">Week starts on</string>
     <string name="set_week_start_desc">The first day of the week in the date picker. A chosen day uses the phone\'s own date picker.</string>
     <string name="set_time_picker">Time picker</string>
@@ -931,6 +901,12 @@
     <string name="set_voice_download">Download voices</string>
     <string name="ae_voice_missing">This phone can’t read reminders in %1$s aloud yet. Download the voice, or record your voice instead. Until then, this reminder plays the alarm tone.</string>
     <string name="ae_voice_no_engine">This phone has no text-to-speech, so typed reminders can’t be read aloud. Install a speech engine, or record your voice instead. Until then, this reminder plays the alarm tone.</string>
+    <string name="ae_quiet_suggest">This recording sounds quiet. Turn on “%1$s” to make your recordings louder and clearer. It is also in %2$s > %3$s.</string>
+    <string name="ae_quiet_enabled">Voice enhancement is on. Record again to use it. You can turn it off in %1$s > %2$s.</string>
+    <string name="ae_quiet_turn_on">Turn on</string>
+    <string name="ae_quiet_not_now">Not now</string>
+    <string name="ae_voice_tip">Tip: “%1$s” can make your recordings louder and clearer. It is also in %2$s > %3$s.</string>
+    <string name="ae_tip_dont_show">Don’t show again</string>
     <string name="ae_voice_get_engine">Get speech engine</string>
     <string name="set_voice_check_again">Check again</string>
     <string name="set_voice_settings_unavailable">Couldn\'t open the phone\'s text-to-speech settings.</string>
@@ -960,4 +936,20 @@
     <string name="set_terms_of_use">Terms of use</string>
     <string name="wn_legal_title">Privacy policy and terms in the app</string>
     <string name="wn_legal_desc">Settings &gt; Help &amp; about now opens SpeakAlert\'s privacy policy and terms of use. Nothing else changed, and SpeakAlert still collects nothing about you.</string>
+    <string name="help_q1_title">How do I make a reminder?</string>
+    <string name="help_q1_body">Tap the mic button on Home. Record your message, type it, or pick an audio file.\nChoose the date and time, then tap %1$s.\nWhen it\'s due, the reminder plays your recording or reads your text aloud.</string>
+    <string name="help_q2_title">What do the buttons do when a reminder rings?</string>
+    <string name="help_q2_body">%1$s: the task is finished. For a repeating reminder, only this time is cleared.\n%2$s: reminds you again in a few minutes.\n%3$s: stops the sound but keeps the reminder, so you can decide later.\n%4$s: hear the reminder again.</string>
+    <string name="help_q3_title">How do I repeat a reminder, or keep being asked until it\'s done?</string>
+    <string name="help_q3_body">Repeat: when adding a reminder, choose daily, weekly, monthly, yearly or your own days.\nFollow-up check: the reminder asks again every few minutes until you tap %1$s.\nTo keep the reminder on screen until it\'s done, open Settings → %2$s.</string>
+    <string name="help_q4_title">My reminder was late, silent or missed. What can I do?</string>
+    <string name="help_q4_body">Some phones stop apps in the background to save battery. Open Settings → %1$s and follow the steps for your phone.\nIf spoken reminders don\'t play well, turn on %2$s in Settings → %4$s to hear an alarm tone instead.\nMissed reminders wait in the %3$s tab, where you can play or reschedule them. After a restart, your reminders are set again automatically.</string>
+    <string name="help_q5_title">How do I pause, edit or delete reminders?</string>
+    <string name="help_q5_body">Tap the pause button at the top of Home and choose how long. Home shows when the pause ends; tap %1$s to end it early.\nTo edit, mark done or delete a reminder, tap the three dots on its card. The copy button makes a duplicate.</string>
+    <string name="help_q6_title">Can I hear reminders better, or notice them if I can\'t hear well?</string>
+    <string name="help_q6_body">Settings → %1$s:\n• %2$s and %3$s: feel or see the alert when you can\'t hear it.\n• %4$s: plays reminders through hearing aids, headphones or the phone earpiece.\n\nSettings → %5$s:\n• %6$s: makes quiet voice recordings clearer.\n\nSettings → %7$s:\n• %8$s: a click each time you tap a button.</string>
+    <string name="help_q7_title">How do I back up reminders or move them to a new phone?</string>
+    <string name="help_q7_body">Open Settings → %1$s and tap %2$s to save your upcoming reminders, recordings included, to a file.\nOn the new phone, tap %3$s and choose that file.</string>
+    <string name="help_q8_title">Widgets, watch and the reminder form</string>
+    <string name="help_q8_body">Widgets: add %1$s widgets to your home screen to add a reminder quickly or see what\'s next.\nWatch: reminders appear on a Wear OS watch when your phone\'s notifications show there.\nReminder form: in Settings → %2$s, hide the parts you don\'t use.</string>
 </resources>

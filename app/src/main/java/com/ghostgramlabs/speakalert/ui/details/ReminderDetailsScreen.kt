@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.details
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import android.app.NotificationManager
 import android.content.Context
 import android.content.Intent
@@ -736,7 +737,8 @@ fun ReminderDetailsScreen(
                     TextButton(onClick = cancelDateFlow) {
                         Text(stringResource(R.string.action_cancel))
                     }
-                }
+                },
+                modifier = Modifier.tapSounds()
             ) {
                 DatePicker(state = dateState)
             }
@@ -841,7 +843,8 @@ fun ReminderDetailsScreen(
                     Text(stringResource(R.string.action_cancel))
                 }
             },
-            shape = androidx.compose.foundation.shape.RoundedCornerShape(24.dp)
+            shape = androidx.compose.foundation.shape.RoundedCornerShape(24.dp),
+            modifier = Modifier.tapSounds()
         )
     }
 
@@ -910,7 +913,8 @@ fun ReminderDetailsScreen(
                 OutlinedButton(onClick = { showRescheduleConfirmation = false }) {
                     Text(stringResource(R.string.action_cancel))
                 }
-            }
+            },
+            modifier = Modifier.tapSounds()
         )
     }
 }
@@ -1007,7 +1011,8 @@ private fun DetailsDatePicker(
                 TextButton(onClick = onDismiss) {
                     Text(stringResource(R.string.action_cancel))
                 }
-            }
+            },
+            modifier = Modifier.tapSounds()
         ) {
             DatePicker(state = dateState)
         }

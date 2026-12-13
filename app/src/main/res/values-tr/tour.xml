@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Tarihi ve saati ayarla. Her gün, her hafta ve daha fazlası için Yinele’yi kullan.</string>
     <string name="tour_save_title">Kaydet</string>
     <string name="tour_save_body">Kaydet’e dokun. Bu kadar: o saatte SpeakAlert hatırlatıcını söyler.</string>
-    <string name="tour_replay">Yeni Hatırlatıcı turunu göster</string>
-    <string name="tour_replay_toast">Tur, bir sonraki hatırlatıcı eklediğinde gösterilecek.</string>
+    <string name="tour_add_title">Hatırlatıcı ekle</string>
+    <string name="tour_add_body">Yeni bir hatırlatıcı oluşturmak için bu düğmeye dokun. Bir şeyin üstünü kapatıyorsa basılı tut ve kenara sürükle.</string>
+    <string name="tour_replay">İpuçlarını yeniden göster</string>
+    <string name="tour_replay_toast">İpuçları Ana ekranda yeniden görünecek.</string>
     <string name="wn_tour_title">Yeni hatırlatıcılar için rehberli tur</string>
     <string name="wn_tour_desc">İlk kez hatırlatıcı eklediğinde kısa bir tur her seçeneği gösterir: sesini kaydet, ses dosyası seç ya da telefonun sesli okuyacağı bir mesaj yaz. Yeniden görmek için ana ekranda ?’ye, ardından “Yeni Hatırlatıcı turunu göster” seçeneğine dokun.</string>
     <string name="wn_wheels_title">Saat seçmek için tekerlekler</string>
     <string name="wn_wheels_desc">Saatin rakamlarına dokunmak zorsa, saati ve dakikayı kaydırma tekerlekleriyle seçin. Saat seçicide “Kaydırma tekerleklerini kullan”a dokunun veya Ayarlar’dan seçin. Seçiminiz hatırlanır.</string>
     <string name="wn_missedfix_title">Silinen hatırlatıcılar artık geri gelmiyor</string>
     <string name="wn_missedfix_desc">Silinen veya kapatılan hatırlatıcılar, yeniden başlatma ya da saat değişikliğinden sonra yine “kaçırıldı” bildirimleriyle Kaçırılan ve Tamamlanan sekmelerine geri gelebiliyordu. Artık geri gelmiyorlar ve kalan kayıtlar temizleniyor.</string>
+    <string name="wn_alerts_title">Hatırlatıcıyı hissedin veya görün</string>
+    <string name="wn_alerts_desc">Bir hatırlatıcıyı duymayabilirseniz Ayarlar → %1$s bölümünü açın ve %2$s veya %3$s özelliğini açın. Siz %4$s, %5$s veya %6$s düğmesine dokunana kadar telefon güçlü titrer ve fener yanıp söner.</string>
+    <string name="wn_tapsound_title">Dokunurken tık sesi</string>
+    <string name="wn_tapsound_desc">Her düğmede tık sesi duymak için Ayarlar → %2$s bölümünde %1$s özelliğini açın. Telefon sessizdeyken ses çıkmaz.</string>
+    <string name="wn_voicetip_title">Daha net ses kayıtları</string>
+    <string name="wn_voicetip_desc">Kayıttan sonra bir ipucu, %1$s özelliğinin sesinizi daha yüksek ve net yapabileceğini gösterir. Tek dokunuşla açılır.</string>
+    <string name="wn_simplehelp_title">Daha basit Yardım</string>
+    <string name="wn_simplehelp_desc">Yardım artık kısa bir soru listesi. Ayarlar\'da tam olarak nereye gideceğinizi söyleyen kısa bir cevap için birine dokunun.</string>
 </resources>

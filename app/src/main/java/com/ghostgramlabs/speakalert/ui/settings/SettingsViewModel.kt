@@ -231,6 +231,32 @@ class SettingsViewModel(
         viewModelScope.launch { settingsRepository.setUse24HourTime(enabled) }
     }
 
+    val strongVibrationEnabled = settingsRepository.strongVibrationEnabled
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
+    fun setStrongVibrationEnabled(context: android.content.Context, enabled: Boolean) {
+        if (enabled) com.ghostgramlabs.speakalert.alarm.AlertSignals.preview(context, vibrate = true, flash = false)
+        viewModelScope.launch { settingsRepository.setStrongVibrationEnabled(enabled) }
+    }
+
+    val flashAlertEnabled = settingsRepository.flashAlertEnabled
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
+    fun setFlashAlertEnabled(context: android.content.Context, enabled: Boolean) {
+        if (enabled) com.ghostgramlabs.speakalert.alarm.AlertSignals.preview(context, vibrate = false, flash = true)
+        viewModelScope.launch { settingsRepository.setFlashAlertEnabled(enabled) }
+    }
+
+    val tapSoundsEnabled = settingsRepository.tapSoundsEnabled
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
+    fun setTapSoundsEnabled(enabled: Boolean) {
+        // Turning it on is the moment to hear what it sounds like: the tap that did it ran
+        // before the saved value reached TapSound, so it was silent.
+        if (enabled) com.ghostgramlabs.speakalert.util.TapSound.play()
+        viewModelScope.launch { settingsRepository.setTapSoundsEnabled(enabled) }
+    }
+
     val debugLoggingEnabled = settingsRepository.debugLoggingEnabled
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
 

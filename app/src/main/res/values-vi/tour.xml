@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Đặt ngày và giờ. Dùng Lặp lại để nhắc mỗi ngày, mỗi tuần và hơn thế.</string>
     <string name="tour_save_title">Lưu lại</string>
     <string name="tour_save_body">Chạm Lưu. Vậy là xong: đến giờ đó, SpeakAlert sẽ nói lời nhắc của bạn.</string>
-    <string name="tour_replay">Xem hướng dẫn Lời nhắc mới</string>
-    <string name="tour_replay_toast">Hướng dẫn sẽ hiện vào lần tới bạn thêm lời nhắc.</string>
+    <string name="tour_add_title">Thêm lời nhắc</string>
+    <string name="tour_add_body">Chạm vào nút này để tạo lời nhắc mới. Nếu nút che mất thứ gì, hãy nhấn giữ rồi kéo nó sang chỗ khác.</string>
+    <string name="tour_replay">Xem lại mẹo</string>
+    <string name="tour_replay_toast">Mẹo sẽ hiện lại trên màn hình chính.</string>
     <string name="wn_tour_title">Hướng dẫn cho lời nhắc mới</string>
     <string name="wn_tour_desc">Lần đầu bạn thêm lời nhắc, một hướng dẫn ngắn sẽ chỉ từng lựa chọn: ghi âm giọng nói, chọn tệp âm thanh, hoặc gõ tin nhắn để điện thoại đọc to. Để xem lại, chạm ? trên màn hình chính, rồi chạm “Xem hướng dẫn Lời nhắc mới”.</string>
     <string name="wn_wheels_title">Bánh xe cuộn để chọn giờ</string>
     <string name="wn_wheels_desc">Nếu khó chạm đúng số trên đồng hồ, hãy chọn giờ và phút bằng bánh xe cuộn. Chạm “Dùng bánh xe cuộn” trong phần chọn giờ, hoặc chọn trong Cài đặt. Lựa chọn của bạn sẽ được ghi nhớ.</string>
     <string name="wn_missedfix_title">Lời nhắc đã xoá không còn quay lại</string>
     <string name="wn_missedfix_desc">Lời nhắc đã xoá hoặc bỏ qua có thể quay lại trong Bỏ lỡ và Đã xong, kèm thông báo “bị lỡ” mới sau khi khởi động lại hoặc đổi giờ. Giờ chúng không quay lại nữa, và các mục còn sót được xoá.</string>
+    <string name="wn_alerts_title">Cảm nhận hoặc nhìn thấy lời nhắc</string>
+    <string name="wn_alerts_desc">Nếu bạn có thể không nghe thấy lời nhắc, mở Cài đặt → %1$s và bật %2$s hoặc %3$s. Điện thoại rung mạnh và đèn pin nhấp nháy cho đến khi bạn chạm %4$s, %5$s hoặc %6$s.</string>
+    <string name="wn_tapsound_title">Tiếng click khi chạm</string>
+    <string name="wn_tapsound_desc">Bật %1$s trong Cài đặt → %2$s để nghe tiếng click ở mỗi nút. Không phát tiếng khi điện thoại ở chế độ im lặng.</string>
+    <string name="wn_voicetip_title">Bản ghi âm rõ hơn</string>
+    <string name="wn_voicetip_desc">Sau khi ghi âm, một mẹo cho biết %1$s có thể làm giọng bạn to và rõ hơn. Chỉ một chạm là bật.</string>
+    <string name="wn_simplehelp_title">Trợ giúp đơn giản hơn</string>
+    <string name="wn_simplehelp_desc">Trợ giúp giờ là một danh sách câu hỏi ngắn. Chạm vào một câu để xem câu trả lời ngắn, chỉ rõ cần vào đâu trong Cài đặt.</string>
 </resources>

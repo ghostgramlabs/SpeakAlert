@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Lege Datum und Uhrzeit fest. Mit Wiederholen erinnert dich die App täglich, wöchentlich und mehr.</string>
     <string name="tour_save_title">Speichern</string>
     <string name="tour_save_body">Tippe auf Speichern. Fertig: Zu dieser Zeit spricht SpeakAlert deine Erinnerung.</string>
-    <string name="tour_replay">Tour für neue Erinnerungen zeigen</string>
-    <string name="tour_replay_toast">Die Tour erscheint, wenn du das nächste Mal eine Erinnerung hinzufügst.</string>
+    <string name="tour_add_title">Erinnerung hinzufügen</string>
+    <string name="tour_add_body">Tippe auf diese Taste, um eine neue Erinnerung zu erstellen. Verdeckt sie etwas, halte sie gedrückt und zieh sie zur Seite.</string>
+    <string name="tour_replay">Tipps erneut zeigen</string>
+    <string name="tour_replay_toast">Die Tipps erscheinen wieder auf dem Startbildschirm.</string>
     <string name="wn_tour_title">Eine geführte Tour für neue Erinnerungen</string>
     <string name="wn_tour_desc">Wenn du zum ersten Mal eine Erinnerung hinzufügst, zeigt dir eine kurze Tour jede Möglichkeit: Stimme aufnehmen, Audiodatei wählen oder eine Nachricht tippen, die dein Handy laut vorliest. Um sie erneut zu sehen, tippe auf dem Startbildschirm auf ? und dann auf „Tour für neue Erinnerungen zeigen“.</string>
     <string name="wn_wheels_title">Scrollräder für die Uhrzeit</string>
     <string name="wn_wheels_desc">Wenn die Zahlen der Uhr schwer zu treffen sind, wählen Sie Stunde und Minute stattdessen mit Scrollrädern. Tippen Sie in der Uhrzeitauswahl auf „Stattdessen Scrollräder verwenden“ oder wählen Sie es in den Einstellungen. Ihre Wahl wird gespeichert.</string>
     <string name="wn_missedfix_title">Gelöschte Erinnerungen bleiben weg</string>
     <string name="wn_missedfix_desc">Gelöschte oder verworfene Erinnerungen konnten unter Verpasst und Erledigt zurückkehren, mit erneuten „Verpasst“-Benachrichtigungen nach einem Neustart oder einer Zeitänderung. Jetzt bleiben sie weg, und übrig gebliebene Einträge werden entfernt.</string>
+    <string name="wn_alerts_title">Erinnerungen spüren oder sehen</string>
+    <string name="wn_alerts_desc">Wenn du eine Erinnerung vielleicht nicht hörst, öffne Einstellungen → %1$s und schalte %2$s oder %3$s ein. Das Handy vibriert stark und die Taschenlampe blinkt, bis du „%4$s“, „%5$s“ oder „%6$s“ tippst.</string>
+    <string name="wn_tapsound_title">Ein Klick beim Tippen</string>
+    <string name="wn_tapsound_desc">Schalte %1$s unter Einstellungen → %2$s ein, um bei jeder Taste einen Klick zu hören. Im Lautlos-Modus bleibt es still.</string>
+    <string name="wn_voicetip_title">Deutlichere Sprachaufnahmen</string>
+    <string name="wn_voicetip_desc">Nach der Aufnahme zeigt ein Tipp, dass %1$s deine Stimme lauter und klarer machen kann. Ein Tippen schaltet es ein.</string>
+    <string name="wn_simplehelp_title">Einfachere Hilfe</string>
+    <string name="wn_simplehelp_desc">Die Hilfe ist jetzt eine kurze Liste von Fragen. Tippe auf eine für eine kurze Antwort, die genau sagt, wo es in den Einstellungen ist.</string>
 </resources>

@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.components
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -111,7 +112,7 @@ fun AppTimePickerDialog(
             // Capped at Material's dialog width. Uncapped, the wheels' full-width band stretches
             // the dialog to the display's width, and in landscape on a phone with a camera hole
             // Android shifts that window clear of the hole, pushing its far edge off screen.
-            modifier = Modifier.padding(horizontal = 24.dp).widthIn(max = 560.dp)
+            modifier = Modifier.padding(horizontal = 24.dp).widthIn(max = 560.dp).tapSounds()
         ) {
             Column(modifier = Modifier.verticalScroll(rememberScrollState()).padding(24.dp)) {
                 Text(

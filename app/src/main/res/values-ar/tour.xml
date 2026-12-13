@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">حدّد التاريخ والوقت. استخدم التكرار لتذكيرات يومية أو أسبوعية وغيرها.</string>
     <string name="tour_save_title">احفظه</string>
     <string name="tour_save_body">اضغط حفظ. هذا كل شيء: في ذلك الوقت، ينطق SpeakAlert تذكيرك.</string>
-    <string name="tour_replay">عرض جولة تذكير جديد</string>
-    <string name="tour_replay_toast">ستظهر الجولة في المرة القادمة التي تضيف فيها تذكيرًا.</string>
+    <string name="tour_add_title">أضف تذكيرًا</string>
+    <string name="tour_add_body">اضغط على هذا الزر لإنشاء تذكير جديد. إذا كان يغطي شيئًا، فاضغط عليه مطولًا واسحبه بعيدًا.</string>
+    <string name="tour_replay">إعادة عرض النصائح</string>
+    <string name="tour_replay_toast">ستظهر النصائح مرة أخرى على الشاشة الرئيسية.</string>
     <string name="wn_tour_title">جولة إرشادية للتذكيرات الجديدة</string>
     <string name="wn_tour_desc">عند إضافة تذكير لأول مرة، تعرض جولة قصيرة كل خيار: تسجيل صوتك أو اختيار ملف صوتي أو كتابة رسالة يقرؤها هاتفك بصوت عالٍ. لمشاهدتها مجددًا، اضغط ? في الشاشة الرئيسية ثم «عرض جولة تذكير جديد».</string>
     <string name="wn_wheels_title">عجلات تمرير لاختيار الوقت</string>
     <string name="wn_wheels_desc">إذا كان النقر على أرقام الساعة صعبًا، فاختر الساعة والدقيقة بعجلات التمرير. انقر «استخدام عجلات التمرير بدلاً من ذلك» في أداة اختيار الوقت، أو اخترها من الإعدادات. يُحفظ اختيارك.</string>
     <string name="wn_missedfix_title">التذكيرات المحذوفة لم تعد ترجع</string>
     <string name="wn_missedfix_desc">كانت التذكيرات المحذوفة أو المتجاهَلة قد تعود إلى «الفائتة» و«المنجزة» مع إشعارات «فائت» جديدة بعد إعادة التشغيل أو تغيّر الساعة. الآن لا تعود، وتُحذف الإدخالات المتبقية.</string>
+    <string name="wn_alerts_title">اشعر بالتذكير أو شاهده</string>
+    <string name="wn_alerts_desc">إذا كنت قد لا تسمع التذكير، افتح الإعدادات ← %1$s وفعّل %2$s أو %3$s. يهتز الهاتف بقوة ويومض المصباح حتى تضغط %4$s أو %5$s أو %6$s.</string>
+    <string name="wn_tapsound_title">نقرة عند الضغط</string>
+    <string name="wn_tapsound_desc">فعّل %1$s في الإعدادات ← %2$s لتسمع نقرة عند كل زر. لا يصدر صوتًا عندما يكون الهاتف صامتًا.</string>
+    <string name="wn_voicetip_title">تسجيلات صوتية أوضح</string>
+    <string name="wn_voicetip_desc">بعد التسجيل تظهر نصيحة بأن %1$s يمكنه جعل صوتك أعلى وأوضح. ضغطة واحدة تفعّله.</string>
+    <string name="wn_simplehelp_title">مساعدة أبسط</string>
+    <string name="wn_simplehelp_desc">المساعدة الآن قائمة قصيرة من الأسئلة. اضغط على سؤال لترى إجابة قصيرة تخبرك أين تذهب في الإعدادات بالضبط.</string>
 </resources>

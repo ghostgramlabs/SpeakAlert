@@ -51,6 +51,16 @@ enum class RecordingIssue {
     SILENT
 }
 
+/** The note under a new recording, while voice enhancement is off, saying it exists. */
+enum class QuietRecordingHint {
+    /** The take came out quiet: say so, and suggest voice enhancement. */
+    SUGGEST,
+    /** An ordinary take: a tip that voice enhancement exists, until "Don't show again". */
+    TIP,
+    /** The user turned it on from the note; the next take will use it. */
+    ENABLED
+}
+
 data class AddEditUiState(
     val initialReminderId: Long = -1L,
     val title: String = "",
@@ -72,6 +82,7 @@ data class AddEditUiState(
     val recordingElapsedSeconds: Int = 0, // For displaying recording time
     val currentAmplitude: Int = 0, // For waveform visualization
     val recordingIssue: RecordingIssue? = null,
+    val quietRecordingHint: QuietRecordingHint? = null,
     val isTextToSpeechEnabled: Boolean = true,
     val showVoiceRecordingSection: Boolean = true,
     val showAudioFileSection: Boolean = true,
@@ -117,6 +128,8 @@ class AddEditViewModel(
     private var tempAudioFile: File? = null
     private var playbackJob: kotlinx.coroutines.Job? = null
     private var recordingTimerJob: kotlinx.coroutines.Job? = null
+    // Loudest level polled during the current take, for the quiet-recording hint.
+    private var takePeak = 0
     private var enhancementJob: Job? = null
     private var currentRecordingUsesExperimentalBehavior = false
     private val detachedTempFiles = java.util.Collections.synchronizedSet(mutableSetOf<File>())
@@ -136,6 +149,19 @@ class AddEditViewModel(
 
     companion object {
         const val MAX_RECORDING_SECONDS = 5 * 60 // 5 minutes
+
+        /**
+         * MediaRecorder peaks run 0..32767; ordinary speech at arm's length peaks well above
+         * this. Below it the reminder will be hard to hear across a room.
+         */
+        const val QUIET_PEAK_THRESHOLD = 3000
+
+        /**
+         * Quiet, but with real sound in it. A take with no level at all is a capture problem
+         * (or a phone that reports no levels), which louder processing would not fix.
+         */
+        fun isQuietTake(peak: Int): Boolean =
+            peak >= RecordingOutcome.SILENCE_PEAK_THRESHOLD && peak < QUIET_PEAK_THRESHOLD
     }
 
     init {
@@ -261,8 +287,10 @@ class AddEditViewModel(
                 showError = false,
                 recordingElapsedSeconds = 0,
                 currentAmplitude = 0,
-                recordingIssue = null
+                recordingIssue = null,
+                quietRecordingHint = null
             ))
+            takePeak = 0
             
             // Start timer to track elapsed time and poll amplitude
             recordingTimerJob?.cancel()
@@ -273,6 +301,7 @@ class AddEditViewModel(
                     elapsedMs += 100
 
                     val amplitude = recorder.getMaxAmplitude()
+                    if (amplitude > takePeak) takePeak = amplitude
                     val seconds = (elapsedMs / 1000).toInt()
 
                     _uiState.value = _uiState.value.copy(
@@ -319,14 +348,20 @@ class AddEditViewModel(
 
         if (!useExperimentalBehavior) {
             // Exact audio behavior from 300df35: accept the raw recorder file without silence
-            // classification, warnings, normalization, or codec post-processing.
+            // classification, warnings, normalization, or codec post-processing. A quiet take
+            // only earns a hint pointing at the enhancement that would have lifted it.
+            val quiet = tempAudioFile != null && isQuietTake(maxOf(takePeak, outcome.peakAmplitude))
             setDraftState(_uiState.value.copy(
                 isRecording = false,
                 recordedAudioPath = tempAudioFile?.absolutePath,
                 isCustomAudioFile = false,
                 customAudioFileName = null,
-                recordingIssue = null
+                recordingIssue = null,
+                quietRecordingHint = if (quiet) QuietRecordingHint.SUGGEST else null
             ))
+            tempAudioFile?.let { take ->
+                if (!quiet) offerVoiceEnhancementTip(take.absolutePath)
+            }
             return
         }
 
@@ -366,6 +401,21 @@ class AddEditViewModel(
         // Do not normalize a silent take: preserving the exact captured file is safer than
         // turning its noise floor into audible sound.
         if (!outcome.isSilent) enhanceRecording(outcome.file)
+    }
+
+    /**
+     * After an ordinary take with enhancement off, let the user know the option exists. Read
+     * here rather than held as state: it is only needed once per take.
+     */
+    private fun offerVoiceEnhancementTip(takePath: String) {
+        viewModelScope.launch {
+            val dismissed = runCatching { settingsRepository.voiceEnhancementTipDismissed.first() }
+                .getOrDefault(true)
+            val state = _uiState.value
+            if (!dismissed && state.recordedAudioPath == takePath && state.quietRecordingHint == null) {
+                _uiState.value = state.copy(quietRecordingHint = QuietRecordingHint.TIP)
+            }
+        }
     }
 
     /**
@@ -420,6 +470,20 @@ class AddEditViewModel(
     }
 
     /** Clears a one-shot recording warning after the UI has shown it. */
+    /** "Turn on" in the quiet-recording hint: the same switch as Settings > Reminder form. */
+    fun enableVoiceEnhancementFromHint() {
+        viewModelScope.launch { settingsRepository.setExperimentalVoiceEnhancementEnabled(true) }
+        _uiState.value = _uiState.value.copy(quietRecordingHint = QuietRecordingHint.ENABLED)
+    }
+
+    fun dismissQuietRecordingHint() {
+        // "Don't show again" on the everyday tip is remembered; a quiet take is still flagged.
+        if (_uiState.value.quietRecordingHint == QuietRecordingHint.TIP) {
+            viewModelScope.launch { settingsRepository.setVoiceEnhancementTipDismissed(true) }
+        }
+        _uiState.value = _uiState.value.copy(quietRecordingHint = null)
+    }
+
     fun clearRecordingIssue() {
         if (_uiState.value.recordingIssue != null) {
             _uiState.value = _uiState.value.copy(recordingIssue = null)

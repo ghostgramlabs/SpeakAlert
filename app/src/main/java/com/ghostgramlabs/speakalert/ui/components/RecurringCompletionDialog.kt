@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.components
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -37,7 +38,8 @@ fun RecurringCompletionDialog(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier

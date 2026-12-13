@@ -73,6 +73,16 @@ class SettingsRepository internal constructor(
         val LAST_WHATS_NEW_VERSION_SHOWN = stringPreferencesKey("last_whats_new_version_shown")
         /** The Add Reminder spotlight tour ran (finished or skipped); Help can show it again. */
         val ADD_REMINDER_TOUR_SHOWN = booleanPreferencesKey("add_reminder_tour_shown")
+        /** The Home tour (the add button) ran; absent means "same as the Add Reminder tour". */
+        val HOME_TOUR_SHOWN = booleanPreferencesKey("home_tour_shown")
+        /** Play a click on every tap in the app, whatever the phone's own Touch sounds setting. */
+        val TAP_SOUNDS_ENABLED = booleanPreferencesKey("tap_sounds_enabled")
+        /** Vibrate hard, on repeat, while a reminder rings (for people who may not hear it). */
+        val STRONG_VIBRATION_ENABLED = booleanPreferencesKey("strong_vibration_enabled")
+        /** Blink the camera flashlight while a reminder rings. */
+        val FLASH_ALERT_ENABLED = booleanPreferencesKey("flash_alert_enabled")
+        /** "Don't show again" on the voice-enhancement tip under a new recording. */
+        val VOICE_ENHANCEMENT_TIP_DISMISSED = booleanPreferencesKey("voice_enhancement_tip_dismissed")
 
         // In-app rating prompt tracking
         val APP_OPEN_COUNT = intPreferencesKey("app_open_count")
@@ -100,7 +110,8 @@ class SettingsRepository internal constructor(
             FOLLOW_UP_MAX_REPEATS, THEME_MODE, CARD_DONE_COLOR, CARD_DELETE_COLOR,
             FULL_SCREEN_ALERT_ENABLED, SHOW_VOICE_RECORDING_SECTION,
             EXPERIMENTAL_VOICE_ENHANCEMENT_ENABLED, SHOW_AUDIO_FILE_SECTION,
-            SHOW_TYPED_REMINDER_SECTION, SHOW_SHORT_LABEL_SECTION
+            SHOW_TYPED_REMINDER_SECTION, SHOW_SHORT_LABEL_SECTION, TAP_SOUNDS_ENABLED,
+            STRONG_VIBRATION_ENABLED, FLASH_ALERT_ENABLED
         )
     }
 
@@ -412,6 +423,41 @@ class SettingsRepository internal constructor(
 
     suspend fun setAddReminderTourShown(shown: Boolean) {
         dataStore.edit { it[ADD_REMINDER_TOUR_SHOWN] = shown }
+    }
+
+    // Someone who already finished the Add Reminder tour knows where the add button is, so an
+    // update does not greet existing users with a tip they no longer need.
+    val homeTourShown: Flow<Boolean> = dataStore.data.map {
+        it[HOME_TOUR_SHOWN] ?: it[ADD_REMINDER_TOUR_SHOWN] ?: false
+    }
+
+    suspend fun setHomeTourShown(shown: Boolean) {
+        dataStore.edit { it[HOME_TOUR_SHOWN] = shown }
+    }
+
+    val tapSoundsEnabled: Flow<Boolean> = dataStore.data.map { it[TAP_SOUNDS_ENABLED] ?: false }
+
+    suspend fun setTapSoundsEnabled(enabled: Boolean) {
+        dataStore.edit { it[TAP_SOUNDS_ENABLED] = enabled }
+    }
+
+    val strongVibrationEnabled: Flow<Boolean> = dataStore.data.map { it[STRONG_VIBRATION_ENABLED] ?: false }
+
+    suspend fun setStrongVibrationEnabled(enabled: Boolean) {
+        dataStore.edit { it[STRONG_VIBRATION_ENABLED] = enabled }
+    }
+
+    val flashAlertEnabled: Flow<Boolean> = dataStore.data.map { it[FLASH_ALERT_ENABLED] ?: false }
+
+    suspend fun setFlashAlertEnabled(enabled: Boolean) {
+        dataStore.edit { it[FLASH_ALERT_ENABLED] = enabled }
+    }
+
+    val voiceEnhancementTipDismissed: Flow<Boolean> =
+        dataStore.data.map { it[VOICE_ENHANCEMENT_TIP_DISMISSED] ?: false }
+
+    suspend fun setVoiceEnhancementTipDismissed(dismissed: Boolean) {
+        dataStore.edit { it[VOICE_ENHANCEMENT_TIP_DISMISSED] = dismissed }
     }
 
     val lastBootTimestamp: Flow<Long> = dataStore.data.map { it[LAST_BOOT_TIMESTAMP] ?: 0L }

@@ -54,6 +54,7 @@ class SystemReminderAlertNotifications(
 ) : ReminderAlertNotifications {
     override fun onResolved(reminderId: Long) {
         ToneAlertPlayer.stop(reminderId)
+        AlertSignals.stop(reminderId)
         com.ghostgramlabs.speakalert.service.ReminderPlaybackService.stop(context, reminderId)
         NotificationHelper.cancelAlertNotification(context, reminderId)
     }

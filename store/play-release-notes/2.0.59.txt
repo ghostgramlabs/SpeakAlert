@@ -1,0 +1,102 @@
+<en-US>
+• New: strong vibration and a blinking flashlight while a reminder rings, for people who may not hear it. Settings › When a reminder rings
+• New: tap sounds, a click on every button (Settings › Language & appearance)
+• Simpler Help: short questions with short answers
+• After recording, a tip shows how to make your voice clearer
+</en-US>
+<ar>
+• جديد: اهتزاز قوي ومصباح يومض أثناء رنين التذكير، لمن قد لا يسمعه
+• جديد: أصوات اللمس، نقرة عند كل زر
+• مساعدة أبسط: أسئلة وإجابات قصيرة
+• بعد التسجيل تظهر نصيحة توضح كيف تجعل صوتك أوضح
+</ar>
+<bn-BD>
+• নতুন: রিমাইন্ডার বাজার সময় জোরালো কম্পন ও জ্বলা-নেভা টর্চ, যাঁরা হয়তো শুনতে পান না তাঁদের জন্য
+• নতুন: ট্যাপের শব্দ, প্রতিটি বোতামে ক্লিক
+• সহজ সাহায্য: ছোট প্রশ্ন, ছোট উত্তর
+• রেকর্ডের পর টিপ দেখায় কীভাবে কণ্ঠ আরও পরিষ্কার করবেন
+</bn-BD>
+<de-DE>
+• Neu: starke Vibration und blinkende Taschenlampe, während eine Erinnerung klingelt – für alle, die sie überhören könnten
+• Neu: Tippgeräusche, ein Klick bei jeder Taste
+• Einfachere Hilfe: kurze Fragen, kurze Antworten
+• Nach der Aufnahme zeigt ein Tipp, wie deine Stimme deutlicher wird
+</de-DE>
+<el-GR>
+• Νέο: δυνατή δόνηση και φακός που αναβοσβήνει όσο χτυπά μια υπενθύμιση, για όσους ίσως δεν την ακούσουν
+• Νέο: ήχοι πατήματος, ένα κλικ σε κάθε κουμπί
+• Πιο απλή Βοήθεια: σύντομες ερωτήσεις και απαντήσεις
+• Μετά την ηχογράφηση, μια συμβουλή δείχνει πώς να γίνει πιο καθαρή η φωνή
+</el-GR>
+<es-ES>
+• Nuevo: vibración fuerte y linterna que parpadea mientras suena un recordatorio, para quien pueda no oírlo
+• Nuevo: sonidos al tocar, un clic en cada botón
+• Ayuda más sencilla: preguntas y respuestas cortas
+• Tras grabar, un consejo muestra cómo hacer tu voz más clara
+</es-ES>
+<fr-FR>
+• Nouveau : vibration forte et lampe qui clignote pendant qu'un rappel sonne, pour ceux qui pourraient ne pas l'entendre
+• Nouveau : sons des touches, un clic sur chaque bouton
+• Aide plus simple : questions et réponses courtes
+• Après un enregistrement, une astuce montre comment rendre la voix plus claire
+</fr-FR>
+<hi-IN>
+• नया: रिमाइंडर बजने पर तेज़ वाइब्रेशन और चमकती टॉर्च, उनके लिए जो शायद सुन न पाएं
+• नया: टैप की आवाज़, हर बटन पर क्लिक
+• आसान मदद: छोटे सवाल, छोटे जवाब
+• रिकॉर्ड करने के बाद सुझाव बताता है कि आवाज़ कैसे साफ़ करें
+</hi-IN>
+<id>
+• Baru: getaran kuat dan senter berkedip saat pengingat berbunyi, untuk yang mungkin tidak mendengarnya
+• Baru: bunyi ketukan, klik di setiap tombol
+• Bantuan lebih sederhana: pertanyaan dan jawaban singkat
+• Setelah merekam, tips menunjukkan cara membuat suara lebih jelas
+</id>
+<ja-JP>
+• 新機能：リマインダーが鳴っている間、強い振動とライトの点滅で知らせます（聞こえにくい方向け）
+• 新機能：タップ音（ボタンを押すとクリック音）
+• ヘルプを簡単に：短い質問と答え
+• 録音後、声をクリアにする方法をヒントで表示
+</ja-JP>
+<ml-IN>
+• പുതിയത്: റിമൈൻഡർ മുഴങ്ങുമ്പോൾ ശക്തമായ വൈബ്രേഷനും മിന്നുന്ന ടോർച്ചും, കേൾക്കാതെ പോയേക്കാവുന്നവർക്ക്
+• പുതിയത്: ടാപ്പ് ശബ്ദം, ഓരോ ബട്ടണിലും ക്ലിക്ക്
+• ലളിതമായ സഹായം: ചെറിയ ചോദ്യങ്ങൾ, ചെറിയ ഉത്തരങ്ങൾ
+• റെക്കോർഡിന് ശേഷം ശബ്ദം വ്യക്തമാക്കുന്ന വഴി ടിപ്പ് കാണിക്കും
+</ml-IN>
+<pt-BR>
+• Novo: vibração forte e lanterna piscando enquanto um lembrete toca, para quem pode não ouvir
+• Novo: sons de toque, um clique em cada botão
+• Ajuda mais simples: perguntas e respostas curtas
+• Depois de gravar, uma dica mostra como deixar sua voz mais clara
+</pt-BR>
+<ru-RU>
+• Новое: сильная вибрация и мигающий фонарик, пока звучит напоминание, — для тех, кто может его не услышать
+• Новое: звук нажатий, щелчок на каждой кнопке
+• Простая справка: короткие вопросы и ответы
+• После записи подсказка покажет, как сделать голос чётче
+</ru-RU>
+<ta-IN>
+• புதியது: நினைவூட்டல் ஒலிக்கும்போது வலுவான அதிர்வும் மின்னும் டார்ச்சும், கேட்காமல் போகக்கூடியவர்களுக்கு
+• புதியது: தட்டும் ஒலி, ஒவ்வொரு பொத்தானிலும் கிளிக்
+• எளிதான உதவி: சிறு கேள்விகள், சிறு பதில்கள்
+• பதிவுக்குப் பின், குரலைத் தெளிவாக்கும் வழியைக் குறிப்பு காட்டும்
+</ta-IN>
+<te-IN>
+• కొత్తది: రిమైండర్ మోగేటప్పుడు గట్టి వైబ్రేషన్, మెరిసే టార్చ్, వినపడకపోయే వారి కోసం
+• కొత్తది: నొక్కే శబ్దాలు, ప్రతి బటన్‌పై క్లిక్
+• సులభమైన సహాయం: చిన్న ప్రశ్నలు, చిన్న సమాధానాలు
+• రికార్డ్ తర్వాత గొంతును స్పష్టం చేసే మార్గాన్ని చిట్కా చూపిస్తుంది
+</te-IN>
+<tr-TR>
+• Yeni: hatırlatıcı çalarken güçlü titreşim ve yanıp sönen fener, duymayabilecekler için
+• Yeni: dokunma sesleri, her düğmede bir tık
+• Daha basit Yardım: kısa sorular, kısa cevaplar
+• Kayıttan sonra bir ipucu sesinizi nasıl daha net yapacağınızı gösterir
+</tr-TR>
+<vi>
+• Mới: rung mạnh và đèn pin nhấp nháy khi lời nhắc reo, cho người có thể không nghe thấy
+• Mới: âm thanh khi chạm, tiếng click ở mỗi nút
+• Trợ giúp đơn giản hơn: câu hỏi và câu trả lời ngắn
+• Sau khi ghi âm, một mẹo chỉ cách làm giọng rõ hơn
+</vi>

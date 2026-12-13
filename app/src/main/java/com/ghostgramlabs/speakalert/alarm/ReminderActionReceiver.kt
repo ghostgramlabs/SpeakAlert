@@ -35,6 +35,7 @@ class ReminderActionReceiver : BroadcastReceiver() {
                 // Play from notification - start playback service
                 // NOTE: Do NOT cancel the alert notification - it stays visible until Done/Snooze
                 ToneAlertPlayer.stop()
+                AlertSignals.stop()
                 val audioPath = intent.getStringExtra("audioPath")
                 val reminderText = intent.getStringExtra("reminderText")
                 val title = intent.getStringExtra("title") ?: APP_DISPLAY_NAME
@@ -68,6 +69,7 @@ class ReminderActionReceiver : BroadcastReceiver() {
                 // on screen so the user can still choose Done or Snooze.
                 ReminderPlaybackService.stop(context)
                 ToneAlertPlayer.stop()
+                AlertSignals.stop()
                 com.ghostgramlabs.speakalert.util.FileLogger.log(
                     "ACTION_SILENCE: Alarm silenced; reminder left pending for reminder $reminderId"
                 )
@@ -82,6 +84,7 @@ class ReminderActionReceiver : BroadcastReceiver() {
         ReminderPlaybackService.stop(context)
         // Stop any active tone-only alarm tone.
         ToneAlertPlayer.stop()
+        AlertSignals.stop()
 
         CoroutineScope(Dispatchers.IO).launch {
             val reminder = repository.getReminder(reminderId) ?: return@launch

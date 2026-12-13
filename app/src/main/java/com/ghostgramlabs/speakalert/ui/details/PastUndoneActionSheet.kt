@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.details
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
@@ -27,7 +28,8 @@ fun PastUndoneActionSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         containerColor = MaterialTheme.colorScheme.surface,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier

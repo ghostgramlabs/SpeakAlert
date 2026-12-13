@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.components
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -70,7 +71,8 @@ fun DateTimePickerDialog(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         containerColor = MaterialTheme.colorScheme.surface,
-        tonalElevation = 0.dp
+        tonalElevation = 0.dp,
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -276,7 +278,8 @@ fun DateTimePickerDialog(
                         Text(stringResource(R.string.action_cancel))
                     }
                 },
-                shape = RoundedCornerShape(24.dp)
+                shape = RoundedCornerShape(24.dp),
+                modifier = Modifier.tapSounds()
             ) {
                 DatePicker(state = datePickerState)
             }

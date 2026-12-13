@@ -1,6 +1,24 @@
 package com.ghostgramlabs.speakalert.ui.settings
 
+import com.ghostgramlabs.speakalert.util.tapSounds
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.height
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.material3.Icon
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import kotlinx.coroutines.delay
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -59,7 +77,8 @@ fun HelpDialog(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -76,110 +95,58 @@ fun HelpDialog(
                 fontWeight = FontWeight.SemiBold
             )
             Text(
-                text = stringResource(R.string.help_intro, APP_DISPLAY_NAME),
+                text = stringResource(R.string.help_intro),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
-            OutlinedButton(onClick = { showQuickStart = true }, modifier = Modifier.fillMaxWidth()) {
-                Text(stringResource(R.string.quick_title))
-            }
             val context = LocalContext.current
             val scope = rememberCoroutineScope()
-            OutlinedButton(
-                onClick = {
-                    // The tour runs on the Add Reminder screen, so arm it and say where it appears.
-                    scope.launch {
-                        (context.applicationContext as VoiceReminderApp).container
-                            .settingsRepository.setAddReminderTourShown(false)
-                    }
-                    Toast.makeText(context, context.getString(R.string.tour_replay_toast), Toast.LENGTH_LONG).show()
-                },
-                modifier = Modifier.fillMaxWidth()
+            Row(
+                modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                Text(stringResource(R.string.tour_replay))
+                OutlinedButton(
+                    onClick = { showQuickStart = true },
+                    modifier = Modifier.weight(1f).fillMaxHeight()
+                ) {
+                    Text(stringResource(R.string.quick_title), textAlign = TextAlign.Center)
+                }
+                OutlinedButton(
+                    onClick = {
+                        // Arms both tours: Home's (the add button) shows as soon as Help closes on
+                        // Home, and the Add Reminder tour follows when that button is tapped.
+                        scope.launch {
+                            val settings = (context.applicationContext as VoiceReminderApp).container
+                                .settingsRepository
+                            settings.setHomeTourShown(false)
+                            settings.setAddReminderTourShown(false)
+                        }
+                        Toast.makeText(context, context.getString(R.string.tour_replay_toast), Toast.LENGTH_LONG).show()
+                    },
+                    modifier = Modifier.weight(1f).fillMaxHeight()
+                ) {
+                    Text(stringResource(R.string.tour_replay), textAlign = TextAlign.Center)
+                }
             }
 
+            val questions = helpQuestions()
+            // One answer open at a time keeps the sheet short; -1 means all closed.
+            var expanded by rememberSaveable { mutableIntStateOf(-1) }
             Column(
                 modifier = Modifier
                     .weight(1f)
                     .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                HelpSection(
-                    title = stringResource(R.string.help_s1_title),
-                    content = stringResource(R.string.help_s1_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s2_title),
-                    content = stringResource(R.string.help_s2_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s3_title),
-                    content = stringResource(R.string.help_s3_content, APP_DISPLAY_NAME)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s4_title),
-                    content = stringResource(R.string.help_s4_content)
-                )
-                // Sits right after the Home section: both describe the main screen, and someone
-                // whose reminders went quiet looks here before anywhere else.
-                HelpSection(
-                    title = stringResource(R.string.help_s18_title),
-                    content = stringResource(R.string.help_s18_content, APP_DISPLAY_NAME)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s5_title),
-                    content = stringResource(R.string.help_s5_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s6_title),
-                    content = stringResource(R.string.help_s6_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s7_title),
-                    content = stringResource(R.string.help_s7_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s8_title),
-                    content = stringResource(R.string.help_s8_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s9_title),
-                    content = stringResource(R.string.help_s9_content, APP_DISPLAY_NAME)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s10_title),
-                    content = stringResource(R.string.help_s10_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s11_title),
-                    content = stringResource(R.string.help_s11_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s12_title),
-                    content = stringResource(R.string.help_s12_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s13_title),
-                    content = stringResource(R.string.help_s13_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s14_title),
-                    content = stringResource(R.string.help_s14_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s15_title),
-                    content = stringResource(R.string.help_s15_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s16_title),
-                    content = stringResource(R.string.help_s16_content)
-                )
-                HelpSection(
-                    title = stringResource(R.string.help_s17_title),
-                    content = stringResource(R.string.help_s17_content)
-                )
+                questions.forEachIndexed { index, (title, body) ->
+                    HelpQuestion(
+                        title = title,
+                        body = body,
+                        expanded = expanded == index,
+                        onToggle = { expanded = if (expanded == index) -1 else index }
+                    )
+                }
             }
 
             OutlinedButton(
@@ -193,29 +160,106 @@ fun HelpDialog(
     }
 }
 
+/** The questions in the order people tend to need them, with answers built from the app's own labels. */
 @Composable
-private fun HelpSection(title: String, content: String) {
+private fun helpQuestions(): List<Pair<String, String>> {
+    val done = stringResource(R.string.notif_action_done)
+    // Settings section names are passed in so every answer points at the label actually on screen.
+    val ringing = stringResource(R.string.set_section_ringing)
+    return listOf(
+        stringResource(R.string.help_q1_title) to
+            stringResource(R.string.help_q1_body, stringResource(R.string.ae_save_reminder)),
+        stringResource(R.string.help_q2_title) to stringResource(
+            R.string.help_q2_body,
+            done,
+            stringResource(R.string.notif_action_snooze),
+            stringResource(R.string.notif_action_silence),
+            stringResource(R.string.notif_action_play)
+        ),
+        stringResource(R.string.help_q3_title) to
+            stringResource(R.string.help_q3_body, done, ringing),
+        stringResource(R.string.help_q4_title) to stringResource(
+            R.string.help_q4_body,
+            stringResource(R.string.set_section_check),
+            stringResource(R.string.set_tone_only),
+            stringResource(R.string.home_filter_missed),
+            ringing
+        ),
+        stringResource(R.string.help_q5_title) to
+            stringResource(R.string.help_q5_body, stringResource(R.string.home_pause_resume)),
+        stringResource(R.string.help_q6_title) to stringResource(
+            R.string.help_q6_body,
+            ringing,
+            stringResource(R.string.set_strong_vibration),
+            stringResource(R.string.set_flash_alert),
+            stringResource(R.string.set_private),
+            stringResource(R.string.set_reminder_form),
+            stringResource(R.string.set_experimental_voice_enhancement),
+            stringResource(R.string.set_appearance),
+            stringResource(R.string.set_tap_sounds)
+        ),
+        stringResource(R.string.help_q7_title) to stringResource(
+            R.string.help_q7_body,
+            stringResource(R.string.set_section_backup),
+            stringResource(R.string.set_backup_export),
+            stringResource(R.string.set_backup_import)
+        ),
+        stringResource(R.string.help_q8_title) to stringResource(
+            R.string.help_q8_body,
+            APP_DISPLAY_NAME,
+            stringResource(R.string.set_reminder_form)
+        )
+    )
+}
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
+@Composable
+private fun HelpQuestion(title: String, body: String, expanded: Boolean, onToggle: () -> Unit) {
+    // An answer opened near the bottom would otherwise unfold out of sight.
+    val bringIntoView = remember { BringIntoViewRequester() }
+    LaunchedEffect(expanded) {
+        if (expanded) {
+            delay(300)
+            bringIntoView.bringIntoView()
+        }
+    }
     Surface(
+        onClick = onToggle,
         shape = RoundedCornerShape(18.dp),
         color = MaterialTheme.colorScheme.surfaceColorAtElevation(1.dp),
         border = BorderStroke(
             1.dp,
             MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.55f)
-        )
+        ),
+        modifier = Modifier
+            .fillMaxWidth()
+            .bringIntoViewRequester(bringIntoView)
+            .animateContentSize()
     ) {
         Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.primary,
-                fontWeight = FontWeight.Bold
-            )
-            Text(
-                text = content,
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(top = 6.dp)
-            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.weight(1f)
+                )
+                Icon(
+                    imageVector = if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.padding(start = 8.dp)
+                )
+            }
+            if (expanded) {
+                Text(
+                    text = body,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.padding(top = 10.dp)
+                )
+            }
         }
     }
 }

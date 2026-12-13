@@ -249,11 +249,14 @@ fun SpotlightTour(
                 modifier = Modifier.padding(20.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Text(
-                    text = stringResource(R.string.quick_progress, index + 1, available.size),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.primary
-                )
+                // "1 of 1" says nothing, so a single tip goes without a count.
+                if (available.size > 1) {
+                    Text(
+                        text = stringResource(R.string.quick_progress, index + 1, available.size),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
                 Text(
                     text = step.title,
                     style = MaterialTheme.typography.titleLarge,

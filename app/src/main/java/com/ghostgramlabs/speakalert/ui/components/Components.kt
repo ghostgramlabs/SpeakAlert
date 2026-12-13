@@ -1,5 +1,6 @@
 ﻿package com.ghostgramlabs.speakalert.ui.components
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -789,7 +790,8 @@ fun ReminderCard(
     if (showMenu) {
         ModalBottomSheet(
             onDismissRequest = { showMenu = false },
-            dragHandle = { BottomSheetDefaults.DragHandle() }
+            dragHandle = { BottomSheetDefaults.DragHandle() },
+            modifier = Modifier.tapSounds()
         ) {
             Column(
                 modifier = Modifier
@@ -1160,7 +1162,8 @@ fun CustomFollowUpDurationDialog(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier

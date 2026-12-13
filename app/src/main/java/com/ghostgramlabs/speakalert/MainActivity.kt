@@ -40,6 +40,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.platform.LocalLifecycleOwner
 import com.ghostgramlabs.speakalert.ui.theme.VoiceReminderTheme
+import com.ghostgramlabs.speakalert.util.tapSounds
 import com.ghostgramlabs.speakalert.ui.navigation.VoiceReminderNavGraph
 import com.ghostgramlabs.speakalert.ui.navigation.NavigationDestination
 import androidx.navigation.compose.rememberNavController
@@ -278,7 +279,8 @@ class MainActivity : ComponentActivity() {
                   com.ghostgramlabs.speakalert.ui.theme.LocalCardActionColors provides cardActionColors
               ) {
                 Surface(
-                    modifier = Modifier.fillMaxSize(),
+                    // Covers every screen; dialogs and sheets add it to their own windows.
+                    modifier = Modifier.fillMaxSize().tapSounds(),
                     color = MaterialTheme.colorScheme.background
                 ) {
                     VoiceReminderNavGraph(
@@ -303,7 +305,8 @@ class MainActivity : ComponentActivity() {
                             // buttons below count as having been asked.
                             onDismissRequest = { showBatteryOptimizationDialog = false },
                             sheetState = sheetState,
-                            dragHandle = { BottomSheetDefaults.DragHandle() }
+                            dragHandle = { BottomSheetDefaults.DragHandle() },
+                            modifier = Modifier.tapSounds()
                         ) {
                             Column(
                                 modifier = Modifier
@@ -388,7 +391,8 @@ class MainActivity : ComponentActivity() {
                                 }
                             },
                             sheetState = sheetState,
-                            dragHandle = { BottomSheetDefaults.DragHandle() }
+                            dragHandle = { BottomSheetDefaults.DragHandle() },
+                            modifier = Modifier.tapSounds()
                         ) {
                             val whatsNewScrollState = rememberScrollState()
                             Column(
@@ -415,15 +419,37 @@ class MainActivity : ComponentActivity() {
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
+                                    // For people coming from 2.0.58 (in production).
                                     WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_wheels_title),
-                                        description = stringResource(R.string.wn_wheels_desc)
+                                        title = stringResource(R.string.wn_alerts_title),
+                                        description = stringResource(
+                                            R.string.wn_alerts_desc,
+                                            stringResource(R.string.set_section_ringing),
+                                            stringResource(R.string.set_strong_vibration),
+                                            stringResource(R.string.set_flash_alert),
+                                            stringResource(R.string.notif_action_done),
+                                            stringResource(R.string.notif_action_snooze),
+                                            stringResource(R.string.notif_action_silence)
+                                        )
                                     )
-                                    // For people coming from 2.0.53 (in production): the
-                                    // Missed/Done fix is 2.0.54's user-facing change.
                                     WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_missedfix_title),
-                                        description = stringResource(R.string.wn_missedfix_desc)
+                                        title = stringResource(R.string.wn_tapsound_title),
+                                        description = stringResource(
+                                            R.string.wn_tapsound_desc,
+                                            stringResource(R.string.set_tap_sounds),
+                                            stringResource(R.string.set_appearance)
+                                        )
+                                    )
+                                    WhatsNewFeatureCard(
+                                        title = stringResource(R.string.wn_voicetip_title),
+                                        description = stringResource(
+                                            R.string.wn_voicetip_desc,
+                                            stringResource(R.string.set_experimental_voice_enhancement)
+                                        )
+                                    )
+                                    WhatsNewFeatureCard(
+                                        title = stringResource(R.string.wn_simplehelp_title),
+                                        description = stringResource(R.string.wn_simplehelp_desc)
                                     )
                                 }
                                 Button(
@@ -447,7 +473,8 @@ class MainActivity : ComponentActivity() {
                         ModalBottomSheet(
                             onDismissRequest = { showRatingPrompt = false },
                             sheetState = sheetState,
-                            dragHandle = { BottomSheetDefaults.DragHandle() }
+                            dragHandle = { BottomSheetDefaults.DragHandle() },
+                            modifier = Modifier.tapSounds()
                         ) {
                             Column(
                                 modifier = Modifier
@@ -566,7 +593,8 @@ class MainActivity : ComponentActivity() {
                                 ) {
                                     Text(stringResource(R.string.action_later))
                                 }
-                            }
+                            },
+                            modifier = Modifier.tapSounds()
                         )
                     }
                 }

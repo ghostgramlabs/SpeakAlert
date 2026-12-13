@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Atur tanggal dan waktu. Gunakan Ulangi untuk pengingat harian, mingguan, dan lainnya.</string>
     <string name="tour_save_title">Simpan</string>
     <string name="tour_save_body">Ketuk Simpan. Selesai: pada waktu itu, SpeakAlert mengucapkan pengingat Anda.</string>
-    <string name="tour_replay">Tampilkan tur Pengingat Baru</string>
-    <string name="tour_replay_toast">Tur akan muncul saat Anda menambahkan pengingat berikutnya.</string>
+    <string name="tour_add_title">Tambahkan pengingat</string>
+    <string name="tour_add_body">Ketuk tombol ini untuk membuat pengingat baru. Jika menutupi sesuatu, tekan lama lalu geser ke tempat lain.</string>
+    <string name="tour_replay">Tampilkan tips lagi</string>
+    <string name="tour_replay_toast">Tips akan muncul lagi di layar Beranda.</string>
     <string name="wn_tour_title">Tur terpandu untuk pengingat baru</string>
     <string name="wn_tour_desc">Saat pertama kali menambahkan pengingat, tur singkat menunjukkan setiap pilihan: rekam suara, pilih file audio, atau ketik pesan untuk dibacakan ponsel. Untuk melihatnya lagi, ketuk ? di layar utama, lalu “Tampilkan tur Pengingat Baru”.</string>
     <string name="wn_wheels_title">Roda gulir untuk memilih waktu</string>
     <string name="wn_wheels_desc">Jika angka jam sulit diketuk, pilih jam dan menit dengan roda gulir. Ketuk “Gunakan roda gulir” di pemilih waktu, atau pilih di Setelan. Pilihan Anda akan diingat.</string>
     <string name="wn_missedfix_title">Pengingat yang dihapus tidak kembali lagi</string>
     <string name="wn_missedfix_desc">Pengingat yang dihapus atau ditutup bisa muncul lagi di Terlewat dan Selesai, dengan notifikasi “terlewat” lagi setelah ponsel dimulai ulang atau jam berubah. Sekarang tidak kembali, dan entri yang tersisa dihapus.</string>
+    <string name="wn_alerts_title">Rasakan atau lihat pengingat</string>
+    <string name="wn_alerts_desc">Jika Anda mungkin tidak mendengar pengingat, buka Setelan → %1$s dan aktifkan %2$s atau %3$s. Ponsel bergetar kuat dan senter berkedip sampai Anda mengetuk %4$s, %5$s, atau %6$s.</string>
+    <string name="wn_tapsound_title">Bunyi klik saat mengetuk</string>
+    <string name="wn_tapsound_desc">Aktifkan %1$s di Setelan → %2$s untuk mendengar klik di setiap tombol. Tetap senyap saat ponsel dalam mode senyap.</string>
+    <string name="wn_voicetip_title">Rekaman suara lebih jelas</string>
+    <string name="wn_voicetip_desc">Setelah merekam, sebuah tips menunjukkan bahwa %1$s dapat membuat suara Anda lebih keras dan jelas. Satu ketukan mengaktifkannya.</string>
+    <string name="wn_simplehelp_title">Bantuan lebih sederhana</string>
+    <string name="wn_simplehelp_desc">Bantuan kini berupa daftar pertanyaan singkat. Ketuk salah satunya untuk jawaban singkat yang menunjukkan tempatnya di Setelan.</string>
 </resources>

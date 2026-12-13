@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Pon la fecha y la hora. Usa Repetir para recordatorios diarios, semanales y más.</string>
     <string name="tour_save_title">Guárdalo</string>
     <string name="tour_save_body">Toca Guardar. ¡Listo! A esa hora, SpeakAlert dirá tu recordatorio.</string>
-    <string name="tour_replay">Ver el recorrido de Nuevo recordatorio</string>
-    <string name="tour_replay_toast">El recorrido aparecerá la próxima vez que añadas un recordatorio.</string>
+    <string name="tour_add_title">Añadir un recordatorio</string>
+    <string name="tour_add_body">Toca este botón para crear un recordatorio nuevo. Si tapa algo, mantenlo pulsado y arrástralo a otro sitio.</string>
+    <string name="tour_replay">Ver consejos otra vez</string>
+    <string name="tour_replay_toast">Los consejos volverán a aparecer en la pantalla de inicio.</string>
     <string name="wn_tour_title">Un recorrido guiado para nuevos recordatorios</string>
     <string name="wn_tour_desc">La primera vez que añadas un recordatorio, un breve recorrido te señala cada opción: grabar tu voz, elegir un archivo de audio o escribir un mensaje para que el teléfono lo lea en voz alta. Para verlo de nuevo, toca ? en la pantalla principal y luego “Ver el recorrido de Nuevo recordatorio”.</string>
     <string name="wn_wheels_title">Ruedas para elegir la hora</string>
     <string name="wn_wheels_desc">Si cuesta tocar los números del reloj, elige la hora y los minutos con ruedas de desplazamiento. Toca «Usar ruedas de desplazamiento» en el selector de hora o actívalo en Ajustes. Se recuerda tu elección.</string>
     <string name="wn_missedfix_title">Los recordatorios eliminados ya no vuelven</string>
     <string name="wn_missedfix_desc">Los recordatorios que eliminabas o descartabas podían volver a Perdidos y Hechos, con nuevos avisos de “perdido” tras reiniciar o cambiar la hora. Ahora no vuelven y se borran las entradas que quedaban.</string>
+    <string name="wn_alerts_title">Siente o ve el recordatorio</string>
+    <string name="wn_alerts_desc">Si puedes no oír un recordatorio, abre Ajustes → %1$s y activa %2$s o %3$s. El teléfono vibra fuerte y la linterna parpadea hasta que toques %4$s, %5$s o %6$s.</string>
+    <string name="wn_tapsound_title">Un clic al tocar</string>
+    <string name="wn_tapsound_desc">Activa %1$s en Ajustes → %2$s para oír un clic en cada botón. No suena si el teléfono está en silencio.</string>
+    <string name="wn_voicetip_title">Grabaciones de voz más claras</string>
+    <string name="wn_voicetip_desc">Después de grabar, un consejo indica que %1$s puede hacer tu voz más alta y clara. Un toque lo activa.</string>
+    <string name="wn_simplehelp_title">Ayuda más sencilla</string>
+    <string name="wn_simplehelp_desc">La ayuda es ahora una lista corta de preguntas. Toca una para ver una respuesta breve que dice exactamente dónde ir en Ajustes.</string>
 </resources>

@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">তারিখ ও সময় ঠিক করুন। প্রতিদিন, প্রতি সপ্তাহ ইত্যাদির জন্য পুনরাবৃত্তি ব্যবহার করুন।</string>
     <string name="tour_save_title">সংরক্ষণ করুন</string>
     <string name="tour_save_body">“সংরক্ষণ করুন”-এ ট্যাপ করুন। ব্যস: সেই সময়ে SpeakAlert আপনার রিমাইন্ডার বলবে।</string>
-    <string name="tour_replay">নতুন রিমাইন্ডার ট্যুর দেখান</string>
-    <string name="tour_replay_toast">পরের বার রিমাইন্ডার যোগ করলে ট্যুরটি দেখাবে।</string>
+    <string name="tour_add_title">রিমাইন্ডার যোগ করুন</string>
+    <string name="tour_add_body">নতুন রিমাইন্ডার তৈরি করতে এই বোতামে ট্যাপ করুন। এটি কিছু ঢেকে রাখলে, চেপে ধরে সরিয়ে দিন।</string>
+    <string name="tour_replay">টিপস আবার দেখান</string>
+    <string name="tour_replay_toast">টিপস আবার হোম স্ক্রিনে দেখাবে।</string>
     <string name="wn_tour_title">নতুন রিমাইন্ডারের জন্য গাইডেড ট্যুর</string>
     <string name="wn_tour_desc">প্রথমবার রিমাইন্ডার যোগ করলে একটি ছোট ট্যুর প্রতিটি বিকল্প দেখায়: নিজের কণ্ঠ রেকর্ড করুন, অডিও ফাইল বেছে নিন, বা এমন মেসেজ লিখুন যা ফোন জোরে পড়ে শোনাবে। আবার দেখতে হোম স্ক্রিনে ?-এ ট্যাপ করুন, তারপর “নতুন রিমাইন্ডার ট্যুর দেখান”।</string>
     <string name="wn_wheels_title">সময় বাছাইয়ে স্ক্রল চাকা</string>
     <string name="wn_wheels_desc">ঘড়ির সংখ্যায় ট্যাপ করা কঠিন হলে স্ক্রল চাকায় ঘণ্টা ও মিনিট বেছে নিন। সময় বাছাইয়ে “স্ক্রল চাকা ব্যবহার করুন” ট্যাপ করুন, বা সেটিংসে বেছে নিন। আপনার পছন্দ মনে রাখা হয়।</string>
     <string name="wn_missedfix_title">মুছে ফেলা রিমাইন্ডার আর ফিরে আসে না</string>
     <string name="wn_missedfix_desc">মুছে ফেলা বা বাতিল করা রিমাইন্ডার রিস্টার্ট বা ঘড়ি বদলের পরে আবার “মিস হয়েছে” নোটিফিকেশনসহ “মিস হওয়া” ও “সম্পন্ন” তালিকায় ফিরে আসতে পারত। এখন আর ফিরে আসে না, আর থেকে যাওয়া এন্ট্রিগুলো মুছে ফেলা হয়।</string>
+    <string name="wn_alerts_title">রিমাইন্ডার অনুভব করুন বা দেখুন</string>
+    <string name="wn_alerts_desc">রিমাইন্ডার শুনতে না পাওয়ার সম্ভাবনা থাকলে সেটিংস → %1$s খুলে %2$s বা %3$s চালু করুন। আপনি %4$s, %5$s বা %6$s না চাপা পর্যন্ত ফোন জোরে কাঁপবে আর টর্চ জ্বলবে-নিভবে।</string>
+    <string name="wn_tapsound_title">ট্যাপ করলে ক্লিক</string>
+    <string name="wn_tapsound_desc">প্রতিটি বোতামে ক্লিক শুনতে সেটিংস → %2$s-এ %1$s চালু করুন। ফোন সাইলেন্টে থাকলে শব্দ হয় না।</string>
+    <string name="wn_voicetip_title">আরও পরিষ্কার ভয়েস রেকর্ডিং</string>
+    <string name="wn_voicetip_desc">রেকর্ড করার পর একটি টিপ দেখায় যে %1$s আপনার কণ্ঠ আরও জোরালো ও পরিষ্কার করতে পারে। এক ট্যাপেই চালু হয়।</string>
+    <string name="wn_simplehelp_title">সহজ সাহায্য</string>
+    <string name="wn_simplehelp_desc">সাহায্য এখন প্রশ্নের একটি ছোট তালিকা। একটি প্রশ্নে ট্যাপ করুন, ছোট উত্তরে দেখাবে সেটিংসে ঠিক কোথায় যেতে হবে।</string>
 </resources>

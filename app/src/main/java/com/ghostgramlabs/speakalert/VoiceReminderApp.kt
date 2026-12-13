@@ -33,6 +33,11 @@ class VoiceReminderApp : Application() {
             scope = applicationScope,
             repository = container.settingsRepository
         )
+        com.ghostgramlabs.speakalert.util.TapSound.initialize(
+            context = this,
+            scope = applicationScope,
+            repository = container.settingsRepository
+        )
 
         applicationScope.launch {
             // External-storage setup is not required for app/service startup and can be slow on

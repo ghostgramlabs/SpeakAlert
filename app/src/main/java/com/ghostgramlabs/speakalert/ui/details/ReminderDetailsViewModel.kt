@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ghostgramlabs.speakalert.alarm.AlarmScheduler
 import com.ghostgramlabs.speakalert.alarm.NotificationHelper
+import com.ghostgramlabs.speakalert.alarm.AlertSignals
 import com.ghostgramlabs.speakalert.alarm.ToneAlertPlayer
 import com.ghostgramlabs.speakalert.data.model.ReminderEntity
 import com.ghostgramlabs.speakalert.data.repository.ReminderRepository
@@ -152,6 +153,7 @@ class ReminderDetailsViewModel(
         val rem = _reminder.value ?: return
         viewModelScope.launch {
             ToneAlertPlayer.stop()
+            AlertSignals.stop()
             val audioPath = rem.audioPath
             val reminderText = rem.reminderText
             val title = rem.title ?: APP_DISPLAY_NAME
@@ -175,6 +177,7 @@ class ReminderDetailsViewModel(
         // Stop any local preview player path.
         player.stop()
         ToneAlertPlayer.stop()
+        AlertSignals.stop()
         // Stop foreground service playback path (used by details/home playback).
         com.ghostgramlabs.speakalert.service.ReminderPlaybackService.stop(context)
     }
@@ -187,6 +190,7 @@ class ReminderDetailsViewModel(
         val rem = _reminder.value ?: return
         viewModelScope.launch {
             ToneAlertPlayer.stop()
+            AlertSignals.stop()
             val audioPath = rem.audioPath
             val reminderText = rem.reminderText
             val title = rem.title ?: APP_DISPLAY_NAME

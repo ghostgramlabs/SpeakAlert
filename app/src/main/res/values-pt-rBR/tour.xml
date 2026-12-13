@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Defina a data e a hora. Use Repetir para lembretes diários, semanais e mais.</string>
     <string name="tour_save_title">Salve</string>
     <string name="tour_save_body">Toque em Salvar. Pronto: nesse horário, o SpeakAlert fala o seu lembrete.</string>
-    <string name="tour_replay">Mostrar o tour de Novo lembrete</string>
-    <string name="tour_replay_toast">O tour aparecerá na próxima vez que você adicionar um lembrete.</string>
+    <string name="tour_add_title">Adicionar um lembrete</string>
+    <string name="tour_add_body">Toque neste botão para criar um novo lembrete. Se ele cobrir algo, toque e segure e arraste para outro lugar.</string>
+    <string name="tour_replay">Ver dicas de novo</string>
+    <string name="tour_replay_toast">As dicas vão aparecer de novo na tela inicial.</string>
     <string name="wn_tour_title">Um tour guiado para novos lembretes</string>
     <string name="wn_tour_desc">Na primeira vez que você adicionar um lembrete, um tour rápido aponta cada opção: gravar sua voz, escolher um arquivo de áudio ou digitar uma mensagem para o celular ler em voz alta. Para ver de novo, toque em ? na tela inicial e depois em “Mostrar o tour de Novo lembrete”.</string>
     <string name="wn_wheels_title">Rodas para escolher o horário</string>
     <string name="wn_wheels_desc">Se for difícil tocar nos números do relógio, escolha hora e minuto com rodas de rolagem. Toque em “Usar rodas de rolagem” no seletor de horário ou escolha nas Configurações. Sua escolha fica salva.</string>
     <string name="wn_missedfix_title">Lembretes excluídos não voltam mais</string>
     <string name="wn_missedfix_desc">Lembretes excluídos ou dispensados podiam voltar em Perdidos e Concluídos, com novos avisos de “perdido” após reiniciar ou mudar o relógio. Agora não voltam, e as entradas que sobraram são apagadas.</string>
+    <string name="wn_alerts_title">Sinta ou veja o lembrete</string>
+    <string name="wn_alerts_desc">Se você pode não ouvir um lembrete, abra Configurações → %1$s e ative %2$s ou %3$s. O celular vibra forte e a lanterna pisca até você tocar em %4$s, %5$s ou %6$s.</string>
+    <string name="wn_tapsound_title">Um clique ao tocar</string>
+    <string name="wn_tapsound_desc">Ative %1$s em Configurações → %2$s para ouvir um clique em cada botão. Fica em silêncio quando o celular está no silencioso.</string>
+    <string name="wn_voicetip_title">Gravações de voz mais claras</string>
+    <string name="wn_voicetip_desc">Depois de gravar, uma dica mostra que %1$s pode deixar sua voz mais alta e clara. Um toque ativa.</string>
+    <string name="wn_simplehelp_title">Ajuda mais simples</string>
+    <string name="wn_simplehelp_desc">A ajuda agora é uma lista curta de perguntas. Toque em uma para ver uma resposta curta que diz exatamente onde ir nas Configurações.</string>
 </resources>

@@ -523,37 +523,7 @@
     <string name="rate_prompt_never">Hayır, teşekkürler</string>
 
     <!-- Help guide -->
-    <string name="help_intro">%1$s uygulamasında hatırlatıcı oluşturma, oynatma, yineleme ve geri getirme hakkında önemli olan her şey.</string>
-    <string name="help_s1_title">Hatırlatıcı çaldığında</string>
-    <string name="help_s1_content">Her uyarı — kilit ekranında ve bildirimde — net düğmeler gösterir:\n- Tamam: görevi tamamlandı olarak işaretler. Yinelenen bir hatırlatıcıda yalnızca bu seferi kapatır, gelecekteki yinelemeler kalır.\n- Sustur: alarm sesini durdurur ama hatırlatıcıyı ekranda tutar; böylece sonra karar verebilirsiniz.\n- Ertele: kısa bir süre sonra yeniden hatırlatır (tam ekran uyarıda 5 veya 10 dakika).\n- Oynat / Seslendir: hiçbir şey çalmıyorken görünür; sesli veya metin hatırlatıcıyı yeniden duyabilirsiniz.\nİpucu: Bir görevi yalnızca Tamam tamamlar. Sustur yalnızca sesi keser.</string>
-    <string name="help_s2_title">Hatırlatıcı oluşturma</string>
-    <string name="help_s2_content">- Önce ses: Hızlıca sözlü bir hatırlatıcı kaydetmek için Mikrofona dokunun.\n- Ses dosyası: Cihazınızdaki mevcut bir ses dosyasını seçin.\n- Hatırlatıcı mesajı: Uygulamada ve bildirimlerde gösterilir.\n- Sesli notlar ve ses dosyaları, seslendirilen yazılı metne göre önceliklidir.\n- Yazılı hatırlatıcılar, yalnızca salt metin olduklarında ve otomatik metin seslendirme açıkken otomatik seslendirilir.\n- Kısa ad: Listelerde daha kolay ayırt etmek için isteğe bağlı ad.\n- Zamanlama: Tarih, saat, yineleme ve takip kontrolünü seçip kaydedin.</string>
-    <string name="help_s3_title">Oynatma ve önizleme</string>
-    <string name="help_s3_content">- Hatırlatıcı Ekle, kaydetmeden önce kaydedilen sesi ve seçilen ses dosyasını dinlemenizi sağlar.\n- Hatırlatıcı ayrıntıları, sesli notları ve ses dosyalarını oynatmanızı, durdurmanızı ve içinde ilerlemenizi sağlar.\n- Salt metin hatırlatıcılar, uygulamadan veya bildirimden elle seslendirilebilir.\n- Yalnızca ton modu, sesli oynatma yerine hatırlatıcı tonunu kullanır.\n- Ayarlar bölümünden yalnızca ton uyarı sesini seçebilirsiniz; bu ses kullanılamaz hâle gelirse %1$s varsayılan alarm tonuna döner.</string>
-    <string name="help_s4_title">Ana ekran ve hızlı işlemler</string>
-    <string name="help_s4_content">- Bugün, Yaklaşan, Kaçırılan ve Tamamlanan sekmeleri hatırlatıcıları durumlarına göre gruplar.\n- Hatırlatıcının tüm ayrıntılarını açmak için bir karta dokunun.\n- Mevcut bir hatırlatıcıyı çoğaltmak için kopyala düğmesini kullanın.\n- Kart işlemleri arasında Hatırlatıcıyı oynat, Tamam ve Düzenle, Tamamlandı olarak işaretle, Yinelemeyi durdur veya Sil seçeneklerini içeren üç nokta menüsü bulunur.</string>
-    <string name="help_s18_title">Hatırlatıcıları duraklatma ve Ana ekran bildirimleri</string>
-    <string name="help_s18_content">- Tüm hatırlatıcıları bir saat, dört saat, günün geri kalanı veya seçtiğiniz bir saate kadar bekletmek için Ana ekrandaki duraklat düğmesine dokunun.\n- Her duraklatmanın bir bitiş zamanı vardır. Ana ekran bunu gösterir; erken bitirmek için Sürdür seçeneğini kullanın.\n- Duraklatılmış bir hatırlatıcı uyarı vermez ama yine de Kaçırılan sekmesinde görünür.\n- Duraklatma, Rahatsız Etmeyin sırasında da uyar ayarını da geçersiz kılar; çünkü şu anda hatırlatıcıyı hiç istemediğiniz anlamına gelir.\n- Ana ekran, bu telefonun %1$s uygulamasını arka planda durdurmasına izin verildiğinde sizi uyarır ve sessiz saatleriniz açıkken bu aralığı gösterir.</string>
-    <string name="help_s5_title">Yinelenen hatırlatıcılar</string>
-    <string name="help_s5_content">- Yineleme türleri: Günlük, Haftalık, Aylık, Yıllık veya Özel.\n- Seçilen tarih ve saat ilk tekrar olur.\n- Yinelemeler süresiz devam edebilir, belirli bir tarih ve saatte veya belirli sayıda tekrardan sonra bitebilir.\n- Yinelenen bir hatırlatıcıyı tamamlandı olarak işaretlemek yalnızca geçerli tekrarı kapatır.</string>
-    <string name="help_s6_title">Bildirimler ve tam ekran uyarılar</string>
-    <string name="help_s6_content">- Hatırlatıcı bildirimi üç hızlı düğme gösterir: Tamam, Ertele ve Sustur (çalarken) ya da Oynat/Seslendir (yeniden duymak için).\n- Tamam hatırlatıcıyı tamamlandı olarak işaretler; Sustur yalnızca sesi durdurur ve sonra işlem yapabilmeniz için hatırlatıcıyı bırakır.\n- Bildirimi kaydırarak kapatmak da geçerli tekrarı tamamlandı olarak işaretler.\n- Ayarlar bölümünde açıldığında, kilit ekranında aynı Tamam, Sustur, Ertele ve Tekrar oynat işlemleriyle tam ekran bir uyarı görünebilir.</string>
-    <string name="help_s7_title">Kaçırılan ve geri yüklenen hatırlatıcılar</string>
-    <string name="help_s7_content">- Kaçırılan hatırlatıcılar, siz gözden geçirene kadar Kaçırılan sekmesinde kalır.\n- Uygulama açıldığında, kaçırılan hatırlatıcı sayfası en son kaçırılan hatırlatıcıyı hızlıca oynatmayı önerebilir.\n- Geçmiş hatırlatıcılar işlem sayfalarından geri yüklenebilir, yeniden planlanabilir veya tekrar oynatılabilir.</string>
-    <string name="help_s8_title">Oynatma ayarları</string>
-    <string name="help_s8_content">- Otomatik oynatma, hatırlatıcı çaldığında sesli notu veya ses dosyasını başlatır.\n- Yazılı hatırlatıcıları otomatik seslendir ayarı, yalnızca salt metin hatırlatıcıların seslendirilmesini denetler.\n- Konuşma dili, sesli hatırlatıcılar için sesi belirler: Otomatik algılama hatırlatıcının kendi diline uyar (böylece Hintçe bir hatırlatıcı Hintçe okunur) veya Cihaz dilini ya da İngilizceyi zorunlu kılabilirsiniz. Seçilen dilin sesi telefonunuzun Metin okuma ayarlarında yüklü olmalıdır.\n- Otomatik metin seslendirme kapalı olsa bile elle oynatma çalışır.\n- Özel dinleme önce bağlı işitme cihazlarını, Bluetooth cihazlarını veya kablolu kulaklıkları dener. Hiçbiri bağlı değilse hoparlör yerine telefonun ahizesini kullanır.\n- Döngüde oynatma, siz durdurana veya döngü süresi dolana kadar sesi yineler.\n- Takip kontrolü, hatırlatıcı tamamlandı olarak işaretlenene kadar yeniden sorar.\n- Sessiz saatler, seçilen zamanlarda hatırlatıcı oynatmayı susturabilir.</string>
-    <string name="help_s9_title">Yalnızca ton modu ve güvenilirlik</string>
-    <string name="help_s9_content">- Yalnızca ton modu, ses veya metin okuma yerine net bir alarm tonu kullanır.\n- Özel bir yalnızca ton uyarı sesi seçebilir veya varsayılan alarm tonunu koruyabilirsiniz.\n- Rahatsız Etmeyin sırasında da uyar ayarı, Rahatsız Etmeyin açıkken %1$s uygulamasının önemli hatırlatıcıları çalmayı denemesini sağlar.\n- Bu ayar kapalıyken Rahatsız Etmeyin tarafından engellenen hatırlatıcılar çalmak yerine Kaçırılan sekmesine gider.\n- Bu ayar telefonunuzun Rahatsız Etmeyin modunu açıp kapatmaz. Çalışması için Android Rahatsız Etmeyin erişimi gerekir.\n- Açıkken hatırlatıcılar alarm öncelikli ses kullanır. Sistem modu alarm sesini susturuyorsa bazı telefon rutinleri alarmları yine de engelleyebilir.\n- Seçilen ses sonradan bulunamazsa %1$s otomatik olarak varsayılan alarm tonuna döner.\n- Telefonunuz sesli oynatmayı geciktiriyor, bastırıyor veya durduruyorsa yalnızca ton modunu kullanın.\n- Ayarlar &gt; Hatırlatıcı kontrolü bölümünde, arka plan kısıtlamaları katı olan telefonlar için adım adım pil yardımı bulunur.\n- En güvenilir hatırlatıcılar için bildirimleri, tam zamanında alarm çalma iznini ve pil ayarlarını açık tutun.</string>
-    <string name="help_s10_title">Widget’lar ve Wear OS</string>
-    <string name="help_s10_content">- Hızlı Hatırlatıcı widget’ı Hatırlatıcı Ekle ekranını doğrudan açar.\n- Yaklaşan widget’ı yaklaşan ve kaçırılan hatırlatıcıları gösterir.\n- Wear OS desteği, telefon bildirimlerinin ve saat eşitlemesinin açık olmasına bağlıdır.</string>
-    <string name="help_s11_title">Cihaz yeniden başlatıldıktan sonra</string>
-    <string name="help_s11_content">- Gelecekteki hatırlatıcılar yeniden başlatmadan sonra otomatik olarak yeniden planlanır.\n- Zamanı geçmiş hatırlatıcılar, açılışta beklenmedik şekilde çalmak yerine kaçırılan hatırlatıcı akışına girer.</string>
-    <string name="help_s13_title">Takip kontrolleri</string>
-    <string name="help_s13_content">- Takip kontrolü, hatırlatıcı çaldıktan birkaç dakika sonra “… tamamlandı mı?” diye sorar.\n- Varsayılan olarak, siz hatırlatıcıyı tamamlandı olarak işaretleyene kadar yinelenir. Kendiliğinden durmasını istiyorsanız Ayarlar &gt; Erteleme ve takip bölümünden bir yineleme sınırı belirleyebilirsiniz.\n- Tamam ve Ertele geçerli takip döngüsünü sonlandırır; Sessiz saatler de takipleri durdurur.\n- Takip kontrolleri, tamamlanana veya sınıra ulaşılana kadar cihaz yeniden başlatıldıktan sonra da devam eder.</string>
-    <string name="help_s14_title">Yedekleme ve içe aktarma</string>
-    <string name="help_s14_content">- Ayarlar bölümündeki Hatırlatıcıları yedekle seçeneği, yaklaşan tüm hatırlatıcıları ses kayıtlarıyla birlikte seçtiğiniz tek bir dosyaya kaydeder.\n- Hatırlatıcıları içe aktar seçeneği bunları bu cihaza veya başka bir cihaza geri yükler.\n- İçe aktarma, birebir yinelenenleri ve süresi dolmuş tek seferlik hatırlatıcıları atlar; yinelenen hatırlatıcılar bir sonraki tekrarlarından devam eder.\n- İçe aktarılan hatırlatıcılar hemen planlanır.</string>
-    <string name="help_s12_title">Hatırlatıcıları tamamlanana kadar ekranda tutun</string>
-    <string name="help_s12_content">- Hatırlatıcı bildirimini sabitlemek ve yanlışlıkla kaydırılıp kapatılmasını önlemek için Ayarlar &gt; Hatırlatıcı çaldığında &gt; Tamamlanana kadar bildirimi tut seçeneğini açın.\n- Açıkken kaydırma yalnızca sesi susturur ve hatırlatıcıyı beklemede bırakır; siz Tamam veya Ertele düğmesine dokunana kadar kalır.\n- Tamamlandı olarak işaretleme; bildirimden, tam ekran uyarıdan veya hatırlatıcı kartından her zaman çalışır ve takip uyarılarını durdurur.\n- Hatırlatıcının tamamlanana kadar belirli aralıklarla yeniden uyarması için bunu bir takip kontrolüyle birlikte kullanın.</string>
+    <string name="help_intro">Cevabı görmek için bir soruya dokunun.</string>
 
     <!-- What's new sheet -->
     <string name="action_continue">Devam</string>
@@ -629,12 +599,6 @@
     <string name="fsr_title">Tam ekran uyarılara yeniden izin verin</string>
     <string name="fsr_message">Kilit ekranı hatırlatıcı uyarıları %1$s uygulamasında hâlâ açık, ancak Android tam ekran erişimi kapalı. Bu, yeniden yükleme veya geri yüklemeden sonra olabilir.</string>
     <!-- Version 2.0.34 help and startup highlights -->
-    <string name="help_s15_title">Hatırlatıcı formunu özelleştirin</string>
-    <string name="help_s15_content">- Ses kaydı, Ses dosyası seç, Yazılı hatırlatıcı ve Kısa ad bölümlerini göstermek veya gizlemek için Ayarlar &gt; Hatırlatıcı formu bölümünü açın.\n- Her anahtar bağımsız çalışır. Üç giriş yöntemi de gizlenmişse Hatırlatıcı Ekle hangi ayarı yeniden açmanız gerektiğini söyler.\n- Düzenlerken, hatırlatıcı zaten o içeriği barındırıyorsa gizli bölüm otomatik olarak görünür.</string>
-    <string name="help_s16_title">Ses kayıt modunuzu seçin</string>
-    <string name="help_s16_content">- Ayarlar &gt; Hatırlatıcı formu &gt; Deneysel ses iyileştirme bölümünü açın.\n- Kapalı (varsayılan), sonradan işleme olmadan özgün ham MIC/AAC kayıt davranışını korur.\n- Açık; daha yeni kayıt korumalarını, sessizlik bildirimini, arka plan gürültüsü temizlemeyi ve ses düzeyi dengelemeyi etkinleştirir. Sonuçlar ve işlem süresi cihaza göre değişebilir.\n- Sessiz kayıtlar yine de önizlenebilir ve kaydedilebilir.</string>
-    <string name="help_s17_title">Daha güvenilir hatırlatıcı oynatma</string>
-    <string name="help_s17_content">- Hatırlatıcı oynatma artık, yeni Android sürümleri ve arka planda yavaş başlayan telefonlar dahil, gerekli Android ön plan bildirimini hemen başlatır.\n- Bu, bir hatırlatıcıyı sesi veya konuşması başlamadan durdurabilen sistem zaman aşımını önler.\n- En iyi güvenilirlik için bildirim iznini, tam zamanında alarm çalma iznini ve önerilen pil ayarlarını açık tutun.</string>
     <string name="wn_form_title">Hatırlatıcı formunuz, istediğiniz gibi</string>
     <string name="wn_form_desc">Ayarlar &gt; Hatırlatıcı formu bölümünde Ses kaydı, Ses dosyası seç, Yazılı hatırlatıcı ve Kısa ad bölümlerini birbirinden bağımsız gösterin veya gizleyin.</string>
     <string name="wn_recording_title">İsteğe bağlı deneysel ses iyileştirme</string>
@@ -643,6 +607,12 @@
     <string name="wn_reliability_desc">Hatırlatıcı oynatma artık ön planda güvenli ve hemen başlar; bazı Android 12 ve Android 16 cihazlarda görülen başlatma zaman aşımlarını önler.</string>
     <string name="settings_24_hour_time">24 saat biçimini kullan</string>
     <string name="settings_24_hour_time_desc">Her saati 5:30 PM yerine 17:30 olarak gösterir.</string>
+    <string name="set_tap_sounds">Dokunma sesleri</string>
+    <string name="set_tap_sounds_desc">Bir düğmeye veya seçeneğe dokunulduğunda tık sesi çalar. Telefon sessiz veya titreşim modundayken ses çıkmaz.</string>
+    <string name="set_strong_vibration">Güçlü titreşim</string>
+    <string name="set_strong_vibration_desc">Hatırlatıcı çalarken %1$s, %2$s veya %3$s seçilene kadar (en fazla 10 dakika) güçlü ve tekrar tekrar titreşir. Duyulmayabileceği durumlarda işe yarar.</string>
+    <string name="set_flash_alert">Işığı yakıp söndür</string>
+    <string name="set_flash_alert_desc">Hatırlatıcı çalarken kamera feneri yanıp söner, böylece odanın öbür ucundan da görülür.</string>
     <string name="set_week_start">Haftanın ilk günü</string>
     <string name="set_week_start_desc">Tarih seçicide haftanın ilk günü. Bir gün seçildiğinde telefonun kendi tarih seçicisi kullanılır.</string>
     <string name="set_time_picker">Saat seçici</string>
@@ -928,6 +898,12 @@
     <string name="set_voice_download">Ses indir</string>
     <string name="ae_voice_missing">Bu telefon %1$s dilindeki hatırlatıcıları henüz sesli okuyamıyor. Sesi indirin veya bunun yerine kendi sesinizi kaydedin. O zamana kadar bu hatırlatıcı alarm sesini çalar.</string>
     <string name="ae_voice_no_engine">Bu telefonda metin okuma yok, bu yüzden yazılan hatırlatıcılar sesli okunamaz. Bir konuşma motoru yükleyin veya bunun yerine kendi sesinizi kaydedin. O zamana kadar bu hatırlatıcı alarm sesini çalar.</string>
+    <string name="ae_quiet_suggest">Bu kayıt sessiz görünüyor. Kayıtlarının daha yüksek ve net olması için “%1$s” seçeneğini aç. Bu seçenek %2$s > %3$s altında da var.</string>
+    <string name="ae_quiet_enabled">Ses iyileştirme açıldı. Kullanmak için yeniden kaydet. %1$s > %2$s altından kapatabilirsin.</string>
+    <string name="ae_quiet_turn_on">Aç</string>
+    <string name="ae_quiet_not_now">Şimdi değil</string>
+    <string name="ae_voice_tip">İpucu: “%1$s” kayıtlarını daha yüksek ve net yapabilir. Bu seçenek %2$s > %3$s altında da var.</string>
+    <string name="ae_tip_dont_show">Bir daha gösterme</string>
     <string name="ae_voice_get_engine">Konuşma motoru edinin</string>
     <string name="set_voice_check_again">Yeniden kontrol et</string>
     <string name="set_voice_settings_unavailable">Telefonun metin okuma ayarları açılamadı.</string>
@@ -957,4 +933,20 @@
     <string name="set_terms_of_use">Kullanım koşulları</string>
     <string name="wn_legal_title">Gizlilik politikası ve koşullar uygulamada</string>
     <string name="wn_legal_desc">Ayarlar &gt; Yardım ve hakkında artık SpeakAlert\'in gizlilik politikasını ve kullanım koşullarını açıyor. Başka bir şey değişmedi; SpeakAlert hâlâ hakkınızda hiçbir veri toplamıyor.</string>
+    <string name="help_q1_title">Nasıl hatırlatıcı oluştururum?</string>
+    <string name="help_q1_body">Ana ekranda mikrofon düğmesine dokunun. Mesajınızı kaydedin, yazın veya bir ses dosyası seçin.\nTarihi ve saati seçin, ardından %1$s düğmesine dokunun.\nZamanı geldiğinde hatırlatıcı kaydınızı çalar veya metninizi sesli okur.</string>
+    <string name="help_q2_title">Hatırlatıcı çaldığında düğmeler ne yapar?</string>
+    <string name="help_q2_body">%1$s: görev bitti. Tekrarlanan bir hatırlatıcıda yalnızca bu sefer işaretlenir.\n%2$s: birkaç dakika sonra yeniden hatırlatır.\n%3$s: sesi durdurur ama hatırlatıcıyı tutar, sonra karar verebilirsiniz.\n%4$s: hatırlatıcıyı yeniden dinleyin.</string>
+    <string name="help_q3_title">Bir hatırlatıcıyı nasıl tekrarlarım veya bitene kadar sorulmasını sağlarım?</string>
+    <string name="help_q3_body">Tekrar: hatırlatıcı eklerken günlük, haftalık, aylık, yıllık veya kendi günlerinizi seçin.\nTakip kontrolü: hatırlatıcı siz %1$s düğmesine dokunana kadar birkaç dakikada bir yeniden sorar.\nHatırlatıcının bitene kadar ekranda kalması için Ayarlar → %2$s bölümünü açın.</string>
+    <string name="help_q4_title">Hatırlatıcım geç geldi, sessiz kaldı veya kaçırıldı. Ne yapabilirim?</string>
+    <string name="help_q4_body">Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları durdurur. Ayarlar → %1$s bölümünü açın ve telefonunuz için adımları izleyin.\nSesli hatırlatıcılar iyi çalmıyorsa, bunun yerine alarm sesi duymak için Ayarlar → %4$s bölümünde %2$s özelliğini açın.\nKaçırılan hatırlatıcılar %3$s sekmesinde bekler; oradan çalabilir veya yeniden planlayabilirsiniz. Yeniden başlatmadan sonra hatırlatıcılarınız otomatik olarak yeniden kurulur.</string>
+    <string name="help_q5_title">Hatırlatıcıları nasıl duraklatır, düzenler veya silerim?</string>
+    <string name="help_q5_body">Ana ekranın üstündeki duraklat düğmesine dokunun ve süreyi seçin. Ana ekran duraklatmanın ne zaman biteceğini gösterir; erken bitirmek için %1$s düğmesine dokunun.\nBir hatırlatıcıyı düzenlemek, tamamlandı yapmak veya silmek için kartındaki üç noktaya dokunun. Kopyala düğmesi bir kopyasını oluşturur.</string>
+    <string name="help_q6_title">Hatırlatıcıları daha iyi duyabilir veya iyi duyamıyorsam fark edebilir miyim?</string>
+    <string name="help_q6_body">Ayarlar → %1$s:\n• %2$s ve %3$s: uyarıyı duyamadığınızda hissedin veya görün.\n• %4$s: hatırlatıcıları işitme cihazı, kulaklık veya telefon ahizesinden çalar.\n\nAyarlar → %5$s:\n• %6$s: kısık ses kayıtlarını daha net yapar.\n\nAyarlar → %7$s:\n• %8$s: bir düğmeye her dokunuşta tık sesi.</string>
+    <string name="help_q7_title">Hatırlatıcıları nasıl yedeklerim veya yeni telefona taşırım?</string>
+    <string name="help_q7_body">Ayarlar → %1$s bölümünü açın ve yaklaşan hatırlatıcılarınızı kayıtlarıyla birlikte bir dosyaya kaydetmek için %2$s seçeneğine dokunun.\nYeni telefonda %3$s seçeneğine dokunun ve o dosyayı seçin.</string>
+    <string name="help_q8_title">Widget\'lar, saat ve hatırlatıcı formu</string>
+    <string name="help_q8_body">Widget\'lar: hızlıca hatırlatıcı eklemek veya sıradakileri görmek için ana ekranınıza %1$s widget\'ları ekleyin.\nSaat: telefonunuzun bildirimleri Wear OS saatte göründüğünde hatırlatıcılar da orada görünür.\nForm: Ayarlar → %2$s bölümünde kullanmadığınız kısımları gizleyin.</string>
 </resources>

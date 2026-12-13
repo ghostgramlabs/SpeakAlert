@@ -496,6 +496,23 @@ class ReminderAlarmReceiver : BroadcastReceiver() {
                 if (shouldStartAlarmTone(toneOnlyMode, notificationShown, inCall)) {
                     ToneAlertPlayer.start(context, loopTimeoutMinutes, toneOnlyAlertToneUri, dndBypass = dndBypassEnabled, reminderId = reminder.id)
                 }
+                // Vibration and flashlight, for people who may not hear the reminder. They follow
+                // the alert, not the sound, so they run whether or not anything plays.
+                if (notificationShown && !inCall) {
+                    val strongVibration = settingsRepository.strongVibrationEnabled.first()
+                    val flashAlert = settingsRepository.flashAlertEnabled.first()
+                    if (strongVibration || flashAlert) {
+                        withContext(Dispatchers.Main) {
+                            AlertSignals.start(
+                                context,
+                                reminderId = reminder.id,
+                                vibrate = strongVibration,
+                                flash = flashAlert,
+                                timeoutMinutes = loopTimeoutMinutes
+                            )
+                        }
+                    }
+                }
 
                 // Update state and AUTO-RESCHEDULE for recurring reminders
                 // This ensures the next trigger time is reflected in the UI immediately

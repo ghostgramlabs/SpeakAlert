@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.components
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
@@ -21,7 +22,8 @@ fun RestoreReminderDialog(
 ) {
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier

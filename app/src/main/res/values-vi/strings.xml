@@ -518,37 +518,7 @@
     <string name="rate_prompt_never">Không, cảm ơn</string>
 
     <!-- Help guide -->
-    <string name="help_intro">Mọi điều quan trọng về tạo, phát, lặp lại và khôi phục lời nhắc trong %1$s.</string>
-    <string name="help_s1_title">Khi lời nhắc báo</string>
-    <string name="help_s1_content">Trên màn hình khóa và trong thông báo có các nút sau:\n- Xong: Hoàn tất việc của lần này. Nếu lời nhắc có lịch lặp, những lần sau vẫn giữ nguyên.\n- Tắt tiếng: Chỉ dừng âm thanh. Lời nhắc vẫn ở trên màn hình để bạn quyết định sau.\n- Báo lại: Nhắc tiếp sau một lúc. Trên cảnh báo toàn màn hình, bạn có thể chọn 5 hoặc 10 phút.\n- Phát / Đọc: Hiện khi không có âm thanh đang phát. Bạn có thể nghe lại bản ghi hoặc nội dung đã viết.\nChỉ nút “Xong” mới đánh dấu việc đã hoàn thành. Dừng âm thanh vẫn để việc ở trạng thái chưa xong.</string>
-    <string name="help_s2_title">Tạo lời nhắc</string>
-    <string name="help_s2_content">- Giọng nói trước: Nhấn Micrô để ghi nhanh lời nhắc bằng giọng nói.\n- Tệp âm thanh: Chọn tệp âm thanh có sẵn trên thiết bị.\n- Tin nhắn nhắc nhở: Hiển thị trong ứng dụng và thông báo.\n- Ghi chú giọng nói và tệp âm thanh được ưu tiên hơn văn bản được đọc.\n- Lời nhắc văn bản chỉ tự động được đọc khi là lời nhắc chỉ có văn bản và đã bật tự động đọc văn bản.\n- Nhãn ngắn: Tên tùy chọn để dễ tìm trong danh sách.\n- Lịch: Chọn ngày, giờ, lặp lại, kiểm tra nhắc lại rồi lưu.</string>
-    <string name="help_s3_title">Phát và nghe thử</string>
-    <string name="help_s3_content">- Thêm lời nhắc cho phép nghe thử giọng đã ghi và âm thanh đã chọn trước khi lưu.\n- Chi tiết lời nhắc cho phép phát, dừng và tua ghi chú giọng nói cũng như tệp âm thanh.\n- Lời nhắc chỉ có văn bản vẫn có thể được đọc thủ công từ ứng dụng hoặc thông báo.\n- Chế độ chỉ chuông dùng chuông lời nhắc thay cho giọng đọc.\n- Bạn có thể chọn âm cảnh báo chỉ chuông trong Cài đặt, và %1$s sẽ dùng chuông báo thức mặc định nếu âm đó không còn khả dụng.</string>
-    <string name="help_s4_title">Màn hình chính và thao tác nhanh</string>
-    <string name="help_s4_content">- Các thẻ Hôm nay, Sắp tới, Bỏ lỡ và Đã xong nhóm lời nhắc theo trạng thái.\n- Nhấn vào thẻ lời nhắc để mở toàn bộ chi tiết.\n- Dùng nút sao chép để nhân bản lời nhắc có sẵn.\n- Thao tác trên thẻ gồm Phát lời nhắc, Xong và menu ba chấm để Sửa, Đánh dấu xong, Dừng lặp lại hoặc Xóa.</string>
-    <string name="help_s18_title">Tạm dừng lời nhắc và thông báo trên màn hình chính</string>
-    <string name="help_s18_content">- Nhấn nút tạm dừng trên màn hình chính để hoãn mọi lời nhắc trong một giờ, bốn giờ, hết hôm nay hoặc đến thời điểm bạn chọn.\n- Mỗi lần tạm dừng đều có thời điểm kết thúc. Màn hình chính hiển thị thời điểm đó, kèm nút Tiếp tục để kết thúc sớm.\n- Lời nhắc bị tạm dừng sẽ không cảnh báo, nhưng vẫn xuất hiện trong thẻ Bỏ lỡ.\n- Tạm dừng cũng được ưu tiên hơn Cảnh báo cả khi Không làm phiền, vì nó có nghĩa là bạn không muốn lời nhắc lúc này.\n- Màn hình chính cảnh báo khi điện thoại này được phép dừng %1$s chạy nền, và hiển thị khung giờ yên lặng khi đang bật.</string>
-    <string name="help_s5_title">Lời nhắc lặp lại</string>
-    <string name="help_s5_content">- Chế độ lặp: Hằng ngày, Hằng tuần, Hằng tháng, Hằng năm hoặc Tùy chỉnh.\n- Ngày và giờ đã chọn sẽ là lần đầu tiên.\n- Việc lặp có thể kéo dài mãi mãi, kết thúc vào ngày giờ cụ thể hoặc sau một số lần.\n- Đánh dấu xong lời nhắc lặp lại chỉ hoàn tất lần hiện tại.</string>
-    <string name="help_s6_title">Thông báo và cảnh báo toàn màn hình</string>
-    <string name="help_s6_content">- Thông báo lời nhắc có ba nút nhanh: Xong, Báo lại và Tắt tiếng (khi đang phát) hoặc Phát/Đọc (để nghe lại).\n- Xong đánh dấu lời nhắc đã hoàn thành; Tắt tiếng chỉ dừng âm thanh và giữ lời nhắc để bạn xử lý sau.\n- Vuốt bỏ thông báo cũng đánh dấu lần hiện tại là xong.\n- Khi bật trong Cài đặt, cảnh báo toàn màn hình trên màn hình khóa có thể xuất hiện với các thao tác Xong, Tắt tiếng, Báo lại và Phát lại.</string>
-    <string name="help_s7_title">Lời nhắc bị bỏ lỡ và được khôi phục</string>
-    <string name="help_s7_content">- Lời nhắc bị bỏ lỡ ở lại trong thẻ Bỏ lỡ cho đến khi bạn xem lại.\n- Khi mở ứng dụng, một bảng khôi phục có thể đề nghị phát nhanh lời nhắc bị bỏ lỡ gần nhất.\n- Lời nhắc đã qua có thể được khôi phục, đặt lại lịch hoặc phát lại từ menu thao tác.</string>
-    <string name="help_s8_title">Cài đặt phát</string>
-    <string name="help_s8_content">- Khi bật tự động phát, bản ghi hoặc tệp âm thanh sẽ phát vào giờ của lời nhắc.\n- Nội dung chỉ được đọc tự động khi lời nhắc không có bản ghi hay tệp âm thanh và bạn đã bật tự động đọc.\n- Ngôn ngữ dùng để đọc lời nhắc. Tự động phát hiện sẽ chọn ngôn ngữ của nội dung bạn viết. Bạn cần cài giọng đọc cho ngôn ngữ đó trong phần chuyển văn bản thành giọng nói của điện thoại. Bạn cũng có thể chọn ngôn ngữ điện thoại hoặc tiếng Anh. Với tự động phát hiện, nội dung tiếng Hindi sẽ được đọc bằng tiếng Hindi.\n- Dù tắt tự động đọc, bạn vẫn có thể nhấn nút để nghe nội dung.\n- Ưu tiên phát qua máy trợ thính, thiết bị Bluetooth hoặc tai nghe có dây đang kết nối. Nếu không có, âm thanh sẽ phát qua loa thoại thay vì loa ngoài.\n- Phát lặp sẽ lặp lại âm thanh đến khi bạn dừng hoặc hết thời gian đã đặt.\n- Kiểm tra nhắc lại tiếp tục hỏi đến khi bạn đánh dấu việc đã xong.\n- Giờ yên lặng có thể tắt tiếng lời nhắc trong khoảng thời gian bạn chọn.</string>
-    <string name="help_s9_title">Chế độ chỉ chuông và độ tin cậy</string>
-    <string name="help_s9_content">- Chế độ chỉ chuông dùng chuông báo thức rõ ràng thay cho giọng nói hoặc TTS.\n- Bạn có thể chọn âm cảnh báo chỉ chuông tùy chỉnh, hoặc giữ chuông báo thức mặc định.\n- Cảnh báo cả khi Không làm phiền cho phép %1$s cố gắng phát lời nhắc quan trọng khi Không làm phiền đang bật.\n- Khi tắt Cảnh báo cả khi Không làm phiền, lời nhắc bị Không làm phiền chặn sẽ vào Bỏ lỡ thay vì phát.\n- Cài đặt này không bật hay tắt chế độ Không làm phiền của điện thoại. Cần quyền Không làm phiền của Android trước khi thông báo có thể bỏ qua chế độ này.\n- Khi bật, lời nhắc dùng âm thanh ưu tiên báo thức. Một số quy trình tự động của điện thoại vẫn có thể chặn báo thức nếu hệ thống tắt âm báo thức.\n- Nếu âm đã chọn bị mất sau này, %1$s sẽ tự động dùng chuông báo thức mặc định.\n- Dùng chế độ chỉ chuông nếu điện thoại làm trễ, chặn hoặc dừng giọng đọc.\n- Cài đặt &gt; Kiểm tra lời nhắc có hướng dẫn từng bước về pin cho điện thoại hạn chế chạy nền mạnh.\n- Hãy bật thông báo, báo thức chính xác và cài đặt pin để lời nhắc đáng tin cậy nhất.</string>
-    <string name="help_s10_title">Tiện ích và Wear OS</string>
-    <string name="help_s10_content">- Tiện ích Lời nhắc nhanh mở trực tiếp Thêm lời nhắc.\n- Tiện ích Sắp tới hiển thị lời nhắc sắp tới và lời nhắc bị bỏ lỡ.\n- Hỗ trợ Wear OS cần bật thông báo trên điện thoại và đồng bộ đồng hồ.</string>
-    <string name="help_s11_title">Sau khi khởi động lại thiết bị</string>
-    <string name="help_s11_content">- Lời nhắc trong tương lai được tự động đặt lại lịch sau khi khởi động lại.\n- Lời nhắc đã quá hạn sẽ đi theo luồng lời nhắc bị bỏ lỡ thay vì báo bất ngờ khi khởi động.</string>
-    <string name="help_s13_title">Kiểm tra nhắc lại</string>
-    <string name="help_s13_content">- Kiểm tra nhắc lại sẽ hỏi \"Bạn đã hoàn thành …?\" vài phút sau khi lời nhắc báo.\n- Mặc định, nó lặp lại cho đến khi bạn đánh dấu lời nhắc là xong. Bạn có thể đặt giới hạn trong Cài đặt &gt; Báo lại và nhắc lại nếu muốn nó tự dừng.\n- Xong và Báo lại kết thúc chu kỳ nhắc lại hiện tại; Giờ yên lặng cũng dừng nhắc lại.\n- Kiểm tra nhắc lại tiếp tục sau khi khởi động lại thiết bị cho đến khi xong hoặc đạt giới hạn.</string>
-    <string name="help_s14_title">Sao lưu và nhập</string>
-    <string name="help_s14_content">- Sao lưu lời nhắc trong Cài đặt sẽ lưu mọi lời nhắc sắp tới, kèm bản ghi giọng nói, vào một tệp do bạn chọn.\n- Nhập lời nhắc sẽ khôi phục chúng trên thiết bị này hoặc thiết bị khác.\n- Khi nhập sẽ bỏ qua bản trùng lặp hoàn toàn và lời nhắc một lần đã hết hạn; lời nhắc lặp lại tiếp tục từ lần kế tiếp.\n- Lời nhắc đã nhập được lên lịch ngay.</string>
-    <string name="help_s12_title">Giữ lời nhắc trên màn hình đến khi xong</string>
-    <string name="help_s12_content">- Bật Cài đặt &gt; Khi lời nhắc reo &gt; Giữ lời nhắc trên màn hình đến khi xong để ghim thông báo lời nhắc, tránh vô tình vuốt bỏ.\n- Khi bật, thao tác vuốt chỉ tắt tiếng và giữ lời nhắc ở trạng thái chờ — nó ở lại đến khi bạn nhấn Xong hoặc Báo lại.\n- Đánh dấu Xong luôn hoạt động từ thông báo, cảnh báo toàn màn hình hoặc thẻ lời nhắc, và dừng mọi cảnh báo nhắc lại.\n- Kết hợp với kiểm tra nhắc lại để lời nhắc cũng cảnh báo lại theo hẹn giờ cho đến khi hoàn thành.</string>
+    <string name="help_intro">Chạm vào một câu hỏi để xem câu trả lời.</string>
 
     <!-- What's new sheet -->
     <string name="action_continue">Tiếp tục</string>
@@ -624,12 +594,6 @@
     <string name="fsr_title">Cho phép lại cảnh báo toàn màn hình</string>
     <string name="fsr_message">Cảnh báo lời nhắc trên màn hình khóa vẫn đang bật trong %1$s, nhưng quyền toàn màn hình của Android đang tắt. Điều này có thể xảy ra sau khi cài lại hoặc khôi phục.</string>
     <!-- Version 2.0.34 help and startup highlights -->
-    <string name="help_s15_title">Tùy chỉnh biểu mẫu lời nhắc</string>
-    <string name="help_s15_content">- Mở Cài đặt &gt; Biểu mẫu lời nhắc để hiện hoặc ẩn Ghi âm giọng nói, Chọn tệp âm thanh, Lời nhắc văn bản và Nhãn ngắn.\n- Mỗi công tắc hoạt động độc lập. Nếu ẩn cả ba cách nhập, Thêm lời nhắc sẽ cho biết cần bật lại cài đặt nào.\n- Khi chỉnh sửa, mục bị ẩn sẽ tự hiện nếu lời nhắc đó đã có nội dung tương ứng.</string>
-    <string name="help_s16_title">Chọn chế độ ghi âm giọng nói</string>
-    <string name="help_s16_content">- Mở Cài đặt &gt; Biểu mẫu lời nhắc &gt; Cải thiện giọng nói thử nghiệm.\n- Tắt (mặc định) giữ cách ghi âm thô MIC/AAC ban đầu, không xử lý sau.\n- Bật sẽ dùng các biện pháp bảo vệ ghi âm mới, cảnh báo bản ghi không có âm thanh, lọc tiếng ồn nền và chuẩn hóa mức giọng. Kết quả và thời gian xử lý có thể khác nhau tùy thiết bị.\n- Bản ghi im lặng vẫn có thể nghe thử và lưu.</string>
-    <string name="help_s17_title">Phát lời nhắc đáng tin cậy hơn</string>
-    <string name="help_s17_content">- Thông báo mà Android yêu cầu xuất hiện ngay khi bắt đầu phát lời nhắc, kể cả trên các phiên bản Android mới và điện thoại khởi động tác vụ nền chậm.\n- Nhờ vậy, hệ thống không dừng lời nhắc vì hết thời gian chờ trước khi âm thanh bắt đầu.\n- Để hoạt động ổn định, hãy cho phép thông báo, báo thức chính xác và dùng cài đặt pin được đề xuất.</string>
     <string name="wn_form_title">Biểu mẫu lời nhắc theo cách của bạn</string>
     <string name="wn_form_desc">Trong Cài đặt &gt; Biểu mẫu lời nhắc, hiện hoặc ẩn riêng Ghi âm giọng nói, Chọn tệp âm thanh, Lời nhắc văn bản và Nhãn ngắn.</string>
     <string name="wn_recording_title">Tùy chọn cải thiện giọng nói thử nghiệm</string>
@@ -638,6 +602,12 @@
     <string name="wn_reliability_desc">Việc phát lời nhắc giờ khởi động an toàn và ngay lập tức ở nền trước, ngăn lỗi hết thời gian khởi động trên một số thiết bị Android 12 và Android 16.</string>
     <string name="settings_24_hour_time">Dùng định dạng 24 giờ</string>
     <string name="settings_24_hour_time_desc">Hiển thị giờ dạng 17:30 thay vì 5:30 PM.</string>
+    <string name="set_tap_sounds">Âm thanh khi chạm</string>
+    <string name="set_tap_sounds_desc">Phát tiếng click khi bạn chạm vào nút hoặc tùy chọn. Im lặng khi điện thoại ở chế độ im lặng hoặc rung.</string>
+    <string name="set_strong_vibration">Rung mạnh</string>
+    <string name="set_strong_vibration_desc">Rung mạnh, lặp đi lặp lại khi lời nhắc đổ chuông, cho đến khi bạn chọn %1$s, %2$s hoặc %3$s (tối đa 10 phút). Hữu ích nếu bạn có thể không nghe thấy.</string>
+    <string name="set_flash_alert">Nháy đèn</string>
+    <string name="set_flash_alert_desc">Đèn flash camera nhấp nháy khi lời nhắc đổ chuông, để bạn thấy được từ phía bên kia căn phòng.</string>
     <string name="set_week_start">Tuần bắt đầu vào</string>
     <string name="set_week_start_desc">Ngày đầu tuần trong bộ chọn ngày. Khi chọn một ngày, ứng dụng dùng bộ chọn ngày của điện thoại.</string>
     <string name="set_time_picker">Cách chọn giờ</string>
@@ -921,6 +891,12 @@
     <string name="set_voice_download">Tải giọng đọc</string>
     <string name="ae_voice_missing">Điện thoại này chưa thể đọc to lời nhắc bằng %1$s. Hãy tải giọng đọc, hoặc ghi âm giọng của bạn thay thế. Trước khi đó, lời nhắc này sẽ phát chuông báo thức.</string>
     <string name="ae_voice_no_engine">Điện thoại này không có chuyển văn bản thành giọng nói, nên không thể đọc to lời nhắc đã nhập. Hãy cài một công cụ giọng nói, hoặc ghi âm giọng của bạn thay thế. Trước khi đó, lời nhắc này sẽ phát chuông báo thức.</string>
+    <string name="ae_quiet_suggest">Bản ghi này nghe khá nhỏ. Hãy bật “%1$s” để bản ghi to và rõ hơn. Tùy chọn này cũng có trong %2$s > %3$s.</string>
+    <string name="ae_quiet_enabled">Đã bật cải thiện giọng nói. Hãy ghi lại để sử dụng. Bạn có thể tắt trong %1$s > %2$s.</string>
+    <string name="ae_quiet_turn_on">Bật</string>
+    <string name="ae_quiet_not_now">Để sau</string>
+    <string name="ae_voice_tip">Mẹo: “%1$s” có thể giúp bản ghi to và rõ hơn. Tùy chọn này cũng có trong %2$s > %3$s.</string>
+    <string name="ae_tip_dont_show">Không hiển thị lại</string>
     <string name="ae_voice_get_engine">Tải công cụ giọng nói</string>
     <string name="set_voice_check_again">Kiểm tra lại</string>
     <string name="set_voice_settings_unavailable">Không thể mở cài đặt chuyển văn bản thành giọng nói của điện thoại.</string>
@@ -950,4 +926,20 @@
     <string name="set_terms_of_use">Điều khoản sử dụng</string>
     <string name="wn_legal_title">Chính sách quyền riêng tư và điều khoản trong ứng dụng</string>
     <string name="wn_legal_desc">Cài đặt &gt; Trợ giúp và giới thiệu giờ mở chính sách quyền riêng tư và điều khoản sử dụng của SpeakAlert. Không có gì khác thay đổi, và SpeakAlert vẫn không thu thập dữ liệu nào về bạn.</string>
+    <string name="help_q1_title">Làm sao để tạo lời nhắc?</string>
+    <string name="help_q1_body">Chạm nút micro ở màn hình chính. Ghi âm tin nhắn, gõ chữ hoặc chọn một tệp âm thanh.\nChọn ngày giờ rồi chạm %1$s.\nĐến giờ, lời nhắc sẽ phát bản ghi âm hoặc đọc to nội dung bạn gõ.</string>
+    <string name="help_q2_title">Các nút làm gì khi lời nhắc reo?</string>
+    <string name="help_q2_body">%1$s: việc đã xong. Với lời nhắc lặp lại, chỉ lần này được đánh dấu.\n%2$s: nhắc lại sau vài phút.\n%3$s: tắt âm thanh nhưng giữ lời nhắc để bạn quyết định sau.\n%4$s: nghe lại lời nhắc.</string>
+    <string name="help_q3_title">Làm sao để lặp lại lời nhắc, hoặc được hỏi lại đến khi xong?</string>
+    <string name="help_q3_body">Lặp lại: khi tạo lời nhắc, chọn hằng ngày, hằng tuần, hằng tháng, hằng năm hoặc các ngày bạn muốn.\nKiểm tra theo dõi: lời nhắc hỏi lại sau mỗi vài phút cho đến khi bạn chạm %1$s.\nĐể giữ lời nhắc trên màn hình đến khi xong, mở Cài đặt → %2$s.</string>
+    <string name="help_q4_title">Lời nhắc đến muộn, không có tiếng hoặc bị lỡ. Tôi phải làm gì?</string>
+    <string name="help_q4_body">Một số điện thoại dừng ứng dụng chạy nền để tiết kiệm pin. Mở Cài đặt → %1$s và làm theo các bước cho điện thoại của bạn.\nNếu lời nhắc bằng giọng nói phát không tốt, bật %2$s trong Cài đặt → %4$s để nghe tiếng chuông báo thức.\nLời nhắc bị lỡ nằm trong thẻ %3$s, nơi bạn có thể phát lại hoặc đặt lại giờ. Sau khi khởi động lại, lời nhắc được tự động đặt lại.</string>
+    <string name="help_q5_title">Làm sao để tạm dừng, sửa hoặc xóa lời nhắc?</string>
+    <string name="help_q5_body">Chạm nút tạm dừng ở đầu màn hình chính và chọn thời gian. Màn hình chính cho biết khi nào hết tạm dừng; chạm %1$s để kết thúc sớm.\nĐể sửa, đánh dấu xong hoặc xóa lời nhắc, chạm ba chấm trên thẻ của nó. Nút sao chép tạo một bản sao.</string>
+    <string name="help_q6_title">Tôi có thể nghe lời nhắc rõ hơn, hoặc nhận biết khi nghe kém không?</string>
+    <string name="help_q6_body">Cài đặt → %1$s:\n• %2$s và %3$s: cảm nhận hoặc nhìn thấy cảnh báo khi bạn không nghe được.\n• %4$s: phát lời nhắc qua máy trợ thính, tai nghe hoặc loa thoại của điện thoại.\n\nCài đặt → %5$s:\n• %6$s: làm bản ghi âm nhỏ tiếng rõ hơn.\n\nCài đặt → %7$s:\n• %8$s: tiếng click mỗi lần chạm nút.</string>
+    <string name="help_q7_title">Làm sao để sao lưu hoặc chuyển lời nhắc sang điện thoại mới?</string>
+    <string name="help_q7_body">Mở Cài đặt → %1$s và chạm %2$s để lưu các lời nhắc sắp tới, kèm bản ghi âm, vào một tệp.\nTrên điện thoại mới, chạm %3$s và chọn tệp đó.</string>
+    <string name="help_q8_title">Tiện ích, đồng hồ và biểu mẫu lời nhắc</string>
+    <string name="help_q8_body">Tiện ích: thêm tiện ích %1$s vào màn hình chính để tạo lời nhắc nhanh hoặc xem các lời nhắc tiếp theo.\nĐồng hồ: lời nhắc hiện trên đồng hồ Wear OS khi thông báo của điện thoại hiện ở đó.\nBiểu mẫu: trong Cài đặt → %2$s, ẩn những phần bạn không dùng.</string>
 </resources>

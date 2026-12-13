@@ -247,7 +247,8 @@ User-facing text belongs in `res/values/strings.xml`, with translations in `res/
 `RtlMirror` and start/end rather than left/right. The in-app language picker uses
 `AppCompatDelegate.setApplicationLocales`.
 
-The Add Reminder spotlight tour (`ui/components/SpotlightTour.kt`) keeps its text in
+The spotlight tours (`ui/components/SpotlightTour.kt`): Home's one-step tip on the add button,
+and the Add Reminder tour. Both keep their text in
 `res/values*/tour.xml`. A screen tags elements with `Modifier.spotlightTarget(state, key)`, and
 `SpotlightTour` dims the screen, cuts out the current target, scrolls it into view and points at it.
 Mark the scrolling container with `Modifier.spotlightViewport(state, scrollState)` (before
@@ -255,9 +256,38 @@ Mark the scrolling container with `Modifier.spotlightViewport(state, scrollState
 unclipped position (`positionInRoot` + size): `boundsInRoot` is clipped to the screen, so a target
 below the fold would report an empty box. The ring is clamped to the visible area inside the
 system bars.
-Steps whose target is not composed (a section hidden in Settings) are skipped. Whether it has run
-is the `add_reminder_tour_shown` preference: app bookkeeping, so "Reset settings" keeps it, and
-Help turns it back off to show the tour again.
+Steps whose target is not composed (a section hidden in Settings) are skipped. Whether each has
+run is the `home_tour_shown` and `add_reminder_tour_shown` preferences: app bookkeeping, so
+"Reset settings" keeps them, and Help turns both back off to show the tours again. An absent
+`home_tour_shown` falls back to `add_reminder_tour_shown`, so people who already used the app
+are not shown the Home tip after an update.
+
+Help (`HelpDialog`): eight questions (`help_q1..8_title/_body`), one open at a time, each
+scrolled into view when opened. Every Settings section, setting, button and tab named in an
+answer is passed in as a format argument from its own string (`set_section_ringing`,
+`set_tone_only`, `notif_action_done`, `home_filter_missed`, …), so the answer always matches
+the label on screen in every language and follows any rename.
+
+Voice-enhancement tip: with enhancement off, every take shows `QuietRecordingHintCard`, which
+can switch the enhancement on for the next take. `AddEditViewModel` keeps the loudest level
+polled during a take; a peak that is real but under `QUIET_PEAK_THRESHOLD` (3000 of 32767) gets
+the firmer "sounds quiet" wording, which ignores "Don't show again"
+(`voice_enhancement_tip_dismissed`). A take with no level at all is a capture problem, not a
+quiet one.
+
+Alert signals (`alarm/AlertSignals.kt`): strong vibration (alarm usage) and a blinking torch.
+`ReminderAlarmReceiver` starts them when the alert notification is posted, whatever plays; they
+stop wherever `ToneAlertPlayer.stop()` is called for a user action (Done, Snooze, Silence,
+playing or opening the reminder), but not when `ReminderPlaybackService.start` stops the tone,
+since autoplay calls that. A time limit (the loop timeout, at most 10 minutes) ends them.
+
+Tap sounds (`util/TapSound.kt`): Compose buttons never play the system click the way classic
+views do, so `Modifier.tapSounds()` watches taps without consuming them and clicks when a child
+consumed the finger's lift and nothing was dragged. Dialogs, sheets and menus are separate
+windows, so each new `ModalBottomSheet`, `AlertDialog`, `DatePickerDialog`, `DropdownMenu` or
+`Dialog` needs `Modifier.tapSounds()` on its own content, as the app's root `Surface` has. It
+uses `AudioManager.playSoundEffect(FX_KEY_CLICK, volume)`, which follows the in-app switch
+rather than the phone's Touch sounds setting.
 
 ## Testing
 

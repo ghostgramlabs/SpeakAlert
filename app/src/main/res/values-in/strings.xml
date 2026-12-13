@@ -518,37 +518,7 @@
     <string name="rate_prompt_never">Tidak, terima kasih</string>
 
     <!-- Help guide -->
-    <string name="help_intro">Semua hal penting tentang membuat, memutar, mengulang, dan memulihkan pengingat di %1$s.</string>
-    <string name="help_s1_title">Saat pengingat berbunyi</string>
-    <string name="help_s1_content">Setiap peringatan — di layar kunci dan di notifikasi — menampilkan tombol yang jelas:\n- Selesai: menandai tugas selesai. Untuk pengingat berulang, hanya kali ini yang ditandai dan pengulangan berikutnya tetap ada.\n- Senyapkan: menghentikan suara alarm tetapi pengingat tetap di layar, agar Anda dapat memutuskan nanti.\n- Tunda: mengingatkan lagi setelah jeda singkat (5 atau 10 menit pada peringatan layar penuh).\n- Putar / Bacakan: muncul saat tidak ada yang diputar, agar Anda dapat mendengar pengingat suara atau teks lagi.\nTips: Hanya Selesai yang menyelesaikan tugas. Senyapkan hanya mematikan suara.</string>
-    <string name="help_s2_title">Membuat pengingat</string>
-    <string name="help_s2_content">- Suara dulu: Ketuk Mikrofon untuk merekam pengingat lisan dengan cepat.\n- File audio: Pilih file audio yang sudah ada di perangkat Anda.\n- Pesan pengingat: Ditampilkan di aplikasi dan notifikasi.\n- Catatan suara dan file audio diutamakan daripada teks ketikan yang dibacakan.\n- Pengingat ketikan dibacakan otomatis hanya untuk pengingat teks saja saat pembacaan teks otomatis aktif.\n- Label singkat: Nama opsional agar lebih mudah dikenali di daftar.\n- Jadwal: Pilih tanggal, waktu, pengulangan, cek lanjutan, lalu simpan.</string>
-    <string name="help_s3_title">Pemutaran dan pratinjau</string>
-    <string name="help_s3_content">- Tambah Pengingat memungkinkan Anda mendengar suara rekaman dan audio pilihan sebelum menyimpan.\n- Detail pengingat memungkinkan Anda memutar, menghentikan, dan menggeser posisi catatan suara dan file audio.\n- Pengingat teks saja tetap dapat dibacakan manual dari aplikasi atau notifikasi.\n- Mode nada saja memakai nada pengingat, bukan pemutaran ucapan.\n- Anda dapat memilih suara peringatan nada saja di Setelan, dan %1$s kembali ke nada alarm default jika suara itu tidak tersedia lagi.</string>
-    <string name="help_s4_title">Beranda dan tindakan cepat</string>
-    <string name="help_s4_content">- Tab Hari ini, Mendatang, Terlewat, dan Selesai mengelompokkan pengingat menurut status.\n- Ketuk kartu untuk membuka detail lengkap pengingat.\n- Gunakan tombol salin untuk menduplikasi pengingat yang ada.\n- Tindakan kartu mencakup Putar pengingat, Selesai, dan menu tiga titik untuk Edit, Tandai selesai, Hentikan pengulangan, atau Hapus.</string>
-    <string name="help_s18_title">Menjeda pengingat dan pemberitahuan Beranda</string>
-    <string name="help_s18_content">- Ketuk tombol jeda di layar Beranda untuk menahan semua pengingat selama satu jam, empat jam, sisa hari ini, atau sampai waktu yang Anda pilih.\n- Setiap jeda punya waktu berakhir. Beranda menampilkannya, dengan Lanjutkan untuk mengakhirinya lebih awal.\n- Pengingat yang dijeda tidak berbunyi, tetapi tetap muncul di tab Terlewat.\n- Jeda juga mengalahkan Ingatkan meski Jangan Ganggu, karena artinya Anda sama sekali tidak menginginkan pengingat saat ini.\n- Beranda memperingatkan Anda saat ponsel ini diizinkan menghentikan %1$s di latar belakang, dan menampilkan jam tenang Anda selama aktif.</string>
-    <string name="help_s5_title">Pengingat berulang</string>
-    <string name="help_s5_content">- Mode pengulangan: Harian, Mingguan, Bulanan, Tahunan, atau Kustom.\n- Tanggal dan waktu yang dipilih menjadi jadwal pertama.\n- Pengulangan dapat berlangsung selamanya, berakhir pada tanggal dan waktu tertentu, atau setelah sejumlah pengulangan.\n- Menandai selesai pada pengingat berulang hanya berlaku untuk pengingat kali ini.</string>
-    <string name="help_s6_title">Notifikasi dan peringatan layar penuh</string>
-    <string name="help_s6_content">- Notifikasi pengingat menampilkan tiga tombol cepat: Selesai, Tunda, dan Senyapkan (saat diputar) atau Putar/Bacakan (untuk mendengarnya lagi).\n- Selesai menandai pengingat selesai; Senyapkan hanya menghentikan suara dan membiarkan pengingat agar Anda dapat bertindak nanti.\n- Menggeser notifikasi juga menandai pengingat kali ini selesai.\n- Jika diaktifkan di Setelan, peringatan layar penuh dapat muncul di layar kunci dengan tindakan yang sama: Selesai, Senyapkan, Tunda, dan Putar lagi.</string>
-    <string name="help_s7_title">Pengingat terlewat dan dipulihkan</string>
-    <string name="help_s7_content">- Pengingat terlewat tetap di tab Terlewat sampai Anda meninjaunya.\n- Saat aplikasi dibuka, lembar pemulihan pengingat terlewat dapat menawarkan pemutaran cepat pengingat terlewat terbaru.\n- Pengingat lampau dapat dipulihkan, dijadwalkan ulang, atau diputar ulang dari lembar tindakannya.</string>
-    <string name="help_s8_title">Setelan pemutaran</string>
-    <string name="help_s8_content">- Putar otomatis memulai catatan suara atau file audio saat pengingat berbunyi.\n- Bacakan pengingat ketikan otomatis hanya mengatur pembacaan untuk pengingat teks saja.\n- Bahasa ucapan mengatur suara untuk pengingat yang dibacakan: Deteksi otomatis mengikuti bahasa pengingat itu sendiri (jadi pengingat berbahasa Hindi dibacakan dalam bahasa Hindi), atau Anda dapat memaksa bahasa Perangkat atau Inggris. Suara bahasa yang dipilih harus terpasang di setelan Teks ke ucapan ponsel Anda.\n- Pemutaran manual tetap berfungsi meski pembacaan teks otomatis nonaktif.\n- Pemutaran pribadi mencoba alat bantu dengar, Bluetooth, atau headphone kabel yang terhubung lebih dulu. Jika tidak ada, speaker telinga ponsel dipakai, bukan pengeras suara.\n- Putar berulang terus mengulang audio sampai Anda menghentikannya atau batas waktunya tercapai.\n- Cek lanjutan bertanya lagi sampai pengingat ditandai selesai.\n- Jam tenang dapat menyenyapkan pemutaran pengingat pada waktu yang dipilih.</string>
-    <string name="help_s9_title">Mode nada saja dan keandalan</string>
-    <string name="help_s9_content">- Mode nada saja memakai nada alarm yang jelas, bukan suara atau TTS.\n- Anda dapat memilih suara peringatan nada saja sendiri, atau tetap memakai nada alarm default.\n- Ingatkan meski Jangan Ganggu membuat %1$s mencoba membunyikan pengingat penting saat Jangan Ganggu aktif.\n- Jika Ingatkan meski Jangan Ganggu nonaktif, pengingat yang diblokir Jangan Ganggu masuk ke Terlewat, bukan diputar.\n- Setelan ini tidak menyalakan atau mematikan mode Jangan Ganggu ponsel Anda. Akses Jangan Ganggu Android diperlukan agar berfungsi.\n- Jika diaktifkan, pengingat memakai audio prioritas alarm. Beberapa rutinitas ponsel masih dapat memblokir alarm jika mode sistem menyenyapkan audio alarm.\n- Jika suara yang dipilih hilang nanti, %1$s otomatis kembali ke nada alarm default.\n- Gunakan mode nada saja jika ponsel Anda menunda, menahan, atau menghentikan pemutaran ucapan.\n- Setelan &gt; Cek pengingat menyediakan bantuan baterai langkah demi langkah untuk ponsel dengan pembatasan latar belakang yang agresif.\n- Biarkan notifikasi, alarm tepat waktu, dan setelan baterai tetap aktif agar pengingat paling andal.</string>
-    <string name="help_s10_title">Widget dan Wear OS</string>
-    <string name="help_s10_content">- Widget Pengingat Cepat membuka Tambah Pengingat secara langsung.\n- Widget Mendatang menampilkan pengingat mendatang dan terlewat.\n- Dukungan Wear OS bergantung pada aktifnya notifikasi ponsel dan sinkronisasi jam.</string>
-    <string name="help_s11_title">Setelah perangkat dimulai ulang</string>
-    <string name="help_s11_content">- Pengingat mendatang dijadwalkan ulang otomatis setelah dimulai ulang.\n- Pengingat yang sudah lewat waktunya masuk ke alur pengingat terlewat, bukan berbunyi tiba-tiba saat perangkat menyala.</string>
-    <string name="help_s13_title">Cek lanjutan</string>
-    <string name="help_s13_content">- Cek lanjutan bertanya “Apakah … sudah selesai?” beberapa menit setelah pengingat berbunyi.\n- Secara default, cek ini terus berulang sampai Anda menandai pengingat selesai. Anda dapat mengatur batas pengulangan di Setelan &gt; Tunda &amp; cek lanjutan jika ingin berhenti sendiri.\n- Selesai dan Tunda mengakhiri siklus cek lanjutan saat ini; Jam tenang juga menghentikan cek lanjutan.\n- Cek lanjutan berlanjut setelah perangkat dimulai ulang sampai selesai atau batas tercapai.</string>
-    <string name="help_s14_title">Cadangan dan impor</string>
-    <string name="help_s14_content">- Cadangkan pengingat di Setelan menyimpan semua pengingat mendatang, termasuk rekaman suara, ke satu file pilihan Anda.\n- Impor pengingat memulihkannya di perangkat ini atau perangkat lain.\n- Impor melewati duplikat persis dan pengingat sekali yang kedaluwarsa; pengingat berulang berlanjut dari jadwal berikutnya.\n- Pengingat yang diimpor langsung dijadwalkan.</string>
-    <string name="help_s12_title">Pertahankan pengingat di layar sampai selesai</string>
-    <string name="help_s12_content">- Aktifkan Setelan &gt; Saat pengingat berbunyi &gt; Pertahankan notifikasi sampai selesai untuk menyematkan notifikasi pengingat agar tidak tergeser tanpa sengaja.\n- Selama aktif, geseran hanya menyenyapkan suara dan pengingat tetap tertunda — bertahan sampai Anda mengetuk Selesai atau Tunda.\n- Menandai Selesai selalu berfungsi dari notifikasi, peringatan layar penuh, atau kartu pengingat, dan menghentikan cek lanjutan.\n- Padukan dengan cek lanjutan agar pengingat juga berbunyi lagi secara berkala sampai diselesaikan.</string>
+    <string name="help_intro">Ketuk pertanyaan untuk melihat jawabannya.</string>
 
     <!-- What's new sheet -->
     <string name="action_continue">Lanjutkan</string>
@@ -624,12 +594,6 @@
     <string name="fsr_title">Izinkan lagi peringatan layar penuh</string>
     <string name="fsr_message">Peringatan pengingat di layar kunci masih aktif di %1$s, tetapi akses layar penuh Android nonaktif. Ini dapat terjadi setelah pemasangan ulang atau pemulihan.</string>
     <!-- Version 2.0.34 help and startup highlights -->
-    <string name="help_s15_title">Sesuaikan formulir pengingat</string>
-    <string name="help_s15_content">- Buka Setelan &gt; Formulir pengingat untuk menampilkan atau menyembunyikan Rekaman suara, Pilih file audio, Pengingat ketikan, dan Label singkat.\n- Setiap sakelar bekerja terpisah. Jika ketiga cara input disembunyikan, Tambah Pengingat memberi tahu setelan mana yang perlu diaktifkan lagi.\n- Saat mengedit, bagian yang disembunyikan muncul otomatis jika pengingat itu sudah berisi kontennya.</string>
-    <string name="help_s16_title">Pilih mode rekaman suara Anda</string>
-    <string name="help_s16_content">- Buka Setelan &gt; Formulir pengingat &gt; Peningkatan suara eksperimental.\n- Nonaktif (default) mempertahankan perilaku rekaman MIC/AAC mentah yang asli tanpa pemrosesan lanjutan.\n- Aktif menyalakan pengaman perekam yang lebih baru, peringatan jika rekaman tidak bersuara, pembersihan derau latar, dan normalisasi level suara. Hasil dan waktu pemrosesan dapat berbeda di tiap perangkat.\n- Rekaman yang senyap tetap dapat dipratinjau dan disimpan.</string>
-    <string name="help_s17_title">Pemutaran pengingat yang lebih andal</string>
-    <string name="help_s17_content">- Pemutaran pengingat kini langsung memulai notifikasi latar depan Android yang diwajibkan, termasuk di versi Android yang lebih baru dan ponsel dengan pemulaian latar belakang yang lebih lambat.\n- Ini mencegah batas waktu sistem yang dapat menghentikan pengingat sebelum suara atau ucapannya dimulai.\n- Biarkan izin notifikasi, alarm tepat waktu, dan setelan baterai yang disarankan tetap aktif agar paling andal.</string>
     <string name="wn_form_title">Formulir pengingat Anda, sesuai keinginan</string>
     <string name="wn_form_desc">Di Setelan &gt; Formulir pengingat, tampilkan atau sembunyikan secara terpisah Rekaman suara, Pilih file audio, Pengingat ketikan, dan Label singkat.</string>
     <string name="wn_recording_title">Peningkatan suara eksperimental opsional</string>
@@ -638,6 +602,12 @@
     <string name="wn_reliability_desc">Pemutaran pengingat kini dimulai dengan aman dan langsung di latar depan, mencegah batas waktu pemulaian yang terjadi di beberapa perangkat Android 12 dan Android 16.</string>
     <string name="settings_24_hour_time">Gunakan format 24 jam</string>
     <string name="settings_24_hour_time_desc">Tampilkan setiap waktu sebagai 17:30, bukan 5:30 PM.</string>
+    <string name="set_tap_sounds">Suara ketukan</string>
+    <string name="set_tap_sounds_desc">Putar bunyi klik saat Anda mengetuk tombol atau opsi. Senyap saat ponsel dalam mode senyap atau getar.</string>
+    <string name="set_strong_vibration">Getaran kuat</string>
+    <string name="set_strong_vibration_desc">Bergetar kuat berulang kali saat pengingat berbunyi, sampai Anda memilih %1$s, %2$s, atau %3$s (hingga 10 menit). Membantu jika Anda mungkin tidak mendengarnya.</string>
+    <string name="set_flash_alert">Kedipkan lampu</string>
+    <string name="set_flash_alert_desc">Lampu kilat kamera berkedip saat pengingat berbunyi, agar terlihat dari seberang ruangan.</string>
     <string name="set_week_start">Minggu dimulai pada</string>
     <string name="set_week_start_desc">Hari pertama dalam seminggu di pemilih tanggal. Jika hari dipilih, pemilih tanggal bawaan ponsel yang dipakai.</string>
     <string name="set_time_picker">Pemilih waktu</string>
@@ -921,6 +891,12 @@
     <string name="set_voice_download">Unduh suara</string>
     <string name="ae_voice_missing">Ponsel ini belum dapat membacakan pengingat dalam %1$s. Unduh suaranya, atau rekam suara Anda sendiri. Sampai saat itu, pengingat ini membunyikan nada alarm.</string>
     <string name="ae_voice_no_engine">Ponsel ini tidak memiliki text-to-speech, jadi pengingat yang diketik tidak dapat dibacakan. Pasang mesin suara, atau rekam suara Anda sendiri. Sampai saat itu, pengingat ini membunyikan nada alarm.</string>
+    <string name="ae_quiet_suggest">Rekaman ini terdengar pelan. Aktifkan “%1$s” agar rekaman Anda lebih keras dan jernih. Opsi ini juga ada di %2$s > %3$s.</string>
+    <string name="ae_quiet_enabled">Peningkatan suara aktif. Rekam lagi untuk menggunakannya. Anda bisa menonaktifkannya di %1$s > %2$s.</string>
+    <string name="ae_quiet_turn_on">Aktifkan</string>
+    <string name="ae_quiet_not_now">Nanti saja</string>
+    <string name="ae_voice_tip">Tips: “%1$s” dapat membuat rekaman Anda lebih keras dan jernih. Opsi ini juga ada di %2$s > %3$s.</string>
+    <string name="ae_tip_dont_show">Jangan tampilkan lagi</string>
     <string name="ae_voice_get_engine">Dapatkan mesin suara</string>
     <string name="set_voice_check_again">Periksa lagi</string>
     <string name="set_voice_settings_unavailable">Tidak dapat membuka setelan text-to-speech ponsel.</string>
@@ -950,4 +926,20 @@
     <string name="set_terms_of_use">Ketentuan penggunaan</string>
     <string name="wn_legal_title">Kebijakan privasi dan ketentuan di aplikasi</string>
     <string name="wn_legal_desc">Setelan &gt; Bantuan &amp; tentang kini membuka kebijakan privasi dan ketentuan penggunaan SpeakAlert. Tidak ada yang lain berubah, dan SpeakAlert tetap tidak mengumpulkan data apa pun tentang Anda.</string>
+    <string name="help_q1_title">Bagaimana cara membuat pengingat?</string>
+    <string name="help_q1_body">Ketuk tombol mikrofon di Beranda. Rekam pesan, ketik, atau pilih file audio.\nPilih tanggal dan waktu, lalu ketuk %1$s.\nSaat waktunya tiba, pengingat memutar rekaman atau membacakan teks Anda.</string>
+    <string name="help_q2_title">Apa fungsi tombol saat pengingat berbunyi?</string>
+    <string name="help_q2_body">%1$s: tugas selesai. Untuk pengingat berulang, hanya kali ini yang ditandai.\n%2$s: mengingatkan lagi dalam beberapa menit.\n%3$s: menghentikan suara tetapi menyimpan pengingat, agar Anda bisa memutuskan nanti.\n%4$s: dengarkan pengingat lagi.</string>
+    <string name="help_q3_title">Bagaimana mengulang pengingat, atau terus ditanya sampai selesai?</string>
+    <string name="help_q3_body">Ulangi: saat membuat pengingat, pilih harian, mingguan, bulanan, tahunan, atau hari pilihan Anda.\nCek lanjutan: pengingat bertanya lagi setiap beberapa menit sampai Anda mengetuk %1$s.\nAgar pengingat tetap di layar sampai selesai, buka Setelan → %2$s.</string>
+    <string name="help_q4_title">Pengingat saya terlambat, tanpa suara, atau terlewat. Apa yang harus dilakukan?</string>
+    <string name="help_q4_body">Beberapa ponsel menghentikan aplikasi di latar belakang untuk menghemat baterai. Buka Setelan → %1$s dan ikuti langkah untuk ponsel Anda.\nJika pengingat suara tidak diputar dengan baik, aktifkan %2$s di Setelan → %4$s untuk mendengar nada alarm.\nPengingat yang terlewat menunggu di tab %3$s, tempat Anda bisa memutar atau menjadwalkan ulang. Setelah ponsel dimulai ulang, pengingat dijadwalkan lagi otomatis.</string>
+    <string name="help_q5_title">Bagaimana menjeda, mengedit, atau menghapus pengingat?</string>
+    <string name="help_q5_body">Ketuk tombol jeda di atas Beranda dan pilih durasinya. Beranda menampilkan kapan jeda berakhir; ketuk %1$s untuk mengakhirinya lebih awal.\nUntuk mengedit, menandai selesai, atau menghapus pengingat, ketuk tiga titik di kartunya. Tombol salin membuat duplikat.</string>
+    <string name="help_q6_title">Bisakah saya mendengar pengingat lebih jelas, atau menyadarinya jika pendengaran saya kurang?</string>
+    <string name="help_q6_body">Setelan → %1$s:\n• %2$s dan %3$s: rasakan atau lihat peringatan saat Anda tidak bisa mendengarnya.\n• %4$s: memutar pengingat lewat alat bantu dengar, headphone, atau speaker telepon.\n\nSetelan → %5$s:\n• %6$s: membuat rekaman suara yang pelan lebih jelas.\n\nSetelan → %7$s:\n• %8$s: bunyi klik setiap kali mengetuk tombol.</string>
+    <string name="help_q7_title">Bagaimana mencadangkan pengingat atau memindahkannya ke ponsel baru?</string>
+    <string name="help_q7_body">Buka Setelan → %1$s dan ketuk %2$s untuk menyimpan pengingat mendatang, termasuk rekaman, ke sebuah file.\nDi ponsel baru, ketuk %3$s dan pilih file itu.</string>
+    <string name="help_q8_title">Widget, jam tangan, dan formulir pengingat</string>
+    <string name="help_q8_body">Widget: tambahkan widget %1$s ke layar utama untuk membuat pengingat dengan cepat atau melihat yang berikutnya.\nJam tangan: pengingat muncul di jam Wear OS saat notifikasi ponsel ditampilkan di sana.\nFormulir: di Setelan → %2$s, sembunyikan bagian yang tidak Anda pakai.</string>
 </resources>

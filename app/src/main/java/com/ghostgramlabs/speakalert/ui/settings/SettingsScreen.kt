@@ -1,9 +1,11 @@
 package com.ghostgramlabs.speakalert.ui.settings
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import android.Manifest
 import android.app.Activity
 import android.app.AlarmManager
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.media.RingtoneManager
@@ -145,6 +147,7 @@ fun SettingsScreen(
     val toneOnlyAlertToneUri by viewModel.toneOnlyAlertToneUri.collectAsState()
     val fullScreenAlertEnabled by viewModel.fullScreenAlertEnabled.collectAsState()
     val debugLoggingEnabled by viewModel.debugLoggingEnabled.collectAsState()
+    val tapSoundsEnabled by viewModel.tapSoundsEnabled.collectAsState()
     val appVolume by viewModel.appVolume.collectAsState()
     val showVoiceRecordingSection by viewModel.showVoiceRecordingSection.collectAsState()
     val experimentalVoiceEnhancementEnabled by
@@ -528,6 +531,12 @@ fun SettingsScreen(
                     description = stringResource(R.string.settings_24_hour_time_desc),
                     checked = use24HourTime,
                     onCheckedChange = viewModel::setUse24HourTime
+                )
+                SwitchRow(
+                    text = stringResource(R.string.set_tap_sounds),
+                    description = stringResource(R.string.set_tap_sounds_desc),
+                    checked = tapSoundsEnabled,
+                    onCheckedChange = viewModel::setTapSoundsEnabled
                 )
 
                 // Time picker: clock dial or scroll wheels. The same choice the picker's own
@@ -964,6 +973,30 @@ fun SettingsScreen(
                     checked = persistUntilDone,
                     onCheckedChange = { viewModel.setPersistUntilDone(it) }
                 )
+
+                // For people who may not hear the reminder. Each previews for a few seconds when
+                // turned on; the Test reminder below shows them with a real alert.
+                val strongVibration by viewModel.strongVibrationEnabled.collectAsState()
+                SwitchRow(
+                    text = stringResource(R.string.set_strong_vibration),
+                    description = stringResource(
+                        R.string.set_strong_vibration_desc,
+                        stringResource(R.string.notif_action_done),
+                        stringResource(R.string.notif_action_snooze),
+                        stringResource(R.string.notif_action_silence)
+                    ),
+                    checked = strongVibration,
+                    onCheckedChange = { viewModel.setStrongVibrationEnabled(context, it) }
+                )
+                if (context.packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_FLASH)) {
+                    val flashAlert by viewModel.flashAlertEnabled.collectAsState()
+                    SwitchRow(
+                        text = stringResource(R.string.set_flash_alert),
+                        description = stringResource(R.string.set_flash_alert_desc),
+                        checked = flashAlert,
+                        onCheckedChange = { viewModel.setFlashAlertEnabled(context, it) }
+                    )
+                }
 
                 SwitchRow(
                     text = stringResource(R.string.set_dnd),
@@ -1686,7 +1719,8 @@ fun SettingsScreen(
                             TextButton(onClick = { showResetDialog = false }) {
                                 Text(stringResource(R.string.action_cancel))
                             }
-                        }
+                        },
+                        modifier = Modifier.tapSounds()
                     )
                 }
             }
@@ -2399,7 +2433,8 @@ private fun CustomDurationDialog(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier

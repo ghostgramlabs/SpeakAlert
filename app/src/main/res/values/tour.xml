@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">Set the date and time. Use Repeat for reminders every day, every week and more.</string>
     <string name="tour_save_title">Save it</string>
     <string name="tour_save_body">Tap Save. That’s it: at that time, SpeakAlert speaks your reminder.</string>
-    <string name="tour_replay">Show the New reminder tour</string>
-    <string name="tour_replay_toast">The tour will show the next time you add a reminder.</string>
+    <string name="tour_add_title">Add a reminder</string>
+    <string name="tour_add_body">Tap this button to make a new reminder. If it covers something, press and drag it out of the way.</string>
+    <string name="tour_replay">Replay tips</string>
+    <string name="tour_replay_toast">Tips will show again on the Home screen.</string>
     <string name="wn_tour_title">A guided tour for new reminders</string>
     <string name="wn_tour_desc">The first time you add a reminder, a short tour points at each option: record your voice, choose an audio file, or type a message for your phone to read out loud. To see it again, tap ? on the home screen, then “Show the New reminder tour”.</string>
     <string name="wn_wheels_title">Scroll wheels for picking a time</string>
     <string name="wn_wheels_desc">If the clock’s numbers are hard to tap, pick hour and minute on scroll wheels instead. Tap “Use scroll wheels instead” in the time picker, or choose it in Settings. Your choice is remembered.</string>
     <string name="wn_missedfix_title">Deleted reminders stay gone</string>
     <string name="wn_missedfix_desc">Reminders you deleted or dismissed could come back in Missed and Done, with “missed” notifications again after a restart or a clock change. They now stay gone, and leftover entries are cleared.</string>
+    <string name="wn_alerts_title">Feel or see a reminder ring</string>
+    <string name="wn_alerts_desc">If you might not hear a reminder, open Settings → %1$s and turn on %2$s or %3$s. The phone vibrates hard and the flashlight blinks until you tap %4$s, %5$s or %6$s.</string>
+    <string name="wn_tapsound_title">A click when you tap</string>
+    <string name="wn_tapsound_desc">Turn on %1$s in Settings → %2$s to hear a click on every button. It stays quiet when the phone is on silent.</string>
+    <string name="wn_voicetip_title">Clearer voice recordings</string>
+    <string name="wn_voicetip_desc">After you record, a tip shows that %1$s can make your voice louder and clearer. One tap turns it on.</string>
+    <string name="wn_simplehelp_title">Simpler Help</string>
+    <string name="wn_simplehelp_desc">Help is now a short list of questions. Tap one for a short answer that says exactly where to go in Settings.</string>
 </resources>

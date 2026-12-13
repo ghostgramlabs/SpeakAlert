@@ -528,37 +528,7 @@
     <string name="rate_prompt_never">Não, obrigado</string>
 
     <!-- Help guide -->
-    <string name="help_intro">Tudo o que importa sobre criar, reproduzir, repetir e recuperar lembretes no %1$s.</string>
-    <string name="help_s1_title">Quando um lembrete alerta</string>
-    <string name="help_s1_content">Na tela bloqueada e na notificação, você encontra estes botões:\n- Concluído: Conclui a tarefa desta vez. Se o lembrete se repete, mantém os próximos avisos.\n- Silenciar: Para só o som. O lembrete continua na tela para você decidir depois.\n- Adiar: Avisa de novo daqui a pouco. No alerta em tela cheia, você pode escolher 5 ou 10 minutos.\n- Reproduzir / Falar: Aparece quando não há nada tocando. Você pode ouvir novamente a gravação ou a mensagem escrita.\nSó “Concluído” encerra a tarefa. Parar o som deixa a tarefa pendente.</string>
-    <string name="help_s2_title">Criar lembretes</string>
-    <string name="help_s2_content">- Voz primeiro: toque no microfone para gravar um lembrete falado rápido.\n- Arquivo de áudio: escolha um arquivo de áudio que já está no aparelho.\n- Mensagem do lembrete: mostrada no app e nas notificações.\n- Notas de voz e arquivos de áudio têm prioridade sobre o texto digitado falado.\n- Lembretes digitados só são falados automaticamente quando são apenas de texto e o texto falado automático está ativado.\n- Rótulo curto: nome opcional para facilitar a leitura nas listas.\n- Agendamento: escolha data, horário, repetição e verificação de acompanhamento, e salve.</string>
-    <string name="help_s3_title">Reprodução e prévia</string>
-    <string name="help_s3_content">- Adicionar lembrete permite ouvir a voz gravada e o áudio selecionado antes de salvar.\n- Detalhes do lembrete permite reproduzir, parar e avançar ou voltar em notas de voz e arquivos de áudio.\n- Lembretes só de texto ainda podem ser falados manualmente pelo app ou pela notificação.\n- O modo só toque usa o toque do lembrete em vez da reprodução falada.\n- Você pode escolher o som do alerta só com toque em Configurações, e o %1$s volta para o toque de alarme padrão se esse som ficar indisponível.</string>
-    <string name="help_s4_title">Início e ações rápidas</string>
-    <string name="help_s4_content">- As abas Hoje, Próximos, Perdidos e Concluídos agrupam os lembretes por estado.\n- Toque em um cartão para abrir todos os detalhes do lembrete.\n- Use o botão de copiar para duplicar um lembrete existente.\n- As ações do cartão incluem Reproduzir lembrete, Concluído e o menu de três pontos com Editar, Marcar como concluído, Parar recorrência ou Excluir.</string>
-    <string name="help_s18_title">Pausar lembretes e avisos no Início</string>
-    <string name="help_s18_content">- Toque no botão de pausa na tela Início para segurar todos os lembretes por uma hora, quatro horas, o resto do dia ou até um horário que você escolher.\n- Toda pausa tem um horário de término. O Início o mostra, com Retomar para encerrá-la antes.\n- Um lembrete pausado não alerta, mas ainda aparece na aba Perdidos.\n- A pausa também tem prioridade sobre Alertar mesmo no Não perturbe, porque significa que você não quer o lembrete agora.\n- O Início avisa quando este celular pode interromper o %1$s em segundo plano e mostra o seu horário de silêncio enquanto ele estiver ativo.</string>
-    <string name="help_s5_title">Lembretes repetidos</string>
-    <string name="help_s5_content">- Modos de repetição: Diariamente, Semanalmente, Mensalmente, Anualmente ou Personalizado.\n- A data e o horário selecionados se tornam a primeira ocorrência.\n- As repetições podem nunca terminar, terminar em uma data e horário exatos ou após um número de ocorrências.\n- Marcar como concluído um lembrete repetido conclui só a ocorrência atual.</string>
-    <string name="help_s6_title">Notificações e alertas em tela cheia</string>
-    <string name="help_s6_content">- A notificação do lembrete mostra três botões rápidos: Concluído, Adiar e Silenciar (enquanto toca) ou Reproduzir/Falar (para ouvir de novo).\n- Concluído marca o lembrete como feito; Silenciar só para o som e mantém o lembrete para você agir depois.\n- Deslizar a notificação para fora também marca a ocorrência atual como concluída.\n- Quando ativado em Configurações, um alerta em tela cheia pode aparecer na tela de bloqueio com as mesmas ações Concluído, Silenciar, Adiar e Reproduzir de novo.</string>
-    <string name="help_s7_title">Lembretes perdidos e restaurados</string>
-    <string name="help_s7_content">- Os lembretes perdidos ficam na aba Perdidos até você revisá-los.\n- Ao abrir o app, uma tela de recuperação pode oferecer a reprodução rápida do último lembrete perdido.\n- Lembretes passados podem ser restaurados, reagendados ou reproduzidos de novo pelo menu de ações.</string>
-    <string name="help_s8_title">Configurações de reprodução</string>
-    <string name="help_s8_content">- Com a reprodução automática ativada, a gravação ou o arquivo de áudio toca no horário do lembrete.\n- A leitura automática só funciona em lembretes sem gravação nem arquivo de áudio, quando a opção de ler automaticamente está ativada.\n- Idioma usado para ler os lembretes. A detecção automática escolhe o idioma da mensagem. A voz desse idioma precisa estar instalada nas configurações de conversão de texto em voz do celular. Você também pode escolher o idioma do celular ou o inglês. Com a detecção automática, uma mensagem em hindi é lida em hindi.\n- Mesmo com a leitura automática desativada, você pode tocar no botão para ouvir a mensagem.\n- Usa primeiro os aparelhos auditivos, dispositivos Bluetooth ou fones com fio que estiverem conectados. Se não houver nenhum, o áudio sai pelo alto-falante de chamadas do celular, em vez do alto-falante externo.\n- A reprodução em loop repete o áudio até você parar ou até atingir o tempo limite.\n- O acompanhamento pergunta de novo até você marcar a tarefa como concluída.\n- O horário de silêncio pode impedir que os lembretes toquem nos períodos que você escolher.</string>
-    <string name="help_s9_title">Modo só toque e confiabilidade</string>
-    <string name="help_s9_content">- O modo só toque usa um toque de alarme claro em vez de voz ou TTS.\n- Você pode escolher um som personalizado para o alerta só com toque ou manter o toque de alarme padrão.\n- Alertar mesmo no Não perturbe permite que o %1$s tente tocar lembretes importantes com o Não perturbe ativo.\n- Quando Alertar mesmo no Não perturbe está desativado, os lembretes bloqueados pelo Não perturbe vão para Perdidos em vez de tocar.\n- Essa configuração não liga nem desliga o Não perturbe do celular. O acesso ao Não perturbe do Android é necessário antes que a notificação possa ignorá-lo.\n- Quando ativado, os lembretes usam áudio com prioridade de alarme. Algumas rotinas do celular ainda podem bloquear alarmes se o modo do sistema silenciar o áudio de alarme.\n- Se o som selecionado sumir depois, o %1$s volta automaticamente para o toque de alarme padrão.\n- Use o modo só toque se o seu celular atrasar, suprimir ou interromper a reprodução falada.\n- Configurações &gt; Verificação de lembretes traz ajuda passo a passo com a bateria para celulares com restrições agressivas em segundo plano.\n- Mantenha notificações, alarmes exatos e configurações de bateria ativados para a melhor confiabilidade dos lembretes.</string>
-    <string name="help_s10_title">Widgets e Wear OS</string>
-    <string name="help_s10_content">- O widget Lembrete rápido abre Adicionar lembrete diretamente.\n- O widget Próximos mostra os próximos lembretes e os lembretes perdidos.\n- O suporte ao Wear OS depende das notificações do celular e da sincronização com o relógio estarem ativadas.</string>
-    <string name="help_s11_title">Depois de reiniciar o aparelho</string>
-    <string name="help_s11_content">- Os lembretes futuros são reagendados automaticamente após reiniciar.\n- Lembretes que já passaram do horário seguem o fluxo de lembretes perdidos em vez de tocar inesperadamente na inicialização.</string>
-    <string name="help_s13_title">Verificações de acompanhamento</string>
-    <string name="help_s13_content">- Uma verificação de acompanhamento pergunta \"Você concluiu …?\" alguns minutos depois que um lembrete toca.\n- Por padrão, ela continua se repetindo até você marcar o lembrete como concluído. Você pode definir um limite de repetições em Configurações &gt; Adiamento e acompanhamento se quiser que ela pare sozinha.\n- Concluído e Adiar encerram o ciclo de acompanhamento atual; o Horário de silêncio também interrompe os acompanhamentos.\n- As verificações de acompanhamento continuam após reiniciar o aparelho até serem concluídas ou o limite ser atingido.</string>
-    <string name="help_s14_title">Backup e importação</string>
-    <string name="help_s14_content">- Fazer backup dos lembretes, em Configurações, salva todos os próximos lembretes, incluindo gravações de voz, em um único arquivo que você escolhe.\n- Importar lembretes os restaura neste ou em outro aparelho.\n- A importação ignora duplicatas exatas e lembretes únicos expirados; lembretes recorrentes continuam a partir da próxima ocorrência.\n- Os lembretes importados são agendados imediatamente.</string>
-    <string name="help_s12_title">Manter lembretes na tela até concluir</string>
-    <string name="help_s12_content">- Ative Configurações &gt; Quando um lembrete toca &gt; Manter o lembrete na tela até concluir para fixar a notificação do lembrete e evitar que ela seja deslizada para fora por engano.\n- Com isso ativado, deslizar só silencia o som e mantém o lembrete pendente — ele fica até você tocar em Concluído ou Adiar.\n- Marcar como Concluído sempre funciona pela notificação, pelo alerta em tela cheia ou pelo cartão do lembrete, e interrompe qualquer novo alerta de acompanhamento.\n- Combine com uma verificação de acompanhamento para que o lembrete também alerte de novo periodicamente até ser concluído.</string>
+    <string name="help_intro">Toque em uma pergunta para ver a resposta.</string>
 
     <!-- What's new sheet -->
     <string name="action_continue">Continuar</string>
@@ -634,12 +604,6 @@
     <string name="fsr_title">Permita de novo os alertas em tela cheia</string>
     <string name="fsr_message">Os alertas de lembrete na tela de bloqueio continuam ativados no %1$s, mas o acesso à tela cheia do Android está desativado. Isso pode acontecer após reinstalar ou restaurar o app.</string>
     <!-- Version 2.0.34 help and startup highlights -->
-    <string name="help_s15_title">Personalize o formulário do lembrete</string>
-    <string name="help_s15_content">- Abra Configurações &gt; Formulário do lembrete para mostrar ou ocultar Gravação de voz, Escolher arquivo de áudio, Lembrete digitado e Rótulo curto.\n- Cada chave funciona de forma independente. Se os três métodos de entrada estiverem ocultos, Adicionar lembrete informa qual configuração ativar de novo.\n- Ao editar, uma seção oculta aparece automaticamente se o lembrete já tiver esse conteúdo.</string>
-    <string name="help_s16_title">Escolha o modo de gravação de voz</string>
-    <string name="help_s16_content">- Abra Configurações &gt; Formulário do lembrete &gt; Melhoria de voz experimental.\n- Desativado (o padrão) mantém o comportamento original de gravação bruta MIC/AAC, sem pós-processamento.\n- Ativado habilita as novas proteções do gravador, o aviso de silêncio, a limpeza de ruído de fundo e a normalização do nível da voz. Os resultados e o tempo de processamento podem variar conforme o aparelho.\n- Gravações silenciosas continuam disponíveis para ouvir e salvar.</string>
-    <string name="help_s17_title">Reprodução de lembretes mais confiável</string>
-    <string name="help_s17_content">- A notificação exigida pelo Android aparece assim que a reprodução começa, inclusive nas versões mais novas do Android e em celulares que demoram para iniciar tarefas em segundo plano.\n- Isso evita que o sistema interrompa o lembrete por tempo de espera esgotado antes mesmo de o áudio começar.\n- Para funcionar bem, permita notificações e alarmes exatos e mantenha as configurações de bateria recomendadas.</string>
     <string name="wn_form_title">Seu formulário de lembrete, do seu jeito</string>
     <string name="wn_form_desc">Em Configurações &gt; Formulário do lembrete, mostre ou oculte de forma independente Gravação de voz, Escolher arquivo de áudio, Lembrete digitado e Rótulo curto.</string>
     <string name="wn_recording_title">Melhoria de voz experimental opcional</string>
@@ -648,6 +612,12 @@
     <string name="wn_reliability_desc">A reprodução de lembretes agora começa com segurança e imediatamente em primeiro plano, evitando os tempos limite de inicialização vistos em alguns aparelhos com Android 12 e Android 16.</string>
     <string name="settings_24_hour_time">Usar formato de 24 horas</string>
     <string name="settings_24_hour_time_desc">Mostrar todos os horários como 17:30 em vez de 5:30 PM.</string>
+    <string name="set_tap_sounds">Sons ao tocar</string>
+    <string name="set_tap_sounds_desc">Toca um clique quando você toca em um botão ou opção. Fica mudo quando o celular está no silencioso ou no vibrar.</string>
+    <string name="set_strong_vibration">Vibração forte</string>
+    <string name="set_strong_vibration_desc">Vibra forte, várias vezes, enquanto um lembrete toca, até você escolher %1$s, %2$s ou %3$s (até 10 minutos). Ajuda se você puder não ouvir.</string>
+    <string name="set_flash_alert">Piscar a luz</string>
+    <string name="set_flash_alert_desc">A lanterna da câmera pisca enquanto um lembrete toca, para você ver do outro lado do cômodo.</string>
     <string name="set_week_start">A semana começa em</string>
     <string name="set_week_start_desc">O primeiro dia da semana no seletor de data. Ao escolher um dia, é usado o seletor de data do seu celular.</string>
     <string name="set_time_picker">Seletor de horário</string>
@@ -935,6 +905,12 @@
     <string name="set_voice_download">Baixar vozes</string>
     <string name="ae_voice_missing">Este celular ainda não consegue ler lembretes em %1$s em voz alta. Baixe a voz ou grave sua própria voz. Até lá, este lembrete tocará o som de alarme.</string>
     <string name="ae_voice_no_engine">Este celular não tem conversão de texto em voz, então lembretes digitados não podem ser lidos em voz alta. Instale um mecanismo de voz ou grave sua própria voz. Até lá, este lembrete tocará o som de alarme.</string>
+    <string name="ae_quiet_suggest">Esta gravação parece baixa. Ative “%1$s” para deixar suas gravações mais altas e nítidas. A opção também fica em %2$s > %3$s.</string>
+    <string name="ae_quiet_enabled">A melhoria de voz está ativada. Grave de novo para usá-la. Você pode desativá-la em %1$s > %2$s.</string>
+    <string name="ae_quiet_turn_on">Ativar</string>
+    <string name="ae_quiet_not_now">Agora não</string>
+    <string name="ae_voice_tip">Dica: “%1$s” pode deixar suas gravações mais altas e nítidas. A opção também fica em %2$s > %3$s.</string>
+    <string name="ae_tip_dont_show">Não mostrar de novo</string>
     <string name="ae_voice_get_engine">Obter mecanismo de voz</string>
     <string name="set_voice_check_again">Verificar novamente</string>
     <string name="set_voice_settings_unavailable">Não foi possível abrir as configurações de conversão de texto em voz do telefone.</string>
@@ -964,4 +940,20 @@
     <string name="set_terms_of_use">Termos de uso</string>
     <string name="wn_legal_title">Política de privacidade e termos no app</string>
     <string name="wn_legal_desc">Configurações &gt; Ajuda e sobre agora abre a política de privacidade e os termos de uso do SpeakAlert. Nada mais mudou, e o SpeakAlert continua sem coletar nenhum dado sobre você.</string>
+    <string name="help_q1_title">Como crio um lembrete?</string>
+    <string name="help_q1_body">Toque no botão do microfone no Início. Grave sua mensagem, digite-a ou escolha um arquivo de áudio.\nEscolha a data e a hora e toque em %1$s.\nNa hora certa, o lembrete toca sua gravação ou lê seu texto em voz alta.</string>
+    <string name="help_q2_title">O que fazem os botões quando um lembrete toca?</string>
+    <string name="help_q2_body">%1$s: a tarefa foi concluída. Em um lembrete repetido, só esta vez é marcada.\n%2$s: lembra você de novo em alguns minutos.\n%3$s: para o som mas mantém o lembrete, para você decidir depois.\n%4$s: ouvir o lembrete de novo.</string>
+    <string name="help_q3_title">Como repito um lembrete ou recebo novos avisos até concluir?</string>
+    <string name="help_q3_body">Repetir: ao criar o lembrete, escolha diário, semanal, mensal, anual ou seus próprios dias.\nAcompanhamento: o lembrete pergunta de novo a cada poucos minutos até você tocar em %1$s.\nPara manter o lembrete na tela até concluir, abra Configurações → %2$s.</string>
+    <string name="help_q4_title">Meu lembrete atrasou, ficou mudo ou foi perdido. O que faço?</string>
+    <string name="help_q4_body">Alguns celulares param apps em segundo plano para poupar bateria. Abra Configurações → %1$s e siga os passos para o seu celular.\nSe os lembretes falados não tocarem bem, ative %2$s em Configurações → %4$s para ouvir um alarme no lugar.\nLembretes perdidos ficam na aba %3$s, onde você pode tocá-los ou reagendá-los. Depois de reiniciar, seus lembretes são agendados de novo automaticamente.</string>
+    <string name="help_q5_title">Como pauso, edito ou excluo lembretes?</string>
+    <string name="help_q5_body">Toque no botão de pausa no topo do Início e escolha por quanto tempo. O Início mostra quando a pausa termina; toque em %1$s para encerrá-la antes.\nPara editar, marcar como concluído ou excluir um lembrete, toque nos três pontos do cartão. O botão de copiar cria uma cópia.</string>
+    <string name="help_q6_title">Posso ouvir melhor os lembretes, ou percebê-los se ouço pouco?</string>
+    <string name="help_q6_body">Configurações → %1$s:\n• %2$s e %3$s: sentir ou ver o alerta quando não dá para ouvir.\n• %4$s: toca os lembretes em aparelhos auditivos, fones ou no alto-falante de chamada.\n\nConfigurações → %5$s:\n• %6$s: deixa gravações de voz baixas mais claras.\n\nConfigurações → %7$s:\n• %8$s: um clique a cada toque em um botão.</string>
+    <string name="help_q7_title">Como faço backup ou passo os lembretes para um celular novo?</string>
+    <string name="help_q7_body">Abra Configurações → %1$s e toque em %2$s para salvar seus próximos lembretes, com gravações, em um arquivo.\nNo celular novo, toque em %3$s e escolha esse arquivo.</string>
+    <string name="help_q8_title">Widgets, relógio e formulário</string>
+    <string name="help_q8_body">Widgets: adicione widgets do %1$s à tela inicial para criar um lembrete rápido ou ver os próximos.\nRelógio: os lembretes aparecem em um relógio Wear OS quando as notificações do celular aparecem nele.\nFormulário: em Configurações → %2$s, oculte as partes que você não usa.</string>
 </resources>

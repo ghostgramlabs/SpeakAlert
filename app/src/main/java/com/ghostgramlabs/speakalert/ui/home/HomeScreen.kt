@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.home
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -79,6 +80,10 @@ import com.ghostgramlabs.speakalert.ui.components.mirrorInRtl
 import com.ghostgramlabs.speakalert.ui.components.PremiumScreenBackground
 import com.ghostgramlabs.speakalert.ui.components.ReminderCard
 import com.ghostgramlabs.speakalert.ui.components.RecurringCompletionDialog
+import com.ghostgramlabs.speakalert.ui.components.SpotlightStep
+import com.ghostgramlabs.speakalert.ui.components.SpotlightTour
+import com.ghostgramlabs.speakalert.ui.components.rememberSpotlightTourState
+import com.ghostgramlabs.speakalert.ui.components.spotlightTarget
 import com.ghostgramlabs.speakalert.ui.settings.HelpDialog
 import com.ghostgramlabs.speakalert.ui.components.SystemDatePickerDialog
 import com.ghostgramlabs.speakalert.ui.components.SystemTimePickerDialog
@@ -236,7 +241,8 @@ fun HomeScreen(
                 TextButton(onClick = { pendingDeleteAction = null }) {
                     Text(stringResource(R.string.action_cancel))
                 }
-            }
+            },
+            modifier = Modifier.tapSounds()
         )
     }
     var reminderToMarkDone by remember { mutableStateOf<ReminderEntity?>(null) }
@@ -244,6 +250,8 @@ fun HomeScreen(
     var showMissedRecoveryDialog by rememberSaveable { mutableStateOf(false) }
     var missedRecoveryHandled by rememberSaveable { mutableStateOf(false) }
     var showHelpDialog by remember { mutableStateOf(false) }
+    val tourState = rememberSpotlightTourState()
+    val showHomeTour by viewModel.showHomeTour.collectAsState()
     
     // Recurring Action States
     var reminderToStop by remember { mutableStateOf<ReminderEntity?>(null) }
@@ -346,7 +354,8 @@ fun HomeScreen(
                     TextButton(onClick = cancelDateFlow) {
                         Text(stringResource(R.string.action_cancel))
                     }
-                }
+                },
+                modifier = Modifier.tapSounds()
             ) {
                 DatePicker(state = dateState)
             }
@@ -439,7 +448,8 @@ fun HomeScreen(
     if (reminderToStop != null) {
         ModalBottomSheet(
             onDismissRequest = { reminderToStop = null },
-            dragHandle = { BottomSheetDefaults.DragHandle() }
+            dragHandle = { BottomSheetDefaults.DragHandle() },
+            modifier = Modifier.tapSounds()
         ) {
             Column(
                 modifier = Modifier
@@ -484,7 +494,8 @@ fun HomeScreen(
     if (reminderToMarkOccurrence != null) {
         ModalBottomSheet(
             onDismissRequest = { reminderToMarkOccurrence = null },
-            dragHandle = { BottomSheetDefaults.DragHandle() }
+            dragHandle = { BottomSheetDefaults.DragHandle() },
+            modifier = Modifier.tapSounds()
         ) {
             Column(
                 modifier = Modifier
@@ -532,7 +543,8 @@ fun HomeScreen(
                 showMarkDoneDialog = false
                 reminderToMarkDone = null
             },
-            dragHandle = { BottomSheetDefaults.DragHandle() }
+            dragHandle = { BottomSheetDefaults.DragHandle() },
+            modifier = Modifier.tapSounds()
         ) {
             Column(
                 modifier = Modifier
@@ -600,6 +612,7 @@ fun HomeScreen(
         FilterType.COMPLETED to stringResource(R.string.home_filter_done)
     )
 
+    Box(modifier = Modifier.fillMaxSize()) {
     Scaffold(
         containerColor = Color.Transparent,
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -691,6 +704,7 @@ fun HomeScreen(
                     modifier = Modifier
                         .size(72.dp)
                         .offset { IntOffset(fabOffsetX.roundToInt(), fabOffsetY.roundToInt()) }
+                        .spotlightTarget(tourState, HOME_TOUR_ADD)
                         .pointerInput(Unit) {
                             detectDragGestures { change, dragAmount ->
                                 change.consume()
@@ -1057,6 +1071,26 @@ fun HomeScreen(
             }
         }
         }
+    }
+
+    // First visit only: point at the add button, since everything starts there. The Add Reminder
+    // tour then takes over on the next screen. Waits until nothing else is asking for attention.
+    if (showHomeTour && allowStartupOverlays && !showMissedRecoveryDialog && !showHelpDialog &&
+        !showPauseSheet && reminderToStop == null && reminderToMarkOccurrence == null &&
+        !showMarkDoneDialog && !showRestoreDialog && pendingDeleteAction == null
+    ) {
+        SpotlightTour(
+            state = tourState,
+            steps = listOf(
+                SpotlightStep(
+                    HOME_TOUR_ADD,
+                    stringResource(R.string.tour_add_title),
+                    stringResource(R.string.tour_add_body)
+                )
+            ),
+            onFinish = viewModel::markHomeTourShown
+        )
+    }
     }
 }
 
@@ -1621,7 +1655,8 @@ private fun PauseRemindersSheet(
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        containerColor = MaterialTheme.colorScheme.surface
+        containerColor = MaterialTheme.colorScheme.surface,
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -1689,3 +1724,5 @@ private fun PauseChoice(label: String, onClick: () -> Unit) {
         Text(label, style = MaterialTheme.typography.titleSmall)
     }
 }
+
+private const val HOME_TOUR_ADD = "add"

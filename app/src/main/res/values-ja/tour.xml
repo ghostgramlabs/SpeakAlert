@@ -14,12 +14,22 @@
     <string name="tour_schedule_body">日付と時刻を設定します。毎日・毎週などは「繰り返し」を使います。</string>
     <string name="tour_save_title">保存する</string>
     <string name="tour_save_body">「保存」をタップ。これで完了です。その時刻に SpeakAlert がリマインダーを話します。</string>
-    <string name="tour_replay">新しいリマインダーのガイドを表示</string>
-    <string name="tour_replay_toast">次にリマインダーを追加するときにガイドが表示されます。</string>
+    <string name="tour_add_title">リマインダーを追加</string>
+    <string name="tour_add_body">このボタンをタップすると、新しいリマインダーを作成できます。何かに重なっているときは、長押しして別の場所へドラッグしてください。</string>
+    <string name="tour_replay">ヒントをもう一度表示</string>
+    <string name="tour_replay_toast">ヒントがホーム画面にもう一度表示されます。</string>
     <string name="wn_tour_title">新しいリマインダーのガイド</string>
     <string name="wn_tour_desc">初めてリマインダーを追加するとき、短いガイドが各方法を案内します。声を録音する、音声ファイルを選ぶ、またはスマホが読み上げるメッセージを入力する。もう一度見るには、ホーム画面の ? をタップし、「新しいリマインダーのガイドを表示」をタップします。</string>
     <string name="wn_wheels_title">スクロールで時刻を選択</string>
     <string name="wn_wheels_desc">時計の数字が押しにくい場合は、スクロールで時と分を選べます。時刻の選択画面で「スクロールで選ぶ」をタップするか、設定で選んでください。選んだ方法は記憶されます。</string>
     <string name="wn_missedfix_title">削除したリマインダーが戻らなくなりました</string>
     <string name="wn_missedfix_desc">削除・解除したリマインダーが、再起動や時刻の変更のあとに「見逃し」通知とともに「見逃し」と「完了」に戻ることがありました。今後は戻らず、残っていた項目も削除されます。</string>
+    <string name="wn_alerts_title">振動や光でリマインダーに気づける</string>
+    <string name="wn_alerts_desc">リマインダーが聞こえないかもしれない場合は、設定 → %1$s で「%2$s」または「%3$s」をオンにします。「%4$s」「%5$s」「%6$s」をタップするまで、強く振動し、ライトが点滅します。</string>
+    <string name="wn_tapsound_title">タップ時のクリック音</string>
+    <string name="wn_tapsound_desc">設定 → %2$s で「%1$s」をオンにすると、ボタンを押すたびにクリック音が鳴ります。マナーモード中は鳴りません。</string>
+    <string name="wn_voicetip_title">録音がよりクリアに</string>
+    <string name="wn_voicetip_desc">録音後に、「%1$s」で声を大きく聞き取りやすくできるというヒントが表示されます。ワンタップでオンにできます。</string>
+    <string name="wn_simplehelp_title">わかりやすいヘルプ</string>
+    <string name="wn_simplehelp_desc">ヘルプが短い質問の一覧になりました。質問をタップすると、設定のどこを開けばよいかを示す短い答えが表示されます。</string>
 </resources>

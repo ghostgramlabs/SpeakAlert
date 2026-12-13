@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.addedit
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import android.Manifest
 import android.content.Intent
 import android.net.Uri
@@ -113,6 +114,7 @@ fun AddEditReminderScreen(
         // into the editor, where it would talk over a preview or end up in a new recording.
         com.ghostgramlabs.speakalert.service.ReminderPlaybackService.stop(context)
         com.ghostgramlabs.speakalert.alarm.ToneAlertPlayer.stop()
+        com.ghostgramlabs.speakalert.alarm.AlertSignals.stop()
         if (reminderId != -1L) {
             viewModel.loadReminder(reminderId)
         } else {
@@ -215,7 +217,8 @@ fun AddEditReminderScreen(
                         Text(stringResource(R.string.action_discard))
                     }
                 }
-            }
+            },
+            modifier = Modifier.tapSounds()
         )
     }
 
@@ -332,6 +335,17 @@ fun AddEditReminderScreen(
                         currentAmplitude = uiState.currentAmplitude,
                         modifier = Modifier.spotlightTarget(tourState, TOUR_VOICE)
                         )
+                        val quietHint = uiState.quietRecordingHint
+                        if (quietHint != null && !uiState.isRecording &&
+                            uiState.recordedAudioPath != null && !uiState.isCustomAudioFile
+                        ) {
+                            QuietRecordingHintCard(
+                                hint = quietHint,
+                                onTurnOn = viewModel::enableVoiceEnhancementFromHint,
+                                onDismiss = viewModel::dismissQuietRecordingHint,
+                                modifier = Modifier.padding(top = 8.dp)
+                            )
+                        }
                     }
 
                     if (showVoiceRecordingSection && showAudioFileSection) {
@@ -880,7 +894,8 @@ fun AddEditReminderScreen(
                             TextButton(onClick = { showDatePickerDialog = false }) {
                                 Text(stringResource(R.string.action_cancel))
                             }
-                        }
+                        },
+                        modifier = Modifier.tapSounds()
                     ) {
                         DatePicker(state = dateState)
                     }

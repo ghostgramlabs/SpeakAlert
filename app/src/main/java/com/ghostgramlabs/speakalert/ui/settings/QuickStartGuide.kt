@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.settings
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -26,7 +27,8 @@ fun QuickStartGuide(onDismiss: () -> Unit, onOpenSettings: () -> Unit) {
     LaunchedEffect(page) { scrollState.scrollTo(0) }
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier.fillMaxHeight(0.9f).padding(horizontal = 24.dp)

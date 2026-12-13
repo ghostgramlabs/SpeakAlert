@@ -1,5 +1,6 @@
 package com.ghostgramlabs.speakalert.ui.addedit
 
+import com.ghostgramlabs.speakalert.util.tapSounds
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -65,7 +66,8 @@ fun RecurrenceSelectionSheet(
             onDismissRequest = onDismiss,
             sheetState = mainSheetState,
             tonalElevation = 0.dp,
-            dragHandle = { BottomSheetDefaults.DragHandle() }
+            dragHandle = { BottomSheetDefaults.DragHandle() },
+            modifier = Modifier.tapSounds()
         ) {
             Column(
                 modifier = Modifier
@@ -278,7 +280,8 @@ fun MonthlyConfigSheet(
         onDismissRequest = onCancel,
         sheetState = sheetState,
         tonalElevation = 0.dp,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -547,7 +550,8 @@ fun WeeklyConfigSheet(
         onDismissRequest = onCancel,
         sheetState = sheetState,
         tonalElevation = 0.dp,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -676,7 +680,8 @@ fun CustomConfigSheet(
         onDismissRequest = onCancel,
         sheetState = sheetState,
         tonalElevation = 0.dp,
-        dragHandle = { BottomSheetDefaults.DragHandle() }
+        dragHandle = { BottomSheetDefaults.DragHandle() },
+        modifier = Modifier.tapSounds()
     ) {
         Column(
             modifier = Modifier
@@ -753,7 +758,7 @@ fun CustomConfigSheet(
                                 disabledTrailingIconColor = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         )
-                        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+                        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }, modifier = Modifier.tapSounds()) {
                             TimeUnit.values().forEach { u ->
                                 DropdownMenuItem(
                                     text = { Text(unitLabel(u, intervalValue.takeIf { it > 0 } ?: 2)) },
@@ -1034,7 +1039,8 @@ private fun EndRuleControls(
                 },
                 dismissButton = {
                     TextButton(onClick = { showDatePicker = false }) { Text(stringResource(R.string.action_cancel)) }
-                }
+                },
+                modifier = Modifier.tapSounds()
             ) {
                 DatePicker(state = dateState)
             }

@@ -33,8 +33,9 @@ hear it even when the phone is in your pocket or across the room.
 ## Features
 
 - **Reminders that talk.** Record your voice, type text for text-to-speech, or pick any audio
-  file. Speech uses the reminder's own language (a Hindi reminder is spoken in Hindi). A short
-  tour on the first new reminder points at each option and explains what it does.
+  file. Speech uses the reminder's own language (a Hindi reminder is spoken in Hindi). On first
+  launch a tip points at the add button, and a short tour on the first new reminder points at
+  each option and explains what it does.
 - **Flexible repeats.** Daily, weekly, monthly (by date, last day, or a weekday such as the last
   Thursday), yearly, or custom intervals (every 30 minutes, every 3 days). Repeats can end never,
   on a date, or after a number of times.
@@ -48,7 +49,9 @@ hear it even when the phone is in your pocket or across the room.
   battery savers do not hold back.
 - **Private playback.** Play reminders through the earpiece or Bluetooth headphones.
 - **Your colors.** Light, dark or system theme, and your own colors for the Done and Delete
-  buttons on reminder cards.
+  buttons on reminder cards. Optional tap sounds play a click on every button.
+- **For low hearing.** Optional strong vibration and a blinking flashlight while a reminder
+  rings.
 - **Widgets and Wear OS.** A quick-add widget, an upcoming-reminders widget, and alerts on
   Wear OS watches.
 - **Backup and restore.** Exports every reminder, voice recordings included. A

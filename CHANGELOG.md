@@ -3,6 +3,26 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.59 - 2026-12-13
+
+- The first time you open the app, a tip points at the add button on Home, so the Add Reminder
+  tour is easy to find. People who already used the app do not see it. Help > "Replay tips"
+  shows both again.
+- New: Settings > Language & appearance > Tap sounds plays a click when you tap a button or
+  option (suggested by a user). Off by default; silent when the phone is on silent or vibrate.
+- After you record, a tip under the recorder says "Experimental voice enhancement" can make
+  recordings louder and clearer, names where it is in Settings, and can turn it on in place.
+  A recording that came out quiet says so more firmly. Shown only while the enhancement is off;
+  the everyday tip has "Don't show again".
+- New, for people who may not hear a reminder (Settings > When a reminder rings, each off by
+  default): "Strong vibration" vibrates hard on repeat, and "Flash the light" blinks the camera
+  flashlight, until Done, Snooze or Silence (at most 10 minutes). Each previews for 3 seconds
+  when turned on.
+- Help is simpler: 18 long sections are now 8 plain questions ("How do I make a reminder?",
+  "My reminder was late, silent or missed. What can I do?", …). Tap one to open its short
+  answer; only one is open at a time. Answers name the exact Settings section for each option,
+  and cover the new hearing options. Old technical notes were removed.
+
 ## 2.0.58 - 2026-12-10
 
 - Typed reminders warn when the phone cannot read them aloud. If there is no voice for the

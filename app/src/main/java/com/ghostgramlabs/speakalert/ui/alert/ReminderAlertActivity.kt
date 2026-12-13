@@ -96,6 +96,7 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import com.ghostgramlabs.speakalert.R
 import com.ghostgramlabs.speakalert.VoiceReminderApp
+import com.ghostgramlabs.speakalert.alarm.AlertSignals
 import com.ghostgramlabs.speakalert.alarm.ToneAlertPlayer
 import com.ghostgramlabs.speakalert.data.model.ReminderEntity
 import com.ghostgramlabs.speakalert.service.ReminderPlaybackService
@@ -250,6 +251,7 @@ class ReminderAlertActivity : ComponentActivity() {
     private fun stopPlayback() {
         ReminderPlaybackService.stop(this)
         ToneAlertPlayer.stop()
+        AlertSignals.stop()
     }
 }
 

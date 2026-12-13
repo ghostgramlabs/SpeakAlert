@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ghostgramlabs.speakalert.alarm.AlarmScheduler
+import com.ghostgramlabs.speakalert.alarm.AlertSignals
 import com.ghostgramlabs.speakalert.alarm.ToneAlertPlayer
 import com.ghostgramlabs.speakalert.data.model.MissedReminderEntity
 import com.ghostgramlabs.speakalert.data.model.ReminderEntity
@@ -18,6 +19,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.util.Calendar
@@ -42,6 +44,15 @@ class HomeViewModel(
 
     fun dismissBatteryGuidance() {
         viewModelScope.launch { settingsRepository.dismissBatteryGuidance() }
+    }
+
+    /** True until the Home tour (the add button) has been finished once. */
+    val showHomeTour: StateFlow<Boolean> = settingsRepository.homeTourShown
+        .map { !it }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), false)
+
+    fun markHomeTourShown() {
+        viewModelScope.launch { settingsRepository.setHomeTourShown(true) }
     }
 
     /** Instant the current pause ends, or 0 when reminders are running. */
@@ -150,6 +161,7 @@ class HomeViewModel(
                 val title = reminder.title ?: context.getString(com.ghostgramlabs.speakalert.R.string.alert_voice_reminder)
                 val privatePlayback = settingsRepository.privatePlaybackEnabled.first()
                 ToneAlertPlayer.stop()
+                AlertSignals.stop()
                 
                 alertNotifications.onSeen(reminder.id)
 
@@ -480,6 +492,7 @@ class HomeViewModel(
             val title = reminder.title ?: "Voice reminder"
             val privatePlayback = settingsRepository.privatePlaybackEnabled.first()
             ToneAlertPlayer.stop()
+            AlertSignals.stop()
             alertNotifications.onSeen(reminder.id)
             // Start playback for audio OR text
             if (ReminderAudioSource.isPlayable(context, reminder.audioPath)) {
