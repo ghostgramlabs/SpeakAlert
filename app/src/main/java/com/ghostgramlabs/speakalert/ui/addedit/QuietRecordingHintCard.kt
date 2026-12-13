@@ -9,6 +9,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.VolumeDown
 import androidx.compose.material3.Button
@@ -78,27 +80,34 @@ fun QuietRecordingHintCard(
                         )
                     },
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSecondaryContainer
+                    color = MaterialTheme.colorScheme.onSecondaryContainer,
+                    modifier = Modifier.weight(1f)
                 )
+                // The confirmation has nothing left to decide, so a small close mark beside the
+                // text replaces a whole row holding one button.
+                if (enabled) {
+                    IconButton(onClick = onDismiss, modifier = Modifier.size(32.dp)) {
+                        Icon(
+                            Icons.Filled.Close,
+                            contentDescription = stringResource(R.string.action_close),
+                            tint = MaterialTheme.colorScheme.onSecondaryContainer,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
             }
-            Row(
+            if (!enabled) Row(
                 modifier = Modifier.align(Alignment.End),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 TextButton(onClick = onDismiss) {
                     Text(
                         stringResource(
-                            when (hint) {
-                                QuietRecordingHint.ENABLED -> R.string.action_close
-                                QuietRecordingHint.SUGGEST -> R.string.ae_quiet_not_now
-                                QuietRecordingHint.TIP -> R.string.ae_tip_dont_show
-                            }
+                            if (hint == QuietRecordingHint.TIP) R.string.ae_tip_dont_show else R.string.ae_quiet_not_now
                         )
                     )
                 }
-                if (!enabled) {
-                    Button(onClick = onTurnOn) { Text(stringResource(R.string.ae_quiet_turn_on)) }
-                }
+                Button(onClick = onTurnOn) { Text(stringResource(R.string.ae_quiet_turn_on)) }
             }
         }
     }

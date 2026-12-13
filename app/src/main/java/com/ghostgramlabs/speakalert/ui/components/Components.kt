@@ -1453,18 +1453,26 @@ fun VoiceRecorderCard(
                          }
                      }
                  } else {
-                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                     // The whole area records, not only the circle: people read "Tap to record"
+                     // and tap the words.
+                     Column(
+                         horizontalAlignment = Alignment.CenterHorizontally,
+                         modifier = Modifier
+                             .fillMaxWidth()
+                             .clip(RoundedCornerShape(16.dp))
+                             .clickable(onClick = onRecordClick)
+                             .semantics(mergeDescendants = true) {
+                                 role = androidx.compose.ui.semantics.Role.Button
+                                 contentDescription = cdStartRecording
+                             }
+                             .padding(vertical = 4.dp)
+                     ) {
                          Box(
                              contentAlignment = Alignment.Center,
                              modifier = Modifier
                                  .size(80.dp)
-                                  .clip(CircleShape)
-                                 .clickable(onClick = onRecordClick)
+                                 .clip(CircleShape)
                                  .background(MaterialTheme.colorScheme.primaryContainer, CircleShape)
-                                 .semantics { 
-                                     role = androidx.compose.ui.semantics.Role.Button
-                                     contentDescription = cdStartRecording
-                                 }
                          ) {
                              Icon(
                                  Icons.Filled.Mic,

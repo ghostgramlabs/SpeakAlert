@@ -7,7 +7,7 @@
     <string name="quick_finish">Start using the app</string>
     <string name="quick_later">Close — find this again in Help</string>
     <string name="quick_create_title">Create your first reminder</string>
-    <string name="quick_create_body">Tap + to add a reminder. Record your voice, choose an audio file, or type a message to be read aloud. Microphone access is only needed to record.\n\nChoose a future date and time. For a repeating reminder, choose how often it repeats. Preview your recording, then tap Save.\n\nToday shows reminders due today. Upcoming shows later dates.</string>
+    <string name="quick_create_body">Tap the mic button on Home to add a reminder. Record your voice, choose an audio file, or type a message to be read aloud. Microphone access is only needed to record.\n\nChoose a future date and time. For a repeating reminder, choose how often it repeats. Preview your recording, then tap Save.\n\nToday shows reminders due today. Upcoming shows later dates.</string>
     <string name="quick_ready_title">Make sure you can hear it</string>
     <string name="quick_ready_body">Allow notifications when asked. In Settings, check alarm timing access and background battery settings so Android can deliver reminders reliably.\n\nFor voice alerts, keep automatic playback on and tone-only mode off. Typed messages also need spoken text enabled. Turn up alarm volume; private playback uses a headset or the earpiece.\n\nQuiet Time and lock-screen playback settings can change when you hear speech. You can review these in Settings.</string>
     <string name="quick_actions_title">Done, Snooze, or Silence?</string>

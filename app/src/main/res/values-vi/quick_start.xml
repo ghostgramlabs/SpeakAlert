@@ -7,7 +7,7 @@
     <string name="quick_finish">Bắt đầu sử dụng ứng dụng</string>
     <string name="quick_later">Đóng — bạn có thể xem lại trong Trợ giúp</string>
     <string name="quick_create_title">Tạo lời nhắc đầu tiên</string>
-    <string name="quick_create_body">Nhấn + để tạo lời nhắc. Bạn có thể ghi âm, chọn tệp âm thanh hoặc viết nội dung để ứng dụng đọc lên. Chỉ cần cấp quyền micrô khi ghi âm.\n\nChọn ngày giờ sắp tới. Nếu muốn lời nhắc lặp lại, hãy chọn khoảng thời gian giữa các lần. Nghe thử bản ghi rồi nhấn “Lưu”.\n\nLời nhắc trong ngày nằm ở thẻ “Hôm nay”. Những lời nhắc sau đó nằm ở “Sắp tới”.</string>
+    <string name="quick_create_body">Nhấn nút micro ở màn hình chính để tạo lời nhắc. Bạn có thể ghi âm, chọn tệp âm thanh hoặc viết nội dung để ứng dụng đọc lên. Chỉ cần cấp quyền micrô khi ghi âm.\n\nChọn ngày giờ sắp tới. Nếu muốn lời nhắc lặp lại, hãy chọn khoảng thời gian giữa các lần. Nghe thử bản ghi rồi nhấn “Lưu”.\n\nLời nhắc trong ngày nằm ở thẻ “Hôm nay”. Những lời nhắc sau đó nằm ở “Sắp tới”.</string>
     <string name="quick_ready_title">Đảm bảo bạn nghe được</string>
     <string name="quick_ready_body">Cho phép gửi thông báo khi điện thoại yêu cầu. Trong Cài đặt, kiểm tra quyền đặt báo thức chính xác và giới hạn pin khi chạy nền để Android có thể nhắc bạn đúng giờ.\n\nĐể nghe giọng đọc, bật tự động phát và tắt chế độ chỉ chuông. Với nội dung tự nhập, hãy bật cả tính năng tự động đọc. Tăng âm lượng báo thức. Chế độ phát riêng tư dùng tai nghe hoặc loa thoại của điện thoại.\n\nGiờ yên lặng và cài đặt phát khi khóa màn hình có thể khiến lời nhắc không phát tiếng vào một số thời điểm. Bạn có thể kiểm tra trong Cài đặt.</string>
     <string name="quick_actions_title">Xong, Báo lại hay Tắt tiếng?</string>

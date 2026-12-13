@@ -22,6 +22,10 @@ User-facing changes to SpeakAlert, newest first. Version numbers match the Googl
   "My reminder was late, silent or missed. What can I do?", …). Tap one to open its short
   answer; only one is open at a time. Answers name the exact Settings section for each option,
   and cover the new hearing options. Old technical notes were removed.
+- Quick start now says to tap the mic button on Home (it said "+", which is not on screen).
+- On a new reminder, tapping the words "Tap to record a voice reminder" starts recording too, not
+  only the round mic.
+- The "Voice enhancement is on" note is smaller: a close mark beside the text instead of its own row.
 
 ## 2.0.58 - 2026-12-10
 
