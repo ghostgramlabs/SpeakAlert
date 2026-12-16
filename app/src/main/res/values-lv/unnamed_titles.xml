@@ -1,0 +1,10 @@
+<resources>
+    <string name="unnamed_title_setting">Nenosaukta atgādinājuma virsraksts</string>
+    <string name="unnamed_title_description">Izvēlieties aizstājējvirsrakstu atgādinājumu sarakstā un detaļās. Jūsu nosaukumi un rakstītie teksti vienmēr paliek redzami. Datumi un laiki tiek rādīti arī bez virsraksta.</string>
+    <string name="unnamed_creation_time">Izveides laiks</string>
+    <string name="unnamed_reminder_type">Atgādinājuma veids</string>
+    <string name="unnamed_no_title">Bez virsraksta</string>
+    <string name="unnamed_voice_reminder">Balss atgādinājums</string>
+    <string name="unnamed_audio_reminder">Audio atgādinājums</string>
+    <string name="unnamed_generic_reminder">Atgādinājums</string>
+</resources>

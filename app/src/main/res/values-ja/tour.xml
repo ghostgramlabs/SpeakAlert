@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">録音後に、「%1$s」で声を大きく聞き取りやすくできるというヒントが表示されます。ワンタップでオンにできます。</string>
     <string name="wn_simplehelp_title">わかりやすいヘルプ</string>
     <string name="wn_simplehelp_desc">ヘルプが短い質問の一覧になりました。質問をタップすると、設定のどこを開けばよいかを示す短い答えが表示されます。</string>
+    <string name="wn_latvian_title">ラトビア語に対応</string>
+    <string name="wn_latvian_desc">ユーザーのご要望により、アプリがラトビア語（Latviešu）にも対応しました。設定 → %1$s で選べます。</string>
 </resources>

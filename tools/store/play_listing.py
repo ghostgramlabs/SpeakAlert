@@ -52,8 +52,8 @@ def check(listings):
         if "SpeakAlert" not in l["title"]:
             errors += 1
             print(f"ERROR {loc}: title does not contain the app name")
-        if "17" not in l["fullDescription"] and "১৭" not in l["fullDescription"]:
-            print(f"WARN  {loc}: full description does not mention the 17 languages")
+        if "18" not in l["fullDescription"] and "১৮" not in l["fullDescription"]:
+            print(f"WARN  {loc}: full description does not mention the 18 languages")
         kws = keywords.get(loc)
         report = ""
         if kws:

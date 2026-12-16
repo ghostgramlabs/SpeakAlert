@@ -42,7 +42,7 @@ Elle fonctionne hors ligne, sans compte et sans publicité : rappels parlants et
 
 💾 SAUVEGARDE ET LANGUES
 • Sauvegardez et restaurez tous vos rappels, enregistrements vocaux compris, même sur un nouveau téléphone
-• Application en 17 langues : anglais, espagnol, allemand, français, indonésien, turc, japonais, hindi, arabe, portugais (Brésil), russe, vietnamien, bengali, télougou, tamoul, grec et malayalam, avec prise en charge RTL et thèmes clair et sombre
+• Application en 18 langues : anglais, espagnol, allemand, français, indonésien, turc, japonais, hindi, arabe, portugais (Brésil), russe, vietnamien, bengali, télougou, tamoul, grec, letton et malayalam, avec prise en charge RTL et thèmes clair et sombre
 
 🔒 PRIVÉE, HORS LIGNE ET GRATUITE
 • 100 % hors ligne : ni compte, ni connexion Internet

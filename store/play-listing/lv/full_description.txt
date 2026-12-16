@@ -1,0 +1,61 @@
+SpeakAlert ir bezmaksas lietotne balss atgādinājumiem un runājošs modinātājs, kas atskaņo atgādinājumus skaļi — jūsu paša ierakstītajā balsī, ar teksta pārveidi runā (TTS) vai ar jebkuru audio failu. Atšķirībā no lietotnēm ar klusiem paziņojumiem SpeakAlert parūpējas, lai jūs atgādinājumus tiešām sadzirdētu, pat ja tālrunis ir kabatā vai istabas otrā malā.
+
+Tā darbojas pilnībā bezsaistē, bez konta un bez reklāmām — vienkārši, uzticami balss atgādinājumi un modinātājs vienā lietotnē.
+
+🎙️ ATGĀDINĀJUMI, KAS RUNĀ
+• Ierakstiet balss atgādinājumu dažās sekundēs un īstajā laikā dzirdiet to savā balsī
+• Uzrakstiet atgādinājumu, un teksta pārveide runā to nolasīs skaļi
+• Izmantojiet jebkuru mūziku vai audio failu kā atgādinājuma skaņu
+• Daudzvalodu runa: hindi atgādinājums tiek nolasīts hindi valodā, spāņu — spāniski, automātiski
+
+⏰ ELASTĪGS GRAFIKS
+• Vienreizēji vai atkārtoti atgādinājumi: katru dienu, nedēļu, mēnesi, gadu vai pielāgotā intervālā (ik 30 minūtes, ik 2 stundas, ik 3 dienas…)
+• Mēneša atgādinājumi arī pēc nedēļas dienas, piemēram, mēneša pēdējā ceturtdienā
+• Beigt atkārtošanu nekad, noteiktā datumā vai pēc noteikta reižu skaita
+• Laika izvēle ar pulksteni vai ērtiem ritināmajiem ratiem
+• Precīzi modinātāji — atskan tieši īstajā minūtē
+
+✅ ATGĀDINA, LĪDZ IR IZDARĪTS
+• Papildu pārbaude jautā “Vai izpildījāt?” un brīdina atkal, līdz atzīmējat “Gatavs”
+• Paturiet atgādinājumu ekrānā, līdz pieskaraties “Gatavs” vai “Atlikt”
+• Pilnekrāna brīdinājumi bloķēšanas ekrānā ar lielām pogām Gatavs / Apklusināt / Atlikt
+• Nokavēto atgādinājumu cilne — nekas nepazūd nemanot
+
+🔔 UZTICAMI BRĪDINĀJUMI
+• Tikai signāla režīms: skaļš modinātāja signāls maksimālai uzticamībai, arī ar jūsu skaņu
+• Spēcīga vibrācija un mirgojošs lukturītis, ja varat nesadzirdēt
+• Brīdina arī režīmā “Netraucēt” (neobligāti)
+• Atgādinājumi saglabājas pēc tālruņa restartēšanas
+• Atgādinājumu pārbaude un akumulatora optimizācijas ceļvedis Xiaomi, POCO un citiem tālruņiem
+
+🎧 KLAUSIETIES, KĀ JUMS ĒRTĀK
+• Privāta atskaņošana caur klausuli, Bluetooth austiņām vai dzirdes aparātiem
+• Automātiska atskaņošana ar neobligātu cilpu, līdz atbildat
+• Pielāgots atlikšanas ilgums un klusuma stundas mierīgām naktīm
+
+⌚ WEAR OS PULKSTEŅI
+• Saņemiet balss atgādinājumus Wear OS pulkstenī
+• Rīkojieties tieši no plaukstas locītavas
+
+🧩 LOGRĪKI UN KĀRTĪBA
+• Ātrās pievienošanas logrīks pievieno atgādinājumu tieši no sākuma ekrāna
+• Ritināms logrīks rāda nākamos un nokavētos atgādinājumus
+• Cilnes Šodien / Gaidāmie / Nokavētie / Izpildītie, dublēšana ar vienu pieskārienu
+
+💾 DUBLĒŠANA UN VALODAS
+• Dublējiet un atjaunojiet visus atgādinājumus — arī balss ierakstus — pat jaunā tālrunī
+• Lietotne 18 valodās, tagad arī latviski: angļu, spāņu, vācu, franču, indonēziešu, turku, japāņu, hindi, arābu, portugāļu (Brazīlija), krievu, vjetnamiešu, bengāļu, telugu, tamilu, grieķu, latviešu un malajalu, ar RTL atbalstu, gaišo un tumšo motīvu
+
+🔒 PRIVĀTI, BEZSAISTĒ UN BEZ MAKSAS
+• 100% bezsaistē — bez konta, bez interneta
+• Atgādinājumi un ieraksti netiek sūtīti mums
+• Bez reklāmām. Bez abonementiem. Pilnīgi bez maksas.
+
+📌 PIEMĒROTS
+• Zāļu atgādinājumiem — sev vai gados vecākiem vecākiem
+• Ikdienas darbiem, sapulcēm un vizītēm
+• Ūdens dzeršanai, vingrošanai, ēst gatavošanai un pārtraukumiem
+• Rēķiniem, iepirkumiem, bērnu paņemšanai un dzimšanas dienām
+• Senioriem un visiem, kas atgādinājumus labāk dzird nekā lasa
+
+Lielākā daļa lietotņu paļaujas uz klusiem paziņojumiem. SpeakAlert ir balss atgādinājumi un runājošs modinātājs, kas izmanto skaņu un runu, lai jūs nepalaistu garām svarīgo. Dodiet saviem atgādinājumiem balsi — lejupielādējiet SpeakAlert bez maksas jau šodien.

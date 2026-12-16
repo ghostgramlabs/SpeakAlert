@@ -42,7 +42,7 @@ Bekerja sepenuhnya offline, tanpa akun, dan tanpa iklan: pengingat bersuara dan 
 
 💾 CADANGAN & BAHASA
 • Cadangkan dan pulihkan semua pengingat, termasuk rekaman suara, bahkan ke ponsel baru
-• Aplikasi dalam 17 bahasa: Inggris, Spanyol, Jerman, Prancis, Indonesia, Turki, Jepang, Hindi, Arab, Portugis (Brasil), Rusia, Vietnam, Bengali, Telugu, Tamil, Yunani, dan Malayalam, dengan dukungan RTL serta tema terang dan gelap
+• Aplikasi dalam 18 bahasa: Inggris, Spanyol, Jerman, Prancis, Indonesia, Turki, Jepang, Hindi, Arab, Portugis (Brasil), Rusia, Vietnam, Bengali, Telugu, Tamil, Yunani, Latvia, dan Malayalam, dengan dukungan RTL serta tema terang dan gelap
 
 🔒 PRIBADI, OFFLINE & GRATIS
 • 100% offline: tanpa akun, tanpa internet

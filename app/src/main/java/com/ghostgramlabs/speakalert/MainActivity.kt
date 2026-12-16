@@ -419,37 +419,14 @@ class MainActivity : ComponentActivity() {
                                         style = MaterialTheme.typography.bodyMedium,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
                                     )
-                                    // For people coming from 2.0.58 (in production).
+                                    // For people coming from 2.0.59 (in production). The 2.0.59 wn_alerts, wn_tapsound,
+                                    // wn_voicetip and wn_simplehelp strings stay translated but unused.
                                     WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_alerts_title),
+                                        title = stringResource(R.string.wn_latvian_title),
                                         description = stringResource(
-                                            R.string.wn_alerts_desc,
-                                            stringResource(R.string.set_section_ringing),
-                                            stringResource(R.string.set_strong_vibration),
-                                            stringResource(R.string.set_flash_alert),
-                                            stringResource(R.string.notif_action_done),
-                                            stringResource(R.string.notif_action_snooze),
-                                            stringResource(R.string.notif_action_silence)
-                                        )
-                                    )
-                                    WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_tapsound_title),
-                                        description = stringResource(
-                                            R.string.wn_tapsound_desc,
-                                            stringResource(R.string.set_tap_sounds),
+                                            R.string.wn_latvian_desc,
                                             stringResource(R.string.set_appearance)
                                         )
-                                    )
-                                    WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_voicetip_title),
-                                        description = stringResource(
-                                            R.string.wn_voicetip_desc,
-                                            stringResource(R.string.set_experimental_voice_enhancement)
-                                        )
-                                    )
-                                    WhatsNewFeatureCard(
-                                        title = stringResource(R.string.wn_simplehelp_title),
-                                        description = stringResource(R.string.wn_simplehelp_desc)
                                     )
                                 }
                                 Button(

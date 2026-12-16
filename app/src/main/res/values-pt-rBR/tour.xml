@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">Depois de gravar, uma dica mostra que %1$s pode deixar sua voz mais alta e clara. Um toque ativa.</string>
     <string name="wn_simplehelp_title">Ajuda mais simples</string>
     <string name="wn_simplehelp_desc">A ajuda agora é uma lista curta de perguntas. Toque em uma para ver uma resposta curta que diz exatamente onde ir nas Configurações.</string>
+    <string name="wn_latvian_title">Agora em letão</string>
+    <string name="wn_latvian_desc">O app agora também está em letão (Latviešu), a pedido de um usuário. Escolha em Configurações → %1$s.</string>
 </resources>

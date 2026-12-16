@@ -16,5 +16,6 @@
     <locale android:name="te" />
     <locale android:name="ta" />
     <locale android:name="el" />
+    <locale android:name="lv" />
     <locale android:name="ml" />
 </locale-config>

@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">Setelah merekam, sebuah tips menunjukkan bahwa %1$s dapat membuat suara Anda lebih keras dan jelas. Satu ketukan mengaktifkannya.</string>
     <string name="wn_simplehelp_title">Bantuan lebih sederhana</string>
     <string name="wn_simplehelp_desc">Bantuan kini berupa daftar pertanyaan singkat. Ketuk salah satunya untuk jawaban singkat yang menunjukkan tempatnya di Setelan.</string>
+    <string name="wn_latvian_title">Kini dalam bahasa Latvia</string>
+    <string name="wn_latvian_desc">Aplikasi kini juga tersedia dalam bahasa Latvia (Latviešu), atas permintaan pengguna. Pilih di Setelan → %1$s.</string>
 </resources>

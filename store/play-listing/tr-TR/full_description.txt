@@ -42,7 +42,7 @@ Tamamen çevrimdışı çalışır, hesap gerektirmez ve reklam içermez: konuş
 
 💾 YEDEKLEME VE DİLLER
 • Ses kayıtları dahil tüm hatırlatıcıları yedekleyin ve geri yükleyin, yeni bir telefona bile
-• 17 dilde uygulama: İngilizce, İspanyolca, Almanca, Fransızca, Endonezce, Türkçe, Japonca, Hintçe, Arapça, Portekizce (Brezilya), Rusça, Vietnamca, Bengalce, Telugu dili, Tamilce, Yunanca ve Malayalam dili; RTL desteği, açık ve koyu tema
+• 18 dilde uygulama: İngilizce, İspanyolca, Almanca, Fransızca, Endonezce, Türkçe, Japonca, Hintçe, Arapça, Portekizce (Brezilya), Rusça, Vietnamca, Bengalce, Telugu dili, Tamilce, Yunanca, Letonca ve Malayalam dili; RTL desteği, açık ve koyu tema
 
 🔒 GİZLİ, ÇEVRİMDIŞI VE ÜCRETSİZ
 • %100 çevrimdışı: hesap yok, internet gerekmez

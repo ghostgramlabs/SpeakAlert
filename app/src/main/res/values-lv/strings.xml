@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_tagline">Balss atgādinājumi bezsaistē</string>
+    <string name="widget_quick_caption">Uzreiz atvērt “Pievienot atgādinājumu”</string>
+    <string name="widget_quick_description">Atveriet atgādinājuma veidlapu tieši no sākuma ekrāna</string>
+    <string name="widget_upcoming_description">Rāda jūsu nākamos ieplānotos atgādinājumus</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Lietotnes valoda</string>
+    <string name="settings_language_system">Kā ierīcē</string>
+    <string name="settings_language_description">“Kā ierīcē” izmanto tālruņa valodu, ja lietotne to atbalsta; citādi angļu valodu.\nBalsi, kas nolasa atgādinājumus, iestata atsevišķi sadaļā Kad atgādinājums zvana &gt; Runas valoda.</string>
+
+    <!-- Notification actions -->
+    <string name="notif_action_done">Gatavs</string>
+    <string name="notif_action_silence">Apklusināt</string>
+    <string name="notif_action_snooze">Atlikt</string>
+    <string name="notif_action_play">Atskaņot</string>
+    <string name="notif_action_speak">Nolasīt</string>
+    <string name="notif_default_title">Balss atgādinājums</string>
+    <string name="notif_default_text">Pieskarieties, lai atskaņotu atgādinājumu</string>
+    <string name="notif_action_replay">Atkārtot</string>
+    <string name="notif_action_stop">Apturēt</string>
+    <string name="notif_playback_processing">Apstrādā…</string>
+    <string name="notif_playback_speaking">Nolasa: “%1$s”</string>
+    <string name="notif_reminder_missing">Šo atgādinājumu nevarēja atrast.</string>
+    <string name="notif_missed_title">Nokavēts: %1$s</string>
+    <string name="notif_missed_scheduled_tap">Ieplānots: %1$s — pieskarieties, lai atvērtu</string>
+    <string name="notif_missed_scheduled_audio_unavailable">Ieplānots: %1$s. Izvēlētais audio fails nav pieejams.</string>
+    <string name="notif_missed_scheduled">Ieplānots: %1$s</string>
+    <string name="fallback_reminder_title">Atgādinājums</string>
+    <string name="toast_audio_unavailable">Izvēlētais audio fails nav pieejams.</string>
+    <string name="tts_voice_hint">Nav instalēta balss valodai: %1$s. Pievienojiet to tālruņa teksta pārveides runā iestatījumos, lai dzirdētu nolasītus atgādinājumus.</string>
+    <string name="tts_voice_hint_this_language">šī valoda</string>
+
+    <!-- Alert payload (notification / spoken follow-up text) -->
+    <string name="alert_followup_fallback_title">Papildu pārbaude</string>
+    <string name="alert_followup_question">Vai izpildījāt: %1$s?</string>
+    <string name="alert_followup_this_reminder">šo atgādinājumu</string>
+    <string name="alert_audio_unavailable_full">Izvēlētais audio fails nav pieejams. Pieskarieties, lai izvēlētos citu failu.</string>
+    <string name="alert_tap_to_view">Pieskarieties, lai skatītu</string>
+
+    <!-- Section titles -->
+    <string name="set_section_timing">Atlikšana un papildu pārbaude</string>
+    <string name="set_section_backup">Dublēšana un atjaunošana</string>
+    <string name="set_section_about">Palīdzība un par lietotni</string>
+
+    <!-- Backup & restore -->
+    <string name="set_backup_export">Dublēt atgādinājumus</string>
+    <string name="set_backup_export_desc">Saglabājiet gaidāmos atgādinājumus, arī ierakstus, failā</string>
+    <string name="set_backup_import">Importēt atgādinājumus</string>
+    <string name="set_backup_import_desc">Atjaunot atgādinājumus no dublējuma faila</string>
+    <string name="backup_export_none">Nav gaidāmu atgādinājumu, ko dublēt.</string>
+    <string name="backup_export_success">Dublēti atgādinājumi: %1$d.</string>
+    <string name="backup_export_failed">Dublēšana neizdevās.</string>
+    <string name="backup_import_success">Importēti atgādinājumi: %1$d.</string>
+    <string name="backup_import_skipped">Importēti atgādinājumi: %1$d (izlaisti: %2$d dublikāti, %3$d novecojuši).</string>
+    <string name="backup_import_failed">Importēšana neizdevās. Izvēlieties SpeakAlert dublējuma failu.</string>
+
+    <!-- Notification channels (visible in system Settings) -->
+    <string name="channel_reminders_name">%1$s atgādinājumi</string>
+    <string name="channel_reminders_desc">Paziņojumi par %1$s atgādinājumiem</string>
+    <string name="channel_tone_only_name">%1$s — tikai signāls</string>
+    <string name="channel_tone_only_desc">Paziņojumi tikai ar vibrāciju; signāla skaņu atskaņo %1$s</string>
+    <string name="channel_dnd_bypass_name">%1$s atgādinājumi (apiet “Netraucēt”)</string>
+    <string name="channel_dnd_bypass_desc">Atgādinājumi, kas var skanēt režīmā “Netraucēt”, ja Android piekļuve ir atļauta</string>
+    <string name="channel_tone_only_bypass_name">%1$s — tikai signāls (apiet “Netraucēt”)</string>
+    <string name="channel_tone_only_bypass_desc">Tikai signāla atgādinājumi, kas var skanēt režīmā “Netraucēt”, ja Android piekļuve ir atļauta</string>
+    <string name="pua_sub_reschedule">Ieplānot šo atgādinājumu no jauna</string>
+    <string name="pua_sub_play_now">Noklausīties tagad, nemainot laiku</string>
+    <string name="pua_sub_keep_done">Atstāt kā izpildītu</string>
+    <string name="channel_playback_name">Atgādinājumu atskaņošana</string>
+    <string name="channel_playback_desc">Rāda vadīklas, kamēr atskaņo atgādinājumus</string>
+    <string name="channel_silent_name">%1$s pilnekrāna brīdinājumi</string>
+    <string name="channel_silent_desc">%1$s pilnekrāna atgādinājumi, kamēr atgādinājums jau tiek nolasīts</string>
+    <string name="channel_silent_bypass_name">%1$s pilnekrāna brīdinājumi (apiet “Netraucēt”)</string>
+    <string name="channel_silent_bypass_desc">Pilnekrāna atgādinājumi, kas var parādīties režīmā “Netraucēt”, ja Android piekļuve ir atļauta</string>
+
+    <!-- Alarm alert screen -->
+    <string name="alert_mark_done">Atzīmēt kā izpildītu</string>
+    <string name="alert_silence">Apklusināt</string>
+    <string name="alert_silence_now">Apklusināt tagad</string>
+    <string name="alert_snoozed_at">Atlikts • %1$s</string>
+    <string name="alert_play_again">Atskaņot vēlreiz</string>
+    <string name="alert_snooze_minutes">Atlikt %1$d min</string>
+    <string name="alert_followup_reminder">Papildu atgādinājums</string>
+    <string name="alert_reminder_on_screen">Atgādinājums ekrānā</string>
+    <string name="alert_followup_on_this">Pārbaudiet šo atgādinājumu</string>
+    <string name="alert_did_you_complete">Vai izpildījāt šo atgādinājumu?</string>
+    <string name="alert_reminder_active">Atgādinājums ir aktīvs</string>
+    <string name="alert_voice_reminder">Balss atgādinājums</string>
+    <string name="alert_text_reminder">Teksta atgādinājums</string>
+    <string name="alert_followup_check">Papildu pārbaude</string>
+    <string name="alert_generic">Brīdinājums</string>
+    <string name="alert_playing_now">Pašlaik skan</string>
+    <string name="alert_needs_response">Nepieciešama atbilde</string>
+    <string name="alert_awaiting_action">Gaida darbību</string>
+    <string name="alert_scheduled_for">Ieplānots</string>
+    <string name="alert_status">Brīdinājuma statuss</string>
+    <string name="alert_audio_playing">Skan audio. Lai to apturētu, izmantojiet “Apklusināt”.</string>
+    <string name="alert_waiting_done_snooze">Gaida “Gatavs” vai “Atlikt”.</string>
+    <string name="alert_followup_label">Papildu pārbaude</string>
+    <string name="alert_hint_with_play">Paturiet atgādinājumu redzamu, apturiet skaņu vai atskaņojiet to vēlreiz, pirms rīkojaties.</string>
+    <string name="alert_hint_no_play">Paturiet atgādinājumu redzamu vai izvēlieties “Gatavs” vai “Atlikt”, kad esat gatavs.</string>
+    <string name="alert_dock_hint">“Apklusināt” aptur skaņu. “Gatavs” vai “Atlikt” noņem brīdinājumu no bloķēšanas ekrāna.</string>
+    <plurals name="alert_followup_repeats">
+        <item quantity="zero">Atkārtojas ik pēc %1$d minūtēm, līdz izpildīts.</item>
+        <item quantity="one">Atkārtojas ik pēc %1$d minūtes, līdz izpildīts.</item>
+        <item quantity="other">Atkārtojas ik pēc %1$d minūtēm, līdz izpildīts.</item>
+    </plurals>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Labrīt</string>
+    <string name="home_greeting_afternoon">Labdien</string>
+    <string name="home_greeting_evening">Labvakar</string>
+    <string name="home_all_caught_up">Viss ir paveikts!</string>
+    <plurals name="home_active_reminders">
+        <item quantity="zero">Jums ir %1$d aktīvi atgādinājumi</item>
+        <item quantity="one">Jums ir %1$d aktīvs atgādinājums</item>
+        <item quantity="other">Jums ir %1$d aktīvi atgādinājumi</item>
+    </plurals>
+    <string name="home_filter_upcoming">Gaidāmie</string>
+    <string name="home_filter_today">Šodien</string>
+    <string name="home_filter_missed">Nokavētie</string>
+    <string name="home_filter_done">Izpildītie</string>
+    <string name="home_cd_settings">Iestatījumi</string>
+    <string name="home_cd_help">Palīdzība un norādījumi</string>
+    <string name="home_cd_add">Pievienot atgādinājumu</string>
+    <string name="home_cd_missed">Nokavētie atgādinājumi</string>
+    <string name="home_dismiss_all">Noraidīt visus</string>
+    <string name="home_empty_all_caught_up">Viss ir paveikts!</string>
+    <string name="home_empty_no_missed">Nav nokavētu atgādinājumu</string>
+    <string name="home_empty_nothing_done">Vēl nekas nav izpildīts</string>
+    <string name="home_empty_no_upcoming">Nav gaidāmu atgādinājumu</string>
+    <string name="home_empty_no_reminders">Vēl nav atgādinājumu</string>
+    <string name="home_empty_done_sub">Šeit parādīsies izpildītie atgādinājumi.</string>
+    <string name="home_empty_upcoming_sub">Šeit parādīsies vēlākam laikam ieplānotie atgādinājumi.</string>
+    <string name="home_empty_default_sub">Izveidojiet atgādinājumu ar balsi vai tekstu.</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Atcelt</string>
+    <string name="action_close">Aizvērt</string>
+    <string name="action_play_now">Atskaņot tagad</string>
+    <string name="action_stop">Apturēt</string>
+    <string name="action_dismiss">Noraidīt</string>
+    <string name="action_apply">Lietot</string>
+    <string name="action_undo">Atsaukt</string>
+    <string name="action_open">Atvērt</string>
+    <string name="common_reminder">Atgādinājums</string>
+    <string name="time_picker_title">Izvēlieties laiku</string>
+    <string name="err_date_future">Datumam jābūt šodien vai vēlāk</string>
+    <string name="err_time_future">Lūdzu, izvēlieties laiku nākotnē</string>
+
+    <!-- Home dialogs -->
+    <string name="home_stop_recurring_title">Pārtraukt atkārtošanos?</string>
+    <string name="home_stop_recurring_msg">Tiks dzēsts šis atgādinājums un visas nākamās reizes. To nevar atsaukt.</string>
+    <string name="home_stop_recurring_action">Pārtraukt atkārtošanos</string>
+    <string name="home_stop_recurring_sub">Dzēst šo atgādinājumu un visas nākamās reizes</string>
+    <string name="home_keep_reminder">Paturēt atgādinājumu</string>
+    <string name="home_mark_occurrence_title">Atzīmēt šo reizi kā izpildītu?</string>
+    <string name="home_mark_occurrence_msg">Tiek notīrīta tikai šodienas reize. Atgādinājums atkārtosies nākamajā ieplānotajā laikā.</string>
+    <string name="home_mark_occurrence_action">Atzīmēt šo reizi kā izpildītu</string>
+    <string name="home_mark_occurrence_sub">Nākamās reizes paliek ieplānotas</string>
+    <string name="home_mark_done_title">Atzīmēt kā izpildītu?</string>
+    <string name="home_mark_done_msg">Atgādinājums tiks pārvietots uz cilni “Izpildītie”.</string>
+    <string name="home_move_to_done">Pārvietot uz “Izpildītie”</string>
+    <string name="home_move_to_done_sub">Saglabāt šo atgādinājumu izpildīto vēsturē</string>
+    <string name="home_created_at">Izveidots %1$s</string>
+    <string name="home_snackbar_deleted">Atgādinājums dzēsts</string>
+    <string name="home_snackbar_duplicated">Atgādinājums dublēts</string>
+    <string name="home_badge_missed">Nokavēts</string>
+
+    <!-- Add / Edit reminder -->
+    <string name="ae_saved">Atgādinājums saglabāts!</string>
+    <string name="ae_cannot_past">Nevar iestatīt atgādinājumu pagātnē</string>
+    <string name="ae_record_too_short">Pārāk īss — turiet, kamēr runājat</string>
+    <string name="ae_record_failed">Nevarēja sākt ierakstu. Iespējams, mikrofonu izmanto cita lietotne.</string>
+    <string name="ae_record_silent">Neko nevarēja sadzirdēt. Pārbaudiet SpeakAlert piekļuvi mikrofonam.</string>
+    <string name="ae_unsaved_title">Saglabāt atgādinājumu?</string>
+    <string name="ae_unsaved_msg">Jums ir nesaglabātas izmaiņas.</string>
+    <string name="action_save">Saglabāt</string>
+    <string name="ae_keep_editing">Turpināt rediģēt</string>
+    <string name="action_discard">Atmest</string>
+    <string name="action_remove">Noņemt</string>
+    <string name="action_change">Mainīt</string>
+    <string name="ae_title_edit">Rediģēt atgādinājumu</string>
+    <string name="ae_title_new">Jauns atgādinājums</string>
+    <string name="action_back">Atpakaļ</string>
+    <string name="ae_header_edit">Rediģēt atgādinājumu</string>
+    <string name="ae_header_create">Izveidot atgādinājumu</string>
+    <string name="ae_section_content">Atgādinājuma saturs</string>
+    <string name="ae_content_desc">Ierakstiet balss ziņu, pievienojiet audio failu vai uzrakstiet atgādinājuma tekstu.</string>
+    <string name="ae_tap_to_record">Pieskarieties, lai ierakstītu balss atgādinājumu</string>
+    <string name="ae_or_choose_audio">Vai izvēlieties audio failu</string>
+    <string name="ae_selected_audio">Izvēlētais audio fails</string>
+    <string name="ae_cd_stop_preview">Apturēt audio priekšskatījumu</string>
+    <string name="ae_cd_play_preview">Atskaņot audio priekšskatījumu</string>
+    <string name="ae_cd_audio_progress">Audio priekšskatījuma progress</string>
+    <string name="ae_choose_audio_file">Izvēlēties audio failu</string>
+    <string name="ae_or_type">Vai uzrakstiet atgādinājuma tekstu</string>
+    <string name="ae_msg_label">Atgādinājuma teksts</string>
+    <string name="ae_msg_placeholder">piem., Iedzert zāles pēc brokastīm</string>
+    <string name="ae_label_placeholder">piem., Rīta zāles</string>
+    <string name="ae_msg_help">Rāda lietotnē un paziņojumos. Nolasa tikai tad, ja nav izvēlēta balss vai audio.</string>
+    <string name="ae_char_count">%1$d/%2$d</string>
+    <string name="ae_need_content">Pievienojiet balss ziņu, audio failu vai atgādinājuma tekstu.</string>
+    <string name="ae_section_label">Īss nosaukums (neobligāts)</string>
+    <string name="ae_label_desc">Neobligāts īss nosaukums, lai atgādinājumus atrastu ātrāk.</string>
+    <string name="ae_label_hint">Rāda kā īsu nosaukumu sarakstos un detaļās</string>
+    <string name="ae_section_schedule">Grafiks</string>
+    <string name="ae_when_fire">Kad šim atgādinājumam jāatskan?</string>
+    <string name="ae_datetime_at">%1$s plkst. %2$s</string>
+    <string name="ae_date">Datums</string>
+    <string name="ae_time">Laiks</string>
+    <string name="ae_time_future">Laikam jābūt nākotnē</string>
+    <string name="ae_repeat_never">Nekad</string>
+    <string name="ae_repeat">Atkārtot</string>
+    <string name="state_on">Ieslēgts</string>
+    <string name="state_off">Izslēgts</string>
+    <string name="state_active">Aktīvs</string>
+    <string name="ae_loop">Atskaņot cilpā</string>
+    <string name="ae_loop_desc">Turpina skanēt, līdz noraidāt atgādinājumu.</string>
+    <string name="ae_followup">Papildu pārbaude</string>
+    <string name="ae_followup_desc">Jautāt vēlreiz pēc laika, ja atgādinājums nav atzīmēts kā izpildīts.</string>
+    <string name="ae_cd_saving">Saglabā atgādinājumu</string>
+    <string name="ae_save_reminder">Saglabāt atgādinājumu</string>
+    <plurals name="ae_followup_active">
+        <item quantity="zero">Aktīvs: jautā ik pēc %1$d minūtēm, līdz atzīmēts kā izpildīts.</item>
+        <item quantity="one">Aktīvs: jautā ik pēc %1$d minūtes, līdz atzīmēts kā izpildīts.</item>
+        <item quantity="other">Aktīvs: jautā ik pēc %1$d minūtēm, līdz atzīmēts kā izpildīts.</item>
+    </plurals>
+
+    <!-- Recurrence type names (shared) -->
+    <string name="rec_every">Ik %1$d %2$s</string>
+    <string name="rec_ends_never">Beidzas: nekad</string>
+    <string name="rec_if_off_fire">Ja ierīce izslēgta: brīdināt, kad ieslēgta</string>
+    <string name="rec_if_off_skip">Ja ierīce izslēgta: tikai precīzajā laikā</string>
+    <string name="date_today">Šodien</string>
+    <string name="date_tomorrow">Rīt</string>
+    <string name="date_yesterday">Vakar</string>
+    <plurals name="rec_ends_times">
+        <item quantity="zero">Beidzas pēc %1$d reizēm</item>
+        <item quantity="one">Beidzas pēc %1$d reizes</item>
+        <item quantity="other">Beidzas pēc %1$d reizēm</item>
+    </plurals>
+    <string name="rec_onetime">Vienreizējs</string>
+    <string name="rec_daily">Katru dienu</string>
+    <string name="rec_weekly">Katru nedēļu</string>
+    <string name="rec_monthly">Katru mēnesi</string>
+    <string name="rec_yearly">Katru gadu</string>
+    <string name="rec_custom">Pielāgots</string>
+    <string name="day_mon">Pr</string>
+    <string name="day_tue">Ot</string>
+    <string name="day_wed">Tr</string>
+    <string name="day_thu">Ce</string>
+    <string name="day_fri">Pk</string>
+    <string name="day_sat">Se</string>
+    <string name="day_sun">Sv</string>
+
+    <!-- Reminder details -->
+    <string name="det_title">Atgādinājuma detaļas</string>
+    <string name="action_edit">Rediģēt</string>
+    <string name="action_delete">Dzēst</string>
+    <string name="action_confirm">Apstiprināt</string>
+    <string name="det_audio_file">Audio fails</string>
+    <string name="det_voice_note">Balss ziņa</string>
+    <string name="det_loop_enabled">Cilpa ieslēgta</string>
+    <string name="det_followup_pill">Pārbaude pēc %1$d min</string>
+    <string name="det_cd_stop_audio">Apturēt audio</string>
+    <string name="det_cd_play_audio">Atskaņot audio</string>
+    <string name="det_ready_preview">Gatavs priekšskatīšanai</string>
+    <string name="det_ready_play">Gatavs atskaņošanai</string>
+    <string name="det_voice_recording">Balss ieraksts</string>
+    <string name="det_tap_preview">Pieskarieties atskaņošanas pogai, lai noklausītos ierakstu.</string>
+    <string name="det_cd_audio_progress">Atgādinājuma audio progress</string>
+    <string name="det_double_tap_edit">Pieskarieties divreiz, lai rediģētu</string>
+    <string name="det_ends_by">Beidzas līdz %1$s</string>
+    <string name="det_end_rule">Beigu nosacījums</string>
+    <string name="det_missed_handling">Nokavētu atgādinājumu apstrāde</string>
+    <string name="det_missed_fire">Brīdināt, kad ierīce atkal ieslēgta</string>
+    <string name="det_missed_skip">Atgādināt tikai nākamajā precīzajā laikā</string>
+    <string name="det_mark_undone">Atzīmēt kā neizpildītu</string>
+    <string name="det_mark_done">Atzīmēt kā izpildītu</string>
+    <string name="det_scheduled_for">Ieplānots: %1$s</string>
+    <string name="det_delete_title">Dzēst atgādinājumu?</string>
+    <string name="det_delete_recurring">Tiks pārtrauktas visas nākamās reizes. To nevar atsaukt.</string>
+    <string name="det_delete_onetime">To nevar atsaukt.</string>
+    <string name="det_reschedule_title">Ieplānot no jauna?</string>
+    <string name="det_reschedule_to">Pārcelt uz %1$s?</string>
+    <plurals name="det_ends_after">
+        <item quantity="zero">Beidzas pēc %1$d reizēm</item>
+        <item quantity="one">Beidzas pēc %1$d reizes</item>
+        <item quantity="other">Beidzas pēc %1$d reizēm</item>
+    </plurals>
+
+    <!-- Recurrence selection sheet -->
+    <string name="rs_subtitle">Izvēlieties, kā šim atgādinājumam atkārtoties.</string>
+    <string name="rs_none">Neatkārtojas</string>
+    <string name="rs_monthly_settings">Mēneša iestatījumi</string>
+    <string name="rs_monthly_subtitle">Izvēlieties dienas vai beigu nosacījumu.</string>
+    <string name="rs_repeat_on">Atkārtot</string>
+    <string name="rs_days_of_month">Mēneša dienas</string>
+    <string name="rs_last_day">Pēdējā diena</string>
+    <string name="rs_select_days_toggle">Izvēlieties dienas (pieskarieties, lai pārslēgtu)</string>
+    <string name="rs_selected">Izvēlēts: %1$s</string>
+    <string name="rs_weekly_settings">Nedēļas iestatījumi</string>
+    <string name="rs_weekly_subtitle">Izvēlieties nedēļas dienas atkārtošanai.</string>
+    <string name="rs_select_days">Izvēlieties dienas</string>
+    <string name="rs_custom_interval">Pielāgots intervāls</string>
+    <string name="rs_custom_subtitle">Iestatiet laiku starp atkārtojumiem.</string>
+    <string name="rs_repeat_every">Atkārtot ik</string>
+    <string name="rs_number">Skaits</string>
+    <string name="rs_unit">Vienība</string>
+    <string name="rs_repeats_every">Atkārtojas ik %1$d %2$s.</string>
+    <string name="rs_interval_min">Intervālam jābūt vismaz 1</string>
+    <string name="rs_ends">Beidzas</string>
+    <string name="rs_forever">Nekad</string>
+    <string name="rs_until_date">Līdz datumam/laikam</string>
+    <string name="rs_after_count">Pēc reižu skaita</string>
+    <string name="rs_must_be_after">Jābūt %1$s vai vēlāk</string>
+    <string name="rs_date_label">Datums: %1$s</string>
+    <string name="rs_time_label">Laiks: %1$s</string>
+    <string name="rs_num_occurrences">Reižu skaits</string>
+    <string name="rs_allowed_range">Atļauts: 1–999</string>
+    <string name="rs_end_before_error">Beigu laiks nevar būt pirms atgādinājuma laika</string>
+    <string name="rs_select_end_time">Izvēlieties beigu laiku</string>
+    <plurals name="unit_minutes" tools:ignore="ImpliedQuantity"><item quantity="zero">minūtes</item><item quantity="one">minūti</item><item quantity="other">minūtes</item></plurals>
+    <plurals name="unit_hours" tools:ignore="ImpliedQuantity"><item quantity="zero">stundas</item><item quantity="one">stundu</item><item quantity="other">stundas</item></plurals>
+    <plurals name="unit_days" tools:ignore="ImpliedQuantity"><item quantity="zero">dienas</item><item quantity="one">dienu</item><item quantity="other">dienas</item></plurals>
+    <plurals name="unit_weeks" tools:ignore="ImpliedQuantity"><item quantity="zero">nedēļas</item><item quantity="one">nedēļu</item><item quantity="other">nedēļas</item></plurals>
+    <plurals name="unit_months" tools:ignore="ImpliedQuantity"><item quantity="zero">mēnešus</item><item quantity="one">mēnesi</item><item quantity="other">mēnešus</item></plurals>
+    <plurals name="unit_years" tools:ignore="ImpliedQuantity"><item quantity="zero">gadus</item><item quantity="one">gadu</item><item quantity="other">gadus</item></plurals>
+
+    <!-- Settings -->
+    <string name="set_appearance">Valoda un izskats</string>
+    <string name="set_reminder_form">Atgādinājuma veidlapa</string>
+    <string name="set_reminder_form_desc">Katru sadaļu izvēlieties atsevišķi. Ja paslēpjat visas ievades sadaļas, pirms atgādinājuma izveides ieslēdziet vismaz vienu.</string>
+    <string name="ae_no_content_sections">Nav ieslēgta neviena ievades sadaļa. Ieslēdziet “Balss ieraksts”, “Izvēlēties audio failu” vai “Rakstīts atgādinājums” sadaļā Iestatījumi &gt; Atgādinājuma veidlapa.</string>
+    <string name="set_show_voice_recording">Balss ieraksts</string>
+    <string name="set_show_voice_recording_desc">Rādīt mikrofona ieraksta sadaļu.</string>
+    <string name="set_experimental_voice_enhancement">Eksperimentāla balss uzlabošana</string>
+    <string name="set_experimental_voice_enhancement_desc">Izslēgts: izmanto sākotnējo neapstrādāto ierakstu. Ieslēgts: jaunas ierakstīšanas aizsardzības, klusuma brīdinājums un balss attīrīšana.</string>
+    <string name="set_experimental_voice_enhancement_note">Eksperimentāli: rezultāts un apstrādes laiks atkarīgs no ierīces. Izslēdziet, ja ieraksti skan izkropļoti vai saglabāšana ilgst ilgāk.</string>
+    <string name="set_show_audio_file">Izvēlēties audio failu</string>
+    <string name="set_show_audio_file_desc">Rādīt iespēju izvēlēties esošu audio failu.</string>
+    <string name="set_show_typed_reminder">Rakstīts atgādinājums</string>
+    <string name="set_show_typed_reminder_desc">Rādīt atgādinājuma teksta lauku.</string>
+    <string name="set_show_short_label">Īss nosaukums</string>
+    <string name="set_show_short_label_desc">Rādīt neobligāto īsā nosaukuma lauku.</string>
+    <string name="set_app_theme">Lietotnes motīvs</string>
+    <string name="theme_system">Sistēmas</string>
+    <string name="theme_light">Gaišs</string>
+    <string name="theme_dark">Tumšs</string>
+    <string name="set_toast_theme_light">Iestatīts gaišais režīms</string>
+    <string name="set_toast_theme_dark">Iestatīts tumšais režīms</string>
+    <string name="set_toast_theme_system">Seko sistēmas motīvam</string>
+    <string name="set_playback">Atskaņošana</string>
+    <string name="set_autoplay">Atskaņot automātiski</string>
+    <string name="set_autoplay_desc">Kad atgādinājums atskan, atskaņo ierakstus, audio failus un ieslēgto nolasīto tekstu. Ja izslēgts, pieskarieties “Atskaņot”, lai klausītos.</string>
+    <string name="set_disabled_tone">Nav pieejams, kamēr ieslēgts tikai signāla režīms</string>
+    <string name="set_toast_autoplay_on">Automātiskā atskaņošana ieslēgta</string>
+    <string name="set_toast_autoplay_off">Automātiskā atskaņošana izslēgta</string>
+    <string name="set_unlock_only">Tikai, kad tālrunis atbloķēts</string>
+    <string name="set_unlock_only_desc">Neatskaņot bloķēšanas ekrānā</string>
+    <string name="set_toast_lock_off">Atskaņošana bloķēšanas ekrānā izslēgta</string>
+    <string name="set_toast_lock_on">Atskaņošana bloķēšanas ekrānā ieslēgta</string>
+    <string name="set_speak_text">Automātiski nolasīt rakstītos atgādinājumus</string>
+    <string name="set_speak_text_desc">Tikai teksta atgādinājumiem bez balss ziņas vai audio faila</string>
+    <string name="set_toast_speak_on">Automātiska nolasīšana ieslēgta</string>
+    <string name="set_toast_speak_off">Automātiska nolasīšana izslēgta</string>
+    <string name="set_spoken_language">Runas valoda</string>
+    <string name="set_spoken_language_desc">Balss, ar kuru nolasa atgādinājumus. “Noteikt automātiski” izmanto paša atgādinājuma valodu. Izvēlētās valodas balsij jābūt instalētai tālruņa teksta pārveides runā iestatījumos.</string>
+    <string name="tts_auto">Noteikt automātiski</string>
+    <string name="tts_device">Ierīces</string>
+    <string name="tts_english">Angļu</string>
+    <string name="set_toast_tts_device">Runas valoda: ierīces valoda</string>
+    <string name="set_toast_tts_english">Runas valoda: angļu</string>
+    <string name="set_toast_tts_auto">Runas valoda: noteikt automātiski</string>
+    <string name="set_private">Privāta atskaņošana</string>
+    <string name="set_private_desc">Vispirms izmantot pievienotos dzirdes aparātus, Bluetooth vai vadu austiņas. Ja nekas nav pievienots, izmantot tālruņa klausuli, nevis skaļruni.</string>
+    <string name="set_toast_private_on">Privātā atskaņošana ieslēgta</string>
+    <string name="set_toast_private_off">Privātā atskaņošana izslēgta</string>
+    <string name="set_private_bt">Privātā atskaņošana ieslēgta. Bluetooth maršrutēšanai nepieciešama atļauja tuvumā esošām ierīcēm.</string>
+    <string name="set_tone_only">Tikai signāla režīms</string>
+    <string name="set_tone_only_desc">Ierakstu vai runas vietā atskaņo signālu. Apstājas pēc: %1$s. Atlikšana: %2$d min.</string>
+    <string name="set_tone_only_desc_no_snooze">Ierakstu vai runas vietā atskaņo signālu. Apstājas pēc: %1$s.</string>
+    <string name="set_snooze_enabled">Atļaut atlikšanu</string>
+    <string name="set_snooze_enabled_desc">Rādīt “Atlikt” atgādinājumu brīdinājumos un paziņojumos. Izslēdziet, lai vienīgais veids tikt garām atgādinājumam būtu “Gatavs”.</string>
+    <string name="set_toast_tone_on">Tikai signāla režīms ieslēgts</string>
+    <string name="set_toast_tone_off">Tikai signāla režīms izslēgts</string>
+    <string name="set_infinite">Bez ierobežojuma</string>
+    <string name="set_minutes_short">%1$d min</string>
+    <string name="set_select_tone">Izvēlēties signālu</string>
+    <string name="file_picker_unavailable">Šajā ierīcē nav lietotnes, kas var atvērt failus. Instalējiet failu pārvaldnieku un mēģiniet vēlreiz.</string>
+    <string name="tone_picker_unavailable">Šajā ierīcē nav lietotnes, ar kuru izvēlēties signālu.</string>
+    <string name="set_toast_default_tone">Izmanto noklusējuma modinātāja signālu</string>
+    <string name="set_toast_tone_updated">Signāls atjaunināts</string>
+    <string name="set_fullscreen">Pilnekrāna brīdinājums bloķēšanas ekrānā</string>
+    <string name="set_fullscreen_desc_granted">Kad atgādinājums atskan, rādīt darbības virs bloķēšanas ekrāna</string>
+    <string name="set_fullscreen_desc_denied">Lai parādītos virs bloķēšanas ekrāna, vajadzīga Android pilnekrāna brīdinājumu piekļuve</string>
+    <string name="set_allow_fullscreen">Atļaut pilnekrāna brīdinājumus sistēmas iestatījumos</string>
+    <string name="set_toast_fs_on">Pilnekrāna brīdinājums ieslēgts</string>
+    <string name="set_toast_fs_off">Pilnekrāna brīdinājums izslēgts</string>
+    <string name="set_fs_off_title">Pilnekrāna piekļuve joprojām izslēgta</string>
+    <string name="set_fs_off_msg">Android 14+ pilnekrāna atgādinājumiem pieprasa atsevišķu sistēmas atļauju.</string>
+    <string name="set_open_perm">Atvērt atļauju iestatījumus</string>
+    <string name="set_fs_note">Joprojām varat paziņojumā pieskarties “Atskaņot” vai “Nolasīt”.</string>
+    <string name="set_tone_volume_note">Tikai signāla režīmā skaļumu nosaka ierīces modinātāja/paziņojumu skaļums.</string>
+    <string name="set_loop_duration">Apturēt nepārtrauktu atskaņošanu pēc</string>
+    <string name="set_loop_duration_desc">Pēc šī laika aptur signālu vai cilpā skanošo audio. Papildu pārbaudes ir atsevišķi brīdinājumi vēlāk.</string>
+    <string name="set_toast_loop">Cilpas ilgums: %1$d min</string>
+    <string name="set_toast_loop_infinite">Cilpas ilgums: bez ierobežojuma</string>
+    <string name="set_custom">Pielāgots</string>
+    <string name="set_custom_snooze">Pielāgota atlikšana</string>
+    <string name="set_snooze_desc">Iestatiet, cik ilgi atlikt atgādinājumu</string>
+    <string name="set_toast_snooze">Atlikšana: %1$d min</string>
+    <string name="set_toast_followup_off">Noklusējuma papildu pārbaude izslēgta</string>
+    <string name="set_toast_followup">Noklusējuma papildu pārbaude: %1$d min</string>
+    <string name="set_quiet">Klusuma stundas</string>
+    <string name="set_quiet_desc">Apklusināt atgādinājumus noteiktās stundās</string>
+    <string name="set_toast_quiet_on">Klusuma stundas ieslēgtas</string>
+    <string name="set_toast_quiet_off">Klusuma stundas izslēgtas</string>
+    <string name="set_start">Sākums</string>
+    <string name="set_end">Beigas</string>
+    <string name="set_toast_quiet_start">Klusums sākas %1$s</string>
+    <string name="set_toast_quiet_end">Klusums beidzas %1$s</string>
+    <string name="set_toast_test">Testa atgādinājums pēc 10 sekundēm</string>
+    <string name="set_test_reminder">Testa atgādinājums</string>
+    <string name="set_cd_granted">Atļauja piešķirta</string>
+    <string name="set_cd_action_required">Nepieciešama darbība</string>
+    <string name="set_notifications">Paziņojumi</string>
+    <string name="set_exact_alarms">Precīzi modinātāji</string>
+    <string name="set_microphone">Mikrofons</string>
+    <string name="set_dnd">Brīdināt arī režīmā “Netraucēt”</string>
+    <string name="set_dnd_desc_off">Seko tālruņa skaņas režīmam. “Netraucēt” vai rutīnas var apklusināt atgādinājumus.</string>
+    <string name="set_dnd_desc_active">Aktīvs: atgādinājumi izmanto modinātāja prioritātes skaņu un apiet “Netraucēt”.</string>
+    <string name="set_dnd_unavailable">Android “Netraucēt” piekļuves iestatījumi šajā ierīcē nav pieejami.</string>
+    <string name="set_grant_dnd">Piešķirt Android “Netraucēt” piekļuvi</string>
+    <string name="set_dnd_note">Tas nemaina tālruņa režīmu “Netraucēt”. Tas tikai ļauj %1$s pieprasīt atļauju atskaņot svarīgus atgādinājumus šajā režīmā.</string>
+    <string name="set_battery_guide">Atgādinājumi joprojām kavējas? Soļi jūsu tālrunim</string>
+    <string name="set_battery_desc">Akumulatora optimizācija dažos tālruņos var aizkavēt vai apturēt atgādinājumus.</string>
+    <string name="set_wear">Wear OS</string>
+    <string name="set_wear_checking">Pārbauda Wear OS savienojumu…</string>
+    <string name="set_wear_connected">Wear OS pulkstenis savienots</string>
+    <string name="set_wear_supported">%1$s atgādinājumi pulkstenī tiek atbalstīti tikai Wear OS pulksteņos.</string>
+    <string name="set_wear_notif_off">Lietotnes paziņojumi tālrunī ir izslēgti. Ieslēdziet tos, lai atgādinājumi sinhronizētos ar pulksteni.</string>
+    <string name="set_open_notif">Atvērt paziņojumu iestatījumus</string>
+    <string name="set_open_channel">Atvērt atgādinājumu kanālu</string>
+    <string name="set_wear_enabled">Tālruņa paziņojumi ir ieslēgti. Ja atgādinājumi pulkstenī joprojām neparādās, ieslēdziet paziņojumu sinhronizāciju Wear OS pavadlietotnē.</string>
+    <string name="set_refresh">Atsvaidzināt statusu</string>
+    <string name="set_app_guide">Lietotnes ceļvedis</string>
+    <string name="set_toast_no_email">Nav e-pasta lietotnes. Varat rakstīt uz ghostgramlabs@gmail.com vai kopēt redzamo adresi.</string>
+    <string name="set_contact_support">Ieteikumi un atbalsts</string>
+    <string name="set_contact_support_desc">Ir ideja vai vajadzīga palīdzība? Rakstiet mums e-pastu.</string>
+    <string name="support_email_subject">%1$s — ieteikums vai atbalsts</string>
+    <string name="feature_request_email_subject">%1$s — funkcijas ieteikums</string>
+    <string name="suggest_feature">Ieteikt funkciju</string>
+    <string name="set_toast_no_rating">Šajā ierīcē nevar atvērt vērtēšanas lapu.</string>
+    <string name="set_rate">Novērtēt %1$s</string>
+    <string name="set_developer">Izstrādātājs</string>
+    <string name="set_debug_logging">Atkļūdošanas žurnāls</string>
+    <string name="set_debug_desc">Ierakstīt detalizētus žurnālus</string>
+    <string name="set_send_logs">Sūtīt žurnālus</string>
+    <string name="set_fix">Labot</string>
+    <string name="set_cd_collapse">Sakļaut</string>
+    <string name="set_cd_expand">Izvērst</string>
+    <string name="set_tone_sound">Tikai signāla režīma skaņa</string>
+    <string name="set_tone_sound_hint">Ieslēdziet tikai signāla režīmu, lai izvēlētos skaņu. Līdz tam SpeakAlert izmantos noklusējuma modinātāja signālu.</string>
+    <string name="set_choose_tone">Izvēlēties signālu</string>
+    <string name="set_use_default">Noklusējuma</string>
+    <string name="set_default_alarm_tone">Noklusējuma modinātāja signāls</string>
+    <string name="set_tone_unavailable">Izvēlētais signāls nav pieejams, izmanto noklusējuma modinātāja signālu</string>
+    <string name="set_select_label_time">Izvēlieties laiku: %1$s</string>
+    <string name="set_minutes">Minūtes</string>
+    <string name="set_max_allowed">Maksimums: %1$d min</string>
+    <string name="set_desc_max">%1$s (maks. %2$d min)</string>
+    <string name="set_label_time">%1$s: %2$s</string>
+    <string name="set_volume">Skaļums</string>
+    <string name="set_cd_volume">Lietotnes skaļums: %1$d%%</string>
+    <string name="set_loop_inline_desc">Pēc šī laika aptur signālu vai cilpā skanošo audio. Papildu pārbaudes ir atsevišķi brīdinājumi vēlāk.</string>
+    <string name="set_loop_gap">Pauze starp atkārtojumiem</string>
+    <string name="set_loop_gap_desc">Klusums, pirms cilpā skanošs atgādinājums atskan vēlreiz. Augstāk iestatītais apturēšanas laiks joprojām beidz cilpu. Signāli skan bez pauzes.</string>
+    <string name="set_loop_gap_none">Nav</string>
+    <string name="set_seconds_short">%1$d s</string>
+    <string name="set_seconds">Sekundes</string>
+    <string name="set_max_allowed_seconds">Maksimums: %1$d s</string>
+    <string name="set_desc_max_seconds">%1$s (maks. %2$d s)</string>
+    <string name="set_default_snooze">Noklusējuma atlikšana</string>
+    <string name="set_snooze_inline_desc">Cik ilgi atgādinājums tiek atlikts, kad pieskaraties “Atlikt”</string>
+    <string name="set_default_followup">Noklusējuma papildu pārbaude</string>
+    <string name="set_followup_off_desc">Izslēgts — jauni atgādinājumi tiek izveidoti bez papildu pārbaudes. To joprojām var iestatīt katram atgādinājumam.</string>
+    <string name="set_followup_on_desc">Jauniem atgādinājumiem ir papildu pārbaude pēc %1$d min, kas brīdina vēlreiz, ja nav atzīmēts kā izpildīts. Esošie atgādinājumi netiek mainīti.</string>
+    <string name="set_followup_repeat">Papildu pārbaudes atkārtojumu skaits</string>
+    <string name="set_followup_repeat_desc">Pēc noklusējuma (∞) papildu pārbaude brīdina atkal un atkal, līdz atzīmējat atgādinājumu kā izpildītu. Izvēlieties ierobežojumu, ja vēlaties, lai tā apstājas pati pēc tik daudz brīdinājumiem. Arī klusuma stundas aptur papildu pārbaudes.</string>
+    <string name="set_toast_followup_repeat_until_done">Papildu pārbaude atkārtojas, līdz atzīmēts kā izpildīts</string>
+    <string name="set_toast_followup_repeat">Papildu pārbaudes ierobežojums: %1$d×</string>
+    <string name="set_reliability">Uzticamība</string>
+    <string name="set_persist">Paturēt paziņojumu, līdz izpildīts</string>
+    <string name="set_persist_desc">Atgādinājuma paziņojums paliek piesprausts un pazūd tikai pēc “Gatavs” vai “Atlikt”. Vislabāk darbojas ar papildu pārbaudi.</string>
+    <string name="set_toast_persist_on">Atgādinājumi paliek līdz izpildei</string>
+    <string name="set_toast_persist_off">Atgādinājumus var aizvilkt prom</string>
+    <string name="set_all_granted">Visas atļaujas piešķirtas</string>
+    <string name="set_some_needed">Vajadzīgas dažas atļaujas</string>
+    <string name="set_dnd_desc_needed">Ieslēgts, bet, lai apiešana darbotos, vajadzīga Android “Netraucēt” piekļuve.</string>
+    <string name="set_toast_dnd_on">“Netraucēt” apiešana ieslēgta</string>
+    <string name="set_toast_dnd_off">“Netraucēt” apiešana izslēgta</string>
+    <string name="set_battery_desc_ok">%1$s jau drīkst darboties fonā.</string>
+    <string name="set_wear_watches">Savienoti Wear OS pulksteņi: %1$d</string>
+    <string name="set_wear_none">Nav savienota Wear OS pulksteņa</string>
+    <string name="set_wear_channel_muted">%1$s atgādinājumu kanāls ir apklusināts. Ieslēdziet to, lai sūtītu atgādinājumus uz pulksteni.</string>
+    <string name="set_rate_desc">Dalieties pieredzē Google Play.</string>
+    <string name="set_tone_sound_active">%1$s. Ja tas kļūst nepieejams, SpeakAlert izmanto noklusējuma modinātāja signālu.</string>
+
+    <!-- More apps from the developer -->
+    <string name="set_more_apps_title">Citas GhostgramLabs lietotnes</string>
+    <string name="set_more_apps_desc">Bezmaksas lietotnes no %1$s veidotājiem</string>
+    <string name="set_app_free_tag">Bez maksas Google Play</string>
+    <string name="app_pettibox_name">PettiBox: grāmatzīmju pārvaldnieks</string>
+    <string name="app_pettibox_desc">Bez maksas • Privāta vieta saitēm, piezīmēm, failiem un ekrānuzņēmumiem ar meklēšanu bezsaistē</string>
+    <string name="app_directserve_name">DirectServe: failu pārsūtīšana</string>
+    <string name="app_directserve_desc">Bez maksas • Kopīgojiet un straumējiet failus uz jebkuru ierīci vai televizoru — bez mākoņa, bez vadiem</string>
+    <string name="set_toast_no_store">Šajā ierīcē nevar atvērt Google Play.</string>
+
+    <!-- In-app rating prompt -->
+    <string name="rate_prompt_title">%1$s ir bez maksas. Jūsu atbalsts ir svarīgs.</string>
+    <string name="rate_prompt_message">Jūsu atsauksme palīdz vairāk cilvēkiem atrast %1$s un mudina mūs turpināt uzlabot lietotni. Veltiet brīdi, lai dalītos pieredzē Google Play.</string>
+    <string name="rate_prompt_positive">Novērtēt</string>
+    <string name="rate_prompt_later">Varbūt vēlāk</string>
+    <string name="rate_prompt_never">Nē, paldies</string>
+
+    <!-- Help guide -->
+    <string name="help_intro">Pieskarieties jautājumam, lai redzētu atbildi.</string>
+
+    <!-- What's new sheet -->
+    <string name="action_continue">Turpināt</string>
+    <string name="wn_title">Jaunumi %1$s</string>
+    <string name="wn_intro">Jaunais kopš pēdējā atjauninājuma. Daudzus no tiem ieteica lietotnes lietotāji.</string>
+    <string name="wn_check_title">Redziet, kas var apturēt atgādinājumu</string>
+    <string name="wn_check_desc">Atgādinājumu pārbaude iestatījumu augšā rāda visu, kas var aizkavēt vai apklusināt atgādinājumus, piemēram, paziņojumus, akumulatoru vai zemu modinātāja skaļumu, ar pogu katras problēmas labošanai.</string>
+    <string name="wn_reliable_title">Īpaši uzticami atgādinājumi</string>
+    <string name="wn_reliable_desc">Ja tālrunis aizkavē atgādinājumus, lai taupītu akumulatoru, ieslēdziet “Īpaši uzticami atgādinājumi” sadaļā Iestatījumi &gt; Atgādinājumu pārbaude. Tad atgādinājumi tiek iestatīti kā modinātāji un atskan laikā.</string>
+    <string name="wn_settings_title">Vieglāk atrodami iestatījumi</string>
+    <string name="wn_settings_desc">Katra sadaļa pasaka, kas tajā ir, un lietotnes valoda ir augšā, sadaļā Valoda un izskats.</string>
+    <string name="wn_cards_title">Rediģēt, Gatavs un Dzēst katrā kartītē</string>
+    <string name="wn_cards_desc">Katrai atgādinājuma kartītei ir pogas Rediģēt, Gatavs un Dzēst. Dzēšana vispirms jautā, un to var atsaukt.</string>
+    <string name="wn_sound_title">Skaņa apstājas, kad vajag</string>
+    <string name="wn_sound_desc">Atzīmējot atgādinājumu kā izpildītu, dzēšot to vai mainot laiku, tā skaņa uzreiz apstājas. Signāliem atkal ir poga “Apklusināt”.</string>
+    <string name="wn_nthday_title">Atkārtot mēneša pēdējā ceturtdienā</string>
+    <string name="wn_nthday_desc">Mēneša atgādinājumi var būt nedēļas dienā pēc tās vietas mēnesī, piemēram, pirmajā pirmdienā vai pēdējā ceturtdienā. Izvēlieties Atkārtot &gt; Katru mēnesi &gt; Nedēļas diena.</string>
+    <string name="wn_gap_title">Pauze starp atkārtojumiem</string>
+    <string name="wn_gap_desc">Cilpā skanošs atgādinājums var pagaidīt, pirms atskan vēlreiz: “Sapulce”, 10 sekundes klusuma, atkal “Sapulce”, līdz apturēšanas laikam. Iestatiet to sadaļā Iestatījumi &gt; Kad atgādinājums zvana &gt; Pauze starp atkārtojumiem.</string>
+    <string name="wn_colors_title">Jūsu krāsas pogām Gatavs un Dzēst</string>
+    <string name="wn_colors_desc">Piešķiriet kartīšu pogām Gatavs un Dzēst savas krāsas sadaļā Iestatījumi &gt; Valoda un izskats &gt; Atgādinājumu kartīšu pogas.</string>
+    <string name="wn_notif_title">Paziņojumi pazūd, kad atverat lietotni</string>
+    <string name="wn_notif_desc">Pēc atgādinājuma atskanēšanas, atverot lietotni vai saglabājot izmaiņas, tā paziņojums tiek notīrīts. Ja ieslēgts “Paturēt paziņojumu, līdz izpildīts”, lietotnes atvēršana to atstāj.</string>
+    <string name="wn_edit_title">Mainiet datumu un laiku uz vietas</string>
+    <string name="wn_edit_desc">Atveriet atgādinājumu un pieskarieties Datums vai Laiks, lai to mainītu uzreiz. Redaktors nav jāatver.</string>
+    <string name="wn_clear_title">Paziņojumi sakārtojas paši</string>
+    <string name="wn_clear_desc">Kad lietotnē atverat, atskaņojat, izpildāt vai dzēšat atgādinājumu, tā paziņojums pazūd no paziņojumu paneļa. Ja ieslēgts “Paturēt paziņojumu, līdz izpildīts”, tas paliek, līdz atzīmējat “Gatavs”.</string>
+    <string name="wn_save_title">Balss atgādinājumi saglabājas uzreiz</string>
+    <string name="wn_save_desc">Ar ieslēgtu eksperimentālo balss uzlabošanu saglabāšana vairs negaida attīrīšanu. Tā pabeidzas fonā, un atgādinājums tikmēr rāda “Balss · uzlabo…”.</string>
+    <string name="wn_fullscreen_title">Brīdinājums bloķēšanas ekrānā tagad darbojas</string>
+    <string name="wn_fullscreen_desc">Pilnekrāna brīdinājums agrāk neparādījās neatkarīgi no iestatījuma. Tagad tas pamodina ekrānu un rāda atgādinājumu jaunā brīdinājuma ekrānā ar lielāku tekstu un skaidrākām darbībām.</string>
+    <string name="wn_pause_title">Pauzēt atgādinājumus</string>
+    <string name="wn_pause_desc">Dodaties uz sapulci? Pauzējiet sākuma ekrānā uz stundu, līdz dienas beigām vai līdz izvēlētam laikam. Katrai pauzei ir beigas, un pauzētie atgādinājumi joprojām parādās cilnē “Nokavētie”.</string>
+    <string name="wn_notices_title">Sākums pasaka, kāpēc atgādinājums bija kluss</string>
+    <string name="wn_notices_desc">Ja šis tālrunis drīkst apturēt %1$s fonā vai ir ieslēgtas klusuma stundas, sākuma ekrāns to tagad pasaka, nevis atgādinājumi vienkārši nepienāk.</string>
+    <string name="wn_lang_title">Tagad jūsu valodā</string>
+    <string name="wn_lang_desc">Visa lietotne pieejama angļu, spāņu, hindi, arābu, portugāļu (Brazīlija), krievu, vjetnamiešu, bengāļu, telugu, tamilu, grieķu un malajalu valodā ar atbalstu rakstībai no labās uz kreiso. Izvēlieties to sadaļā Iestatījumi &gt; Valoda un izskats &gt; Valoda.</string>
+    <string name="wn_missed_title">Ieplānojiet nokavētos atgādinājumus no jauna</string>
+    <string name="wn_missed_desc">Cilnē “Nokavētie” pieskarieties zīmulim pie atgādinājuma, lai iestatītu jaunu datumu vai laiku. Tas atgriežas gaidāmajos atgādinājumos.</string>
+    <string name="wn_quiet_title">Skaņa apstājas, kad esat beidzis</string>
+    <string name="wn_quiet_desc">Aizvelkot prom atgādinājuma paziņojumu, tagad apstājas arī tā skaņa, un atgādinājums vairs nesāk skanēt, kamēr to rediģējat vai maināt tā laiku.</string>
+    <string name="wn_buttons_title">Skaidrākas modinātāja pogas</string>
+    <string name="wn_buttons_desc">Atgādinājumu brīdinājumi un paziņojumi tagad rāda Gatavs, Apklusināt un Atlikt. “Gatavs” pabeidz uzdevumu; “Apklusināt” tikai aptur skaņu un patur atgādinājumu.</string>
+    <string name="wn_spoken_title">Atgādinājumi pareizajā balsī</string>
+    <string name="wn_spoken_desc">Nolasītie atgādinājumi automātiski tiek lasīti savā valodā — hindi atgādinājums tiek lasīts hindi valodā, pat ja lietotne ir angliski. Pielāgojiet to sadaļā Iestatījumi &gt; Kad atgādinājums zvana &gt; Runas valoda.</string>
+    <string name="wn_persist_title">Paturiet atgādinājumus līdz izpildei</string>
+    <string name="wn_persist_desc">Ieslēdziet Iestatījumi &gt; Uzticamība &gt; Paturēt paziņojumu, līdz izpildīts, lai atgādinājums paliktu piesprausts un pazustu tikai pēc “Gatavs” vai “Atlikt”.</string>
+    <string name="wn_backup_title">Dublējiet un pārvietojiet atgādinājumus</string>
+    <string name="wn_backup_desc">Saglabājiet visus gaidāmos atgādinājumus — arī ierakstus — failā un atjaunojiet tos jebkurā laikā, pat jaunā tālrunī. Atrodams iestatījumos.</string>
+    <string name="wn_followup_title">Papildu pārbaudes pēc jūsu vēlmēm</string>
+    <string name="wn_followup_desc">Papildu pārbaudes brīdina atkal un atkal, līdz atzīmējat atgādinājumu kā izpildītu, tāpat kā iepriekš. Jaunums: iestatiet atkārtojumu ierobežojumu sadaļā Iestatījumi &gt; Uzticamība, ja vēlaties, lai tās apstājas pašas.</string>
+
+    <!-- Startup dialogs -->
+    <string name="action_allow">Atļaut</string>
+    <string name="action_later">Vēlāk</string>
+    <string name="action_open_settings">Atvērt iestatījumus</string>
+    <string name="batt_prompt_title">Atļaut %1$s darboties fonā</string>
+    <string name="batt_prompt_message">Daži tālruņi, īpaši Xiaomi un POCO, aptur lietotnes fonā, lai taupītu akumulatoru. Tas var neļaut atgādinājumiem atskanēt. Atļaujiet %1$s ignorēt akumulatora optimizāciju uzticamākiem atgādinājumiem.</string>
+    <string name="batt_toast_unavailable">Akumulatora iestatījumi šajā ierīcē nav pieejami.</string>
+    <string name="home_batt_banner_title">Atgādinājumi var nepienākt</string>
+    <string name="home_batt_banner_body">Šis tālrunis drīkst apturēt %1$s fonā. Pieskarieties, lai atļautu neierobežotu akumulatora lietošanu.</string>
+    <string name="home_quiet_banner">Klusuma stundas %1$s – %2$s. Atgādinājumi nonāk “Nokavētie”.</string>
+    <string name="home_pause_banner">Atgādinājumi pauzēti līdz %1$s</string>
+    <string name="home_pause_resume">Atsākt</string>
+    <string name="home_pause_title">Pauzēt atgādinājumus</string>
+    <string name="home_pause_body">Atgādinājumi neatskanēs, līdz pauze beigsies. Tie joprojām nonāk cilnē “Nokavētie”.</string>
+    <string name="home_pause_1h">Uz 1 stundu</string>
+    <string name="home_pause_4h">Uz 4 stundām</string>
+    <string name="home_pause_today">Līdz dienas beigām</string>
+    <string name="home_pause_pick">Izvēlēties beigu laiku…</string>
+    <string name="home_pause_cd">Pauzēt atgādinājumus</string>
+    <string name="home_pause_also_quiet">Ieslēgtas arī klusuma stundas, %1$s – %2$s.</string>
+    <string name="fsr_title">Atkal atļaut pilnekrāna brīdinājumus</string>
+    <string name="fsr_message">Brīdinājumi bloķēšanas ekrānā lietotnē %1$s joprojām ir ieslēgti, bet Android pilnekrāna piekļuve ir izslēgta. Tā var notikt pēc pārinstalēšanas vai atjaunošanas.</string>
+    <!-- Version 2.0.34 help and startup highlights -->
+    <string name="wn_form_title">Atgādinājuma veidlapa pēc jūsu vēlmēm</string>
+    <string name="wn_form_desc">Sadaļā Iestatījumi &gt; Atgādinājuma veidlapa atsevišķi rādiet vai paslēpiet Balss ieraksts, Izvēlēties audio failu, Rakstīts atgādinājums un Īss nosaukums.</string>
+    <string name="wn_recording_title">Neobligāta eksperimentāla balss uzlabošana</string>
+    <string name="wn_recording_desc">Jauns iestatījums ļauj izvēlēties: paturēt sākotnējo neapstrādāto ierakstu (noklusējums) vai ieslēgt jaunākas ierakstīšanas aizsardzības, klusuma brīdinājumus un fona trokšņu attīrīšanu, kas paceļ klusus ierakstus līdz ērtam līmenim, nepastiprinot telpas troksni. Klusi ieraksti vienmēr tiek saglabāti.</string>
+    <string name="wn_reliability_title">Uzticamāk jaunākos Android tālruņos</string>
+    <string name="wn_reliability_desc">Atgādinājumu atskaņošana tagad droši un uzreiz sākas priekšplānā, novēršot palaišanas noildzes, kas bija redzamas dažās Android 12 un Android 16 ierīcēs.</string>
+    <string name="settings_24_hour_time">Izmantot 24 stundu laiku</string>
+    <string name="settings_24_hour_time_desc">Rādīt laiku kā 17:30, nevis 5:30 PM.</string>
+    <string name="set_tap_sounds">Pieskāriena skaņas</string>
+    <string name="set_tap_sounds_desc">Klikšķis, kad pieskaraties pogai vai iespējai. Kluss, ja tālrunis ir klusuma vai vibrācijas režīmā.</string>
+    <string name="set_strong_vibration">Spēcīga vibrācija</string>
+    <string name="set_strong_vibration_desc">Spēcīgi un atkārtoti vibrēt, kamēr atgādinājums zvana, līdz izvēlaties %1$s, %2$s vai %3$s (līdz 10 minūtēm). Palīdz, ja varat to nedzirdēt.</string>
+    <string name="set_flash_alert">Mirgot ar lukturīti</string>
+    <string name="set_flash_alert_desc">Mirgot kameras lukturītim, kamēr atgādinājums zvana, lai to redzētu no otras istabas malas.</string>
+    <string name="set_week_start">Nedēļa sākas</string>
+    <string name="set_week_start_desc">Nedēļas pirmā diena datuma izvēlē. Izvēlēta diena izmanto tālruņa datuma izvēli.</string>
+    <string name="set_time_picker">Laika izvēle</string>
+    <string name="set_time_picker_desc">Kā izvēlaties laiku. Ritināmie rati ir ērtāki, ja pulksteņa ciparus grūti trāpīt. Pārslēgt var arī pašā izvēlē.</string>
+    <string name="set_time_picker_clock">Pulkstenis</string>
+    <string name="set_time_picker_wheels">Ritināmie rati</string>
+
+    <!-- Reminder card and actions sheet -->
+    <string name="card_recur_onetime">Vienreizējs atgādinājums</string>
+    <string name="card_recur_daily">Atkārtojas katru dienu</string>
+    <string name="card_recur_last_day">Katra mēneša pēdējā diena</string>
+    <string name="rs_day_of_week">Nedēļas diena</string>
+    <string name="rs_which_one">Kura mēnesī</string>
+    <string name="rs_weekday">Nedēļas diena</string>
+    <string name="rec_nth_weekday">%1$s %2$s</string>
+    <string name="card_recur_nth_weekday">%1$s katru mēnesi</string>
+    <string-array name="rs_ordinal_labels">
+        <item>Pirmā</item>
+        <item>Otrā</item>
+        <item>Trešā</item>
+        <item>Ceturtā</item>
+        <item>Pēdējā</item>
+    </string-array>
+    <string-array name="rec_ordinal_m">
+        <item>Pirmais</item>
+        <item>Otrais</item>
+        <item>Trešais</item>
+        <item>Ceturtais</item>
+        <item>Pēdējais</item>
+    </string-array>
+    <string-array name="rec_ordinal_f">
+        <item>Pirmā</item>
+        <item>Otrā</item>
+        <item>Trešā</item>
+        <item>Ceturtā</item>
+        <item>Pēdējā</item>
+    </string-array>
+    <string-array name="rec_ordinal_n">
+        <item>Pirmā</item>
+        <item>Otrā</item>
+        <item>Trešā</item>
+        <item>Ceturtā</item>
+        <item>Pēdējā</item>
+    </string-array>
+    <string-array name="weekday_gender">
+        <item>f</item>
+        <item>f</item>
+        <item>f</item>
+        <item>f</item>
+        <item>f</item>
+        <item>f</item>
+        <item>f</item>
+    </string-array>
+    <string name="card_recur_yearly">Atkārtojas katru gadu</string>
+    <string name="card_chip_recurring">Atkārtojas</string>
+    <string name="card_days_of_month">Mēneša dienas</string>
+    <string name="card_cd_duplicate">Dublēt atgādinājumu</string>
+    <string name="card_cd_more">Citas iespējas</string>
+    <string name="card_cd_looping">Cilpā</string>
+    <string name="card_cd_followup">Papildu pārbaude pēc %1$d min</string>
+    <string name="card_cd_ends_after">Beidzas pēc %1$d %2$s</string>
+    <string name="sheet_reminder_actions">Atgādinājuma darbības</string>
+    <string name="sheet_stop_playback">Apturēt atskaņošanu</string>
+
+    <!-- Custom follow-up dialog -->
+    <string name="fu_custom_title">Pielāgota papildu pārbaude</string>
+    <string name="fu_custom_desc">Jautāt vēlreiz pēc tik minūtēm, ja atgādinājums nav atzīmēts kā izpildīts.</string>
+    <string name="fu_allowed_range">Atļauts: 1–%1$d min</string>
+
+    <!-- Voice recorder -->
+    <string name="vr_playing_audio">Atskaņo audio</string>
+    <string name="vr_voice_recorded">Balss ierakstīta</string>
+    <string name="vr_text_optional">Teksts nav obligāts</string>
+    <string name="vr_tap_to_stop">Pieskarieties, lai apturētu</string>
+    <string name="vr_cd_level">Skaņas līmeņa vizualizācija reāllaikā</string>
+    <string name="vr_cd_stop">Apturēt ierakstu</string>
+    <string name="vr_cd_double_tap_stop">Pieskarieties divreiz, lai apturētu ierakstu</string>
+    <string name="vr_cd_preview_progress">Balss priekšskatījuma progress</string>
+    <string name="vr_cd_start">Sākt balss ierakstu</string>
+    <string name="vr_cd_restart">Ierakstīt no jauna</string>
+
+    <!-- Date and time picker -->
+    <string name="dtp_title">Izvēlieties datumu un laiku</string>
+    <string name="dtp_subtitle">Izmantojiet ātrās iespējas vai izvēlieties precīzu datumu un laiku.</string>
+    <string name="dtp_quick_date">Ātrais datums</string>
+    <string name="dtp_quick_time">Ātrais laiks</string>
+    <string name="dtp_pick_date">Izvēlēties precīzu datumu</string>
+    <string name="dtp_pick_time">Izvēlēties precīzu laiku</string>
+    <string name="dtp_switch_to_wheel">Izmantot ritināmos ratus</string>
+    <string name="dtp_switch_to_clock">Izmantot pulksteni</string>
+    <string name="dtp_am_pm">AM vai PM</string>
+    <string name="dtp_next_week">Nākamnedēļ</string>
+    <string name="dtp_plus_10">+10 min</string>
+    <string name="dtp_plus_30">+30 min</string>
+    <string name="dtp_plus_60">+1 stunda</string>
+    <string name="dtp_err_future">Laikam jābūt nākotnē</string>
+    <string name="dtp_err_date_future">Datumam jābūt šodien vai nākotnē</string>
+
+    <!-- Recurring completion dialog -->
+    <string name="rcd_title">Šis ir atkārtots atgādinājums</string>
+    <string name="rcd_desc">Izvēlieties: notīrīt tikai šo reizi, mainīt atkārtošanas grafiku vai pārtraukt to pavisam.</string>
+    <string name="rcd_mark_occurrence">Atzīmēt šo reizi kā izpildītu</string>
+    <string name="rcd_edit_schedule">Rediģēt grafiku</string>
+    <string name="rcd_stop_recurring">Pārtraukt atkārtošanos</string>
+
+    <!-- Restore reminder dialog -->
+    <string name="rrd_title">Atjaunot atgādinājumu</string>
+    <string name="rrd_desc">Šis atgādinājums jau bija izpildīts. Izvēlieties, kā to atjaunot.</string>
+    <string name="rrd_reschedule">Ieplānot no jauna</string>
+    <string name="rrd_move_missed">Pārvietot uz “Nokavētie”</string>
+    <string name="rrd_play">Atskaņot atgādinājumu</string>
+    <string name="rrd_keep_done">Atstāt kā izpildītu</string>
+
+    <!-- Missed reminder sheets -->
+    <string name="pua_title">Atgādinājums nokavēts</string>
+    <string name="pua_scheduled_for">Ieplānots: %1$s</string>
+    <string name="pua_set_new_time">Iestatīt jaunu laiku</string>
+    <string name="pua_just_play">Tikai atskaņot atgādinājumu</string>
+    <string name="mrr_desc">Atskaņojiet jaunāko nokavēto atgādinājumu tagad vai atstājiet visu cilnē “Nokavētie” un pārskatiet vēlāk.</string>
+    <plurals name="mrr_title">
+        <item quantity="zero">Jūs nokavējāt %1$d atgādinājumus</item>
+        <item quantity="one">Jūs nokavējāt %1$d atgādinājumu</item>
+        <item quantity="other">Jūs nokavējāt %1$d atgādinājumus</item>
+    </plurals>
+    <string name="mrr_play_latest">Atskaņot jaunāko nokavēto</string>
+    <string name="mrr_keep">Atstāt cilnē “Nokavētie”</string>
+
+    <!-- Battery optimization guide -->
+    <string name="bog_title">Akumulatora optimizācijas ceļvedis</string>
+    <string name="bog_header">Uzticami atgādinājumi</string>
+    <string name="bog_header_sub">Daži tālruņi pauzē vai aptur fona modinātājus, ja %1$s nav atbrīvota no akumulatora ierobežojumiem.</string>
+    <string name="bog_intro">Dažas ierīces aptur fona modinātājus, lai taupītu akumulatoru. Tas var neļaut atgādinājumiem atskanēt.</string>
+    <string name="bog_menu_vary">Izvēlņu nosaukumi var atšķirties atkarībā no MIUI, HyperOS, EMUI, Android versijas un tālruņa modeļa.</string>
+    <string name="bog_allow_app">Atļaut %1$s</string>
+    <string name="bog_back_settings">Atpakaļ uz iestatījumiem</string>
+    <string name="bog_brand_xiaomi">Xiaomi / POCO / Redmi (MIUI / HyperOS)</string>
+    <string name="bog_brand_huawei">Huawei (EMUI)</string>
+    <string name="bog_step">%1$d. solis</string>
+    <string name="bog_optional">Neobligāti</string>
+    <string name="bog_open_settings">Atvērt iestatījumus</string>
+    <string name="bog_find_app">Atrodiet %1$s</string>
+    <string name="bog_xiaomi_battery">Pieskarieties “Akumulators”</string>
+    <string name="bog_xiaomi_optimization">Pieskarieties “Akumulatora optimizācija”</string>
+    <string name="bog_xiaomi_no_restrictions">Izvēlieties “Bez ierobežojumiem”</string>
+    <string name="bog_xiaomi_opt">Nofiksējiet lietotni neseno lietotņu ekrānā.</string>
+    <string name="bog_huawei_apps">Atveriet “Lietotnes” vai “Lietotņu palaišana”</string>
+    <string name="bog_huawei_manage_off">Izslēdziet “Pārvaldīt automātiski”</string>
+    <string name="bog_huawei_allow">Atļaujiet automātisko palaišanu, sekundāro palaišanu un darbību fonā</string>
+    <string name="bog_huawei_opt">Pārbaudiet arī akumulatora optimizāciju un iestatiet %1$s uz “Neatļaut”.</string>
+    <string name="bog_status_enabled">%1$s joprojām ir ieslēgta akumulatora optimizācija.</string>
+    <string name="bog_status_exempt">%1$s jau drīkst darboties bez akumulatora optimizācijas.</string>
+    <string name="bog_no_battery_settings">Akumulatora iestatījumi šajā ierīcē nav pieejami.</string>
+    <string name="bog_why_title">Kāpēc tas ir svarīgi</string>
+    <string name="bog_why_body">Xiaomi, POCO, Redmi, Huawei, Infinix, Tecno un līdzīgu zīmolu tālruņi var agresīvi apturēt lietotnes fonā. Izmantojiet ražotāju un programmatūras versiju kā vadlīniju; precīzi ceļi var atšķirties atkarībā no modeļa.</string>
+
+    <!-- Reminder card accessibility description -->
+    <string name="a11y_card_reminder">Atgādinājums: %1$s</string>
+    <string name="a11y_card_at">plkst. %1$s</string>
+    <string name="a11y_card_has_audio_file">ir audio fails</string>
+    <string name="a11y_card_has_voice">ir balss ziņa</string>
+    <string name="a11y_card_recurring">atkārtojas: %1$s</string>
+    <string name="a11y_card_completed">izpildīts</string>
+    <string name="a11y_card_playing">pašlaik skan</string>
+    <string name="a11y_card_open_hint">Pieskarieties divreiz, lai atvērtu detaļas.</string>
+
+    <!-- Accessibility states -->
+    <string name="state_completed">Izpildīts</string>
+    <string name="state_playing">Skan</string>
+    <string name="a11y_percent">%1$d procenti</string>
+    <string name="a11y_destructive">Neatgriezeniska darbība</string>
+    <string name="a11y_recording_in_progress">Notiek ierakstīšana</string>
+    <string name="a11y_playing_preview">Atskaņo audio priekšskatījumu</string>
+    <string name="a11y_voice_recorded">Balss ziņa ierakstīta</string>
+    <string name="a11y_no_voice_recorded">Balss ziņa nav ierakstīta</string>
+    <plurals name="card_occurrences">
+        <item quantity="zero">%1$d reizes</item>
+        <item quantity="one">%1$d reize</item>
+        <item quantity="other">%1$d reizes</item>
+    </plurals>
+
+    <!-- Test reminder -->
+    <string name="set_test_reminder_title">Testa atgādinājums</string>
+    <string name="set_test_reminder_text">Šis ir testa atgādinājums atskaņošanas pārbaudei. Tas atskan 10 sekundes pēc izveides.</string>
+    <string name="widget_quick_subtitle">Ātri pievienot</string>
+    <string name="widget_upcoming_subtitle">Gaidāmie un nokavētie atgādinājumi</string>
+    <string name="widget_upcoming_empty">Nav gaidāmu vai nokavētu atgādinājumu</string>
+    <string name="card_type_audio_file">Audio fails</string>
+    <string name="card_type_voice_improving">Balss · uzlabo…</string>
+    <string name="card_type_voice">Balss</string>
+    <string name="card_type_text">Teksts</string>
+    <string name="card_voice_recording">Balss ieraksts</string>
+    <string name="card_custom_audio_file">Pielāgots audio fails</string>
+    <string name="card_text_note">Teksta piezīme</string>
+    <string name="sheet_mark_this_done">Atzīmēt kā izpildītu</string>
+    <string name="sheet_delete_reminder">Dzēst atgādinājumu</string>
+    <string name="vr_recording_ellipsis">Ieraksta…</string>
+    <string name="vr_play_recording">Atskaņot ierakstu</string>
+    <string name="rcd_sub_keep_next">Nākamā reize paliek ieplānota</string>
+    <string name="rcd_sub_change_rules">Mainīt atkārtošanas noteikumus vai laiku</string>
+    <string name="rcd_sub_delete_future">Dzēst šo atgādinājumu un nākamās reizes</string>
+    <string name="rrd_sub_pick_new">Izvēlēties jaunu datumu un laiku</string>
+    <string name="rrd_sub_keep_missed">Atstāt cilnē “Nokavētie” vēlākam</string>
+    <string name="rrd_sub_hear_now">Noklausīties tagad, neatjaunojot</string>
+    <string name="rrd_sub_leave_done">Atstāt atgādinājumu izpildītu</string>
+    <string name="mrr_sub_start_now">Sākt atskaņošanu uzreiz</string>
+    <string name="set_tab_form">Veidlapa</string>
+    <string name="set_tab_play">Skaņa</string>
+    <string name="set_tab_time">Laiks</string>
+    <string name="set_tab_safe">Drošība</string>
+    <string name="set_tab_backup">Dublējums</string>
+    <string name="set_tab_wear">Pulkstenis</string>
+    <string name="set_tab_help">Palīdzība</string>
+    <string name="battery_guidance_title">Atgādinājumi var kavēties vai pazust</string>
+    <string name="battery_guidance_body">Tālrunis ierobežo %1$s fonā, lai taupītu akumulatoru, tāpēc atgādinājumi var atskanēt vēlu, ja lietotne ir aizvērta. Pieskarieties “Atļaut darbību fonā” un izvēlieties “Atļaut”. To vēlāk var mainīt sadaļā Iestatījumi &gt; Atgādinājumu pārbaude.</string>
+    <string name="battery_review_settings">Atļaut darbību fonā</string>
+    <string name="battery_keep_current">Nē, paldies</string>
+    <string name="battery_status_restricted">Akumulatora piekļuve fonā: ierobežota. Ieteicams: neierobežota, lai atgādinājumi atskanētu laikā.</string>
+    <string name="battery_status_allowed">Akumulatora piekļuve fonā: neierobežota.</string>
+    <string name="card_done_occurrence">Šoreiz izpildīts</string>
+    <string name="home_delete_confirm_body">Uzreiz pēc dzēšanas to var atsaukt.</string>
+    <string name="battery_banner_body">Tālruņa akumulatora taupītājs var bremzēt %1$s.</string>
+    <string name="home_empty_nothing_today">Šodien nekas nav paredzēts</string>
+    <string name="home_empty_today_sub">Nākamais atgādinājums: %1$s.</string>
+    <string name="set_alarm_clock">Īpaši uzticami atgādinājumi</string>
+    <string name="set_alarm_clock_desc">Palīdz atgādinājumiem atskanēt laikā tālruņos, kas aizkavē lietotnes, lai taupītu akumulatoru. Kamēr ieslēgts, daži tālruņi rāda pulksteņa ikonu vai ziņu “modinātājs iestatīts”.</string>
+    <string name="bog_brand_transsion">Infinix / Tecno / itel (XOS / HiOS)</string>
+    <string name="bog_transsion_autostart">Atveriet Lietotnes &gt; Automātiskā palaišana (vai Phone Master &gt; Automātiskā palaišana) un ieslēdziet to lietotnei %1$s</string>
+    <string name="bog_transsion_battery">Atveriet Lietotnes &gt; %1$s &gt; Akumulators un izvēlieties “Neierobežots”</string>
+    <string name="set_alarm_clock_status_next">Ieslēgts nākamajam atgādinājumam: %1$s</string>
+    <string name="set_alarm_clock_status_none">Nākamais atgādinājums to izmantos.</string>
+    <string name="home_extra_reliable_on">Īpaši uzticami atgādinājumi ieslēgti</string>
+    <string name="set_section_check">Atgādinājumu pārbaude</string>
+    <string name="set_section_ringing">Kad atgādinājums zvana</string>
+    <string name="set_sum_check">Atļaujas, akumulators un modinātāja skaļums</string>
+    <string name="set_sum_lang">Lietotnes valoda, motīvs, laika formāts, pogu krāsas</string>
+    <string name="set_card_colors">Atgādinājumu kartīšu pogas</string>
+    <string name="set_card_colors_desc">Izvēlieties krāsas pogām Gatavs un Dzēst sākuma ekrānā.</string>
+    <string name="set_card_done_color">Poga Gatavs</string>
+    <string name="set_card_delete_color">Poga Dzēst / Pārtraukt atkārtošanos</string>
+    <string name="color_default">Lietotnes noklusējums</string>
+    <string name="color_red">Sarkana</string>
+    <string name="color_orange">Oranža</string>
+    <string name="color_green">Zaļa</string>
+    <string name="color_teal">Zilganzaļa</string>
+    <string name="color_blue">Zila</string>
+    <string name="color_purple">Violeta</string>
+    <string name="color_pink">Rozā</string>
+    <string name="color_gray">Pelēka</string>
+    <string name="set_sum_ringing">Balss vai signāls, skaļums, runas valoda, testa atgādinājums</string>
+    <string name="set_sum_timing">Atlikšanas ilgums, papildu pārbaudes, klusuma stundas</string>
+    <string name="set_sum_form">Kuras iespējas rādīt, pievienojot atgādinājumu</string>
+    <string name="set_sum_wear">Atgādinājumi pulkstenī</string>
+    <string name="set_sum_backup">Saglabāt vai atjaunot atgādinājumus un ierakstus</string>
+    <string name="set_sum_about">Lietotnes ceļvedis, atbalsts, citas lietotnes</string>
+    <string name="check_all_good">Nepieciešamās atļaujas ir ieslēgtas.</string>
+    <string name="check_issues">Ieslēdziet trūkstošās atļaujas zemāk, lai rādītu un plānotu atgādinājumus.</string>
+    <string name="check_notif_ok">Paziņojumi ir ieslēgti</string>
+    <string name="check_notif_bad">Paziņojumi ir izslēgti</string>
+    <string name="check_exact_ok">Atgādinājumi var atskanēt precīzajā minūtē</string>
+    <string name="check_exact_bad">Atgādinājumi var neatskanēt precīzajā minūtē</string>
+    <string name="check_battery_ok">Tālrunis ļauj atgādinājumiem darboties fonā</string>
+    <string name="check_battery_bad">Akumulatora taupītājs var bremzēt atgādinājumus</string>
+    <string name="check_volume_bad">Modinātāja skaļums ir zems (%1$d%%), tāpēc atgādinājumus var būt grūti sadzirdēt</string>
+    <string name="check_raise">Palielināt</string>
+    <string name="check_fullscreen_bad">Brīdinājumiem bloķēšanas ekrānā vajadzīga atļauja</string>
+    <string name="check_alert_off">Atgādinājumu brīdinājumi ir izslēgti</string>
+    <string name="check_alert_off_how">Atgādinājumi joprojām zvana, bet neko nerāda. Ieslēdziet paziņojumu kategoriju “%1$s”.</string>
+    <string name="check_alert_popup">Atgādinājuma teksts var neparādīties ekrānā</string>
+    <string name="check_alert_popup_how">Atļaujiet uznirstošos (reklāmkarogu) paziņojumus kategorijai “%1$s”. Dažos tālruņos tos sauc par peldošiem paziņojumiem.</string>
+    <string name="check_alert_lock">Atgādinājuma teksts bloķēšanas ekrānā ir paslēpts</string>
+    <string name="check_alert_lock_how">Atļaujiet kategorijai “%1$s” rādīties bloķēšanas ekrānā.</string>
+    <string name="check_dnd_bad">Atļaujiet “Netraucēt” piekļuvi, lai brīdinātu šajā režīmā</string>
+    <string name="check_mic_ok">Mikrofons atļauts balss atgādinājumiem</string>
+    <string name="check_mic_bad">Mikrofons izslēgts, tāpēc balss atgādinājumus nevar ierakstīt</string>
+    <string name="check_volume_how">Pieskarieties “Palielināt” vai atveriet tālruņa skaņas iestatījumus un palieliniet modinātāja skaļumu.</string>
+    <string name="set_required_permissions">Nepieciešamās atļaujas</string>
+    <string name="set_recommendations">Ieteikumi un neobligātas funkcijas</string>
+    <string name="set_playback_mode">Atgādinājuma skaņa</string>
+    <string name="set_voice_audio_mode">Balss, audio faili un nolasīts teksts</string>
+    <!-- Spoken language voice check (Settings) -->
+    <string name="set_voice_check_checking">Pārbauda balsi valodai: %1$s…</string>
+    <string name="set_voice_check_ok">Balss valodai %1$s darbojas.</string>
+    <string name="set_voice_check_alternative">Noklusējuma balss valodai %1$s nedarbojās, bet ir pieejama cita šīs valodas balss. Balsis varat pārvaldīt zemāk.</string>
+    <string name="set_voice_check_missing">Nevarēja atskaņot balsi valodai %1$s. Pārbaudiet savienojumu vai lejupielādējiet šīs valodas balsi un mēģiniet vēlreiz.</string>
+    <string name="set_voice_check_no_engine">Teksta pārveide runā nav pieejama. Pārbaudiet tālruņa teksta pārveides runā iestatījumus un mēģiniet vēlreiz.</string>
+    <string name="set_voice_download">Lejupielādēt balsis</string>
+    <string name="ae_voice_missing">Šis tālrunis vēl nevar nolasīt atgādinājumus valodā: %1$s. Lejupielādējiet balsi vai ierakstiet savu balsi. Līdz tam šis atgādinājums atskaņo modinātāja signālu.</string>
+    <string name="ae_voice_no_engine">Šajā tālrunī nav teksta pārveides runā, tāpēc rakstītos atgādinājumus nevar nolasīt. Instalējiet runas programmu vai ierakstiet savu balsi. Līdz tam šis atgādinājums atskaņo modinātāja signālu.</string>
+    <string name="ae_quiet_suggest">Šis ieraksts skan klusi. Ieslēdziet “%1$s”, lai ieraksti būtu skaļāki un skaidrāki. Tas atrodams arī sadaļā %2$s > %3$s.</string>
+    <string name="ae_quiet_enabled">Balss uzlabošana ir ieslēgta. Ierakstiet vēlreiz, lai to izmantotu. To var izslēgt sadaļā %1$s > %2$s.</string>
+    <string name="ae_quiet_turn_on">Ieslēgt</string>
+    <string name="ae_quiet_not_now">Ne tagad</string>
+    <string name="ae_voice_tip">Padoms: “%1$s” var padarīt ierakstus skaļākus un skaidrākus. Tas atrodams arī sadaļā %2$s > %3$s.</string>
+    <string name="ae_tip_dont_show">Vairs nerādīt</string>
+    <string name="ae_voice_get_engine">Iegūt runas programmu</string>
+    <string name="set_voice_check_again">Pārbaudīt vēlreiz</string>
+    <string name="set_voice_settings_unavailable">Nevarēja atvērt tālruņa teksta pārveides runā iestatījumus.</string>
+    <string name="set_reset_defaults">Atiestatīt noklusējuma iestatījumus</string>
+    <string name="set_reset_defaults_desc">Atjaunot visus iestatījumus tādus, kādi tie bija pēc instalēšanas. Atgādinājumi netiek mainīti.</string>
+    <string name="set_reset_defaults_title">Atiestatīt visus iestatījumus?</string>
+    <string name="set_reset_defaults_body">Visi iestatījumi atgriežas pie noklusējuma. Jūsu atgādinājumi, ieraksti, lietotnes valoda un tālruņa atļaujas paliek nemainīti.</string>
+    <string name="set_reset_defaults_confirm">Atiestatīt</string>
+    <string name="set_reset_defaults_done">Iestatījumi atiestatīti</string>
+    <string name="wn_newlang_title">Piecas jaunas valodas</string>
+    <string name="wn_newlang_desc">Lietotne tagad ir 17 valodās, pievienojot Deutsch, Français, Bahasa Indonesia, Türkçe un 日本語. Datumi arī seko katras valodas secībai. Izvēlieties valodu sadaļā Iestatījumi &gt; Valoda un izskats.</string>
+    <string name="wn_snooze_title">Izslēgt atlikšanu</string>
+    <string name="wn_snooze_desc">Ja atlikšana ļauj pārāk viegli atlikt darbus, izslēdziet Iestatījumi &gt; Atlikšana un papildu pārbaude &gt; Atļaut atlikšanu. Tad vienīgais veids tikt garām atgādinājumam ir “Gatavs”.</string>
+    <string name="wn_week_title">Izvēlieties nedēļas pirmo dienu</string>
+    <string name="wn_week_desc">Padariet pirmdienu, svētdienu vai sestdienu par datuma izvēles pirmo kolonnu sadaļā Iestatījumi &gt; Valoda un izskats &gt; Nedēļa sākas.</string>
+    <string name="wn_voice_title">Pārbaudiet, vai atgādinājumus var nolasīt</string>
+    <string name="wn_voice_desc">Iestatījumi &gt; Kad atgādinājums zvana &gt; Runas valoda tagad pārbauda, vai tālrunis tiešām var runāt šajā valodā, un palīdz lejupielādēt balsi, ja nevar. Ja parastā balss neizdodas, atgādinājumi izmēģina citu tās pašas valodas balsi.</string>
+    <string name="wn_reset_title">Atiestatiet iestatījumus vienā solī</string>
+    <string name="wn_reset_desc">Iestatījumi &gt; Dublēšana un atjaunošana &gt; Atiestatīt noklusējuma iestatījumus atjauno visus iestatījumus tādus, kādi tie bija pēc instalēšanas. Atgādinājumi paliek nemainīti.</string>
+    <string name="wn_call_title">Klusums tālruņa sarunu laikā</string>
+    <string name="wn_call_desc">Tikai signāla atgādinājums vairs neskan pāri tālruņa sarunai. Tas joprojām rāda paziņojumu un vibrē, kā jau to darīja nolasītie atgādinājumi.</string>
+    <string name="wn_notifcat_title">Atgādinājumu pārbaude atrod paslēptus paziņojumus</string>
+    <string name="wn_notifcat_desc">Daži tālruņi paši izslēdz kādu paziņojumu veidu, tāpēc atgādinājums atskanēja, bet neko nerādīja. Iestatījumi &gt; Atgādinājumu pārbaude tagad brīdina par to, un “Labot” atver pareizo iestatījumu.</string>
+    <string name="wn_pasttime_title">Pārceliet ikdienas atgādinājumu uz agrāku laiku</string>
+    <string name="wn_pasttime_desc">Atveriet atkārtotu atgādinājumu un pieskarieties “Laiks”, lai izvēlētos laiku, kas šodien jau pagājis. Tagad tas sākas nākamajā reizē, piemēram, rīt, nevis prasa laiku nākotnē.</string>
+    <string name="set_privacy_policy">Privātuma politika</string>
+    <string name="set_terms_of_use">Lietošanas noteikumi</string>
+    <string name="wn_legal_title">Privātuma politika un noteikumi lietotnē</string>
+    <string name="wn_legal_desc">Iestatījumi &gt; Palīdzība un par lietotni tagad atver SpeakAlert privātuma politiku un lietošanas noteikumus. Nekas cits nav mainīts, un SpeakAlert joprojām nevāc nekādus datus par jums.</string>
+    <string name="help_q1_title">Kā izveidot atgādinājumu?</string>
+    <string name="help_q1_body">Pieskarieties mikrofona pogai sākuma ekrānā. Ierakstiet ziņu, uzrakstiet to vai izvēlieties audio failu.\nIzvēlieties datumu un laiku, tad pieskarieties “%1$s”.\nNoteiktajā laikā atgādinājums atskaņo jūsu ierakstu vai nolasa jūsu tekstu.</string>
+    <string name="help_q2_title">Ko dara pogas, kad atgādinājums zvana?</string>
+    <string name="help_q2_body">%1$s: uzdevums ir paveikts. Atkārtotam atgādinājumam tiek notīrīta tikai šī reize.\n%2$s: atgādina vēlreiz pēc dažām minūtēm.\n%3$s: aptur skaņu, bet patur atgādinājumu, lai varat izlemt vēlāk.\n%4$s: noklausīties atgādinājumu vēlreiz.</string>
+    <string name="help_q3_title">Kā atkārtot atgādinājumu vai saņemt jautājumu, līdz tas izpildīts?</string>
+    <string name="help_q3_body">Atkārtot: pievienojot atgādinājumu, izvēlieties katru dienu, nedēļu, mēnesi, gadu vai savas dienas.\nPapildu pārbaude: atgādinājums jautā vēlreiz ik pēc dažām minūtēm, līdz pieskaraties “%1$s”.\nLai atgādinājums paliktu ekrānā līdz izpildei, atveriet Iestatījumi → %2$s.</string>
+    <string name="help_q4_title">Atgādinājums kavējās, bija kluss vai nokavēts. Ko darīt?</string>
+    <string name="help_q4_body">Daži tālruņi aptur lietotnes fonā, lai taupītu akumulatoru. Atveriet Iestatījumi → %1$s un izpildiet soļus savam tālrunim.\nJa nolasītie atgādinājumi neskan labi, ieslēdziet “%2$s” sadaļā Iestatījumi → %4$s, lai dzirdētu modinātāja signālu.\nNokavētie atgādinājumi gaida cilnē “%3$s”, kur tos var atskaņot vai ieplānot no jauna. Pēc restartēšanas atgādinājumi tiek iestatīti automātiski.</string>
+    <string name="help_q5_title">Kā pauzēt, rediģēt vai dzēst atgādinājumus?</string>
+    <string name="help_q5_body">Pieskarieties pauzes pogai sākuma ekrāna augšā un izvēlieties, cik ilgi. Sākuma ekrāns rāda, kad pauze beidzas; pieskarieties “%1$s”, lai to beigtu agrāk.\nLai rediģētu, atzīmētu kā izpildītu vai dzēstu atgādinājumu, pieskarieties trim punktiem tā kartītē. Kopēšanas poga izveido dublikātu.</string>
+    <string name="help_q6_title">Vai atgādinājumus var dzirdēt labāk vai pamanīt, ja slikti dzirdu?</string>
+    <string name="help_q6_body">Iestatījumi → %1$s:\n• %2$s un %3$s: sajūtiet vai redziet brīdinājumu, ja to nedzirdat.\n• %4$s: atskaņo atgādinājumus caur dzirdes aparātiem, austiņām vai tālruņa klausuli.\n\nIestatījumi → %5$s:\n• %6$s: padara klusus balss ierakstus skaidrākus.\n\nIestatījumi → %7$s:\n• %8$s: klikšķis katru reizi, kad pieskaraties pogai.</string>
+    <string name="help_q7_title">Kā dublēt atgādinājumus vai pārvietot tos uz jaunu tālruni?</string>
+    <string name="help_q7_body">Atveriet Iestatījumi → %1$s un pieskarieties “%2$s”, lai saglabātu gaidāmos atgādinājumus, arī ierakstus, failā.\nJaunajā tālrunī pieskarieties “%3$s” un izvēlieties šo failu.</string>
+    <string name="help_q8_title">Logrīki, pulkstenis un atgādinājuma veidlapa</string>
+    <string name="help_q8_body">Logrīki: pievienojiet %1$s logrīkus sākuma ekrānam, lai ātri pievienotu atgādinājumu vai redzētu, kas ir nākamais.\nPulkstenis: atgādinājumi parādās Wear OS pulkstenī, ja tālruņa paziņojumi tiek rādīti tur.\nAtgādinājuma veidlapa: sadaļā Iestatījumi → %2$s paslēpiet daļas, kuras neizmantojat.</string>
+</resources>

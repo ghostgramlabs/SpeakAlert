@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add Reminder spotlight tour (ui/components/SpotlightTour.kt) -->
+    <string name="tour_skip">Izlaist</string>
+    <string name="tour_done">Skaidrs</string>
+    <string name="tour_voice_title">Ierakstiet savu balsi</string>
+    <string name="tour_voice_body">Pieskarieties mikrofonam un pasakiet atgādinājumu. Izvēlētajā laikā SpeakAlert atskaņos jums jūsu pašu balsi.</string>
+    <string name="tour_audio_title">Vai izmantojiet audio failu</string>
+    <string name="tour_audio_body">Izvēlieties dziesmu, skaņu vai balss ziņu, kas jau saglabāta tālrunī. Tā atskan, kad pienāk atgādinājuma laiks.</string>
+    <string name="tour_typed_title">Vai vienkārši uzrakstiet</string>
+    <string name="tour_typed_body">Uzrakstiet, ko vēlaties dzirdēt, piemēram, “Iedzer zāles”. Atgādinājuma laikā tālrunis to nolasa skaļi. Ja ierakstījāt arī balsi vai izvēlējāties failu, tiek atskaņots tas.</string>
+    <string name="tour_typed_body_speech_off">Uzrakstiet atgādinājumu, piemēram, “Iedzer zāles”. Atgādinājuma laikā tas parādās ekrānā. Lai to dzirdētu skaļi, iestatījumos ieslēdziet “Automātiski nolasīt rakstītos atgādinājumus”.</string>
+    <string name="tour_schedule_title">Izvēlieties, kad</string>
+    <string name="tour_schedule_body">Iestatiet datumu un laiku. Izmantojiet “Atkārtot” atgādinājumiem katru dienu, katru nedēļu un citiem.</string>
+    <string name="tour_save_title">Saglabājiet</string>
+    <string name="tour_save_body">Pieskarieties “Saglabāt”. Tas arī viss: noteiktajā laikā SpeakAlert nolasīs jūsu atgādinājumu.</string>
+    <string name="tour_add_title">Pievienojiet atgādinājumu</string>
+    <string name="tour_add_body">Pieskarieties šai pogai, lai izveidotu jaunu atgādinājumu. Ja tā kaut ko aizsedz, turiet un pavelciet to malā.</string>
+    <string name="tour_replay">Rādīt padomus vēlreiz</string>
+    <string name="tour_replay_toast">Padomi atkal parādīsies sākuma ekrānā.</string>
+    <string name="wn_tour_title">Ceļvedis jauniem atgādinājumiem</string>
+    <string name="wn_tour_desc">Pirmo reizi pievienojot atgādinājumu, īss ceļvedis norāda uz katru iespēju: ierakstīt balsi, izvēlēties audio failu vai uzrakstīt tekstu, ko tālrunis nolasīs. Lai to redzētu vēlreiz, sākuma ekrānā pieskarieties ? un tad “Rādīt jauna atgādinājuma ceļvedi”.</string>
+    <string name="wn_wheels_title">Ritināmie rati laika izvēlei</string>
+    <string name="wn_wheels_desc">Ja pulksteņa ciparus grūti trāpīt, izvēlieties stundu un minūti ar ritināmajiem ratiem. Laika izvēlē pieskarieties “Izmantot ritināmos ratus” vai izvēlieties to iestatījumos. Izvēle tiek atcerēta.</string>
+    <string name="wn_missedfix_title">Dzēsti atgādinājumi vairs neatgriežas</string>
+    <string name="wn_missedfix_desc">Dzēsti vai noraidīti atgādinājumi varēja atgriezties cilnēs “Nokavētie” un “Izpildītie” ar jauniem paziņojumiem par nokavēšanu pēc restartēšanas vai pulksteņa maiņas. Tagad tie vairs neatgriežas, un atlikušie ieraksti ir notīrīti.</string>
+    <string name="wn_alerts_title">Sajūtiet vai redziet atgādinājumu</string>
+    <string name="wn_alerts_desc">Ja varat nesadzirdēt atgādinājumu, atveriet Iestatījumi → %1$s un ieslēdziet “%2$s” vai “%3$s”. Tālrunis spēcīgi vibrē un lukturītis mirgo, līdz pieskaraties “%4$s”, “%5$s” vai “%6$s”.</string>
+    <string name="wn_tapsound_title">Klikšķis, kad pieskaraties</string>
+    <string name="wn_tapsound_desc">Ieslēdziet “%1$s” sadaļā Iestatījumi → %2$s, lai dzirdētu klikšķi uz katras pogas. Tas ir kluss, kad tālrunis ir klusuma režīmā.</string>
+    <string name="wn_voicetip_title">Skaidrāki balss ieraksti</string>
+    <string name="wn_voicetip_desc">Pēc ierakstīšanas padoms rāda, ka “%1$s” var padarīt jūsu balsi skaļāku un skaidrāku. Viens pieskāriens to ieslēdz.</string>
+    <string name="wn_simplehelp_title">Vienkāršāka palīdzība</string>
+    <string name="wn_simplehelp_desc">Palīdzība tagad ir īss jautājumu saraksts. Pieskarieties jautājumam, lai saņemtu īsu atbildi, kas precīzi pasaka, kur iestatījumos meklēt.</string>
+    <string name="wn_latvian_title">Tagad arī latviski</string>
+    <string name="wn_latvian_desc">Lietotne tagad ir pieejama arī latviešu valodā, pēc lietotāja lūguma. Izvēlieties to sadaļā Iestatījumi → %1$s.</string>
+</resources>

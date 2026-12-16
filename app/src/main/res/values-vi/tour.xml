@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">Sau khi ghi âm, một mẹo cho biết %1$s có thể làm giọng bạn to và rõ hơn. Chỉ một chạm là bật.</string>
     <string name="wn_simplehelp_title">Trợ giúp đơn giản hơn</string>
     <string name="wn_simplehelp_desc">Trợ giúp giờ là một danh sách câu hỏi ngắn. Chạm vào một câu để xem câu trả lời ngắn, chỉ rõ cần vào đâu trong Cài đặt.</string>
+    <string name="wn_latvian_title">Đã có tiếng Latvia</string>
+    <string name="wn_latvian_desc">Theo yêu cầu của người dùng, ứng dụng nay có thêm tiếng Latvia (Latviešu). Chọn trong Cài đặt → %1$s.</string>
 </resources>

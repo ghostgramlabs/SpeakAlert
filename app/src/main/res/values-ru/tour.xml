@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">После записи подсказка сообщит, что %1$s может сделать голос громче и чётче. Включается одним нажатием.</string>
     <string name="wn_simplehelp_title">Более простая справка</string>
     <string name="wn_simplehelp_desc">Справка теперь — короткий список вопросов. Нажмите на вопрос, чтобы увидеть краткий ответ с точным путём в Настройках.</string>
+    <string name="wn_latvian_title">Теперь на латышском</string>
+    <string name="wn_latvian_desc">По просьбе пользователя приложение теперь доступно и на латышском (Latviešu). Выберите его в разделе Настройки → %1$s.</string>
 </resources>

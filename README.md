@@ -56,8 +56,8 @@ hear it even when the phone is in your pocket or across the room.
   Wear OS watches.
 - **Backup and restore.** Exports every reminder, voice recordings included. A
   "Reset settings to defaults" option puts every setting back without touching reminders.
-- **17 languages.** English, Spanish, German, French, Indonesian, Turkish, Japanese, Hindi,
-  Arabic, Portuguese (Brazil), Russian, Vietnamese, Bengali, Telugu, Tamil, Greek and Malayalam,
+- **18 languages.** English, Spanish, German, French, Indonesian, Turkish, Japanese, Hindi,
+  Arabic, Portuguese (Brazil), Russian, Vietnamese, Bengali, Telugu, Tamil, Greek, Latvian and Malayalam,
   with right-to-left layout support. Dates follow each language's own order.
 - **Fully offline.** No account, no analytics, no network calls for reminders. Data stays on
   the device.

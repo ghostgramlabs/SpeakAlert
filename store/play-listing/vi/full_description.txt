@@ -42,7 +42,7 @@ Hoạt động hoàn toàn ngoại tuyến, không cần tài khoản, không qu
 
 💾 SAO LƯU & NGÔN NGỮ
 • Sao lưu và khôi phục mọi lời nhắc, kể cả bản ghi âm, sang cả điện thoại mới
-• Ứng dụng có 17 ngôn ngữ: tiếng Anh, Tây Ban Nha, Đức, Pháp, Indonesia, Thổ Nhĩ Kỳ, Nhật, Hindi, Ả Rập, Bồ Đào Nha (Brazil), Nga, Việt, Bengal, Telugu, Tamil, Hy Lạp và Malayalam, hỗ trợ RTL, giao diện sáng và tối
+• Ứng dụng có 18 ngôn ngữ: tiếng Anh, Tây Ban Nha, Đức, Pháp, Indonesia, Thổ Nhĩ Kỳ, Nhật, Hindi, Ả Rập, Bồ Đào Nha (Brazil), Nga, Việt, Bengal, Telugu, Tamil, Hy Lạp, Latvia và Malayalam, hỗ trợ RTL, giao diện sáng và tối
 
 🔒 RIÊNG TƯ, NGOẠI TUYẾN & MIỄN PHÍ
 • 100% ngoại tuyến: không tài khoản, không cần internet

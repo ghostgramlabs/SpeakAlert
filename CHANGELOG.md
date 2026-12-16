@@ -3,6 +3,17 @@
 User-facing changes to SpeakAlert, newest first. Version numbers match the Google Play release
 (`versionName` in `app/build.gradle.kts`).
 
+## 2.0.60 - 2026-12-15
+
+- The app is now in Latvian (Latviešu), asked for by a user: every screen, the Quick start, the
+  tour and Help. Choose it in Settings > Language & appearance, or let it follow the phone. The
+  Play listing is in Latvian too. Translations are machine-drafted and not yet checked by a
+  native speaker.
+- What's new has one card for people coming from 2.0.59: the new language.
+- New Play Store screenshots of the current app (alert screen, Home, the editor, monthly
+  "last Thursday" repeats, Missed, strong vibration and flash settings, the widget and the
+  notification), with headings in all 18 store languages.
+
 ## 2.0.59 - 2026-12-13
 
 - The first time you open the app, a tip points at the add button on Home, so the Add Reminder

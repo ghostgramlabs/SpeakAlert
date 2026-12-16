@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">Après un enregistrement, une astuce indique que %1$s peut rendre votre voix plus forte et plus claire. Un appui suffit pour l\'activer.</string>
     <string name="wn_simplehelp_title">Une aide plus simple</string>
     <string name="wn_simplehelp_desc">L\'aide est maintenant une courte liste de questions. Touchez-en une pour une réponse courte qui indique où aller dans les Paramètres.</string>
+    <string name="wn_latvian_title">Désormais en letton</string>
+    <string name="wn_latvian_desc">L\'application est désormais aussi en letton (Latviešu), à la demande d\'un utilisateur. Choisissez-le dans Paramètres → %1$s.</string>
 </resources>

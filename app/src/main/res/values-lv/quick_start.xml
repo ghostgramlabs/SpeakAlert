@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_title">Ātrais sākums</string>
+    <string name="quick_progress">%1$d. solis no %2$d</string>
+    <string name="quick_back">Atpakaļ</string>
+    <string name="quick_next">Tālāk</string>
+    <string name="quick_finish">Sākt lietot lietotni</string>
+    <string name="quick_later">Aizvērt — to var atrast palīdzībā</string>
+    <string name="quick_create_title">Izveidojiet pirmo atgādinājumu</string>
+    <string name="quick_create_body">Pieskarieties mikrofona pogai sākuma ekrānā, lai pievienotu atgādinājumu. Ierakstiet savu balsi, izvēlieties audio failu vai uzrakstiet tekstu, ko nolasīt. Piekļuve mikrofonam vajadzīga tikai ierakstīšanai.\n\nIzvēlieties datumu un laiku nākotnē. Atkārtotam atgādinājumam izvēlieties, cik bieži tas atkārtojas. Noklausieties ierakstu, tad pieskarieties “Saglabāt”.\n\n“Šodien” rāda šodienas atgādinājumus. “Gaidāmie” rāda vēlākus datumus.</string>
+    <string name="quick_ready_title">Pārliecinieties, ka to dzirdēsiet</string>
+    <string name="quick_ready_body">Atļaujiet paziņojumus, kad tiek jautāts. Iestatījumos pārbaudiet modinātāju piekļuvi un akumulatora iestatījumus fonā, lai Android varētu uzticami piegādāt atgādinājumus.\n\nBalss brīdinājumiem paturiet automātisko atskaņošanu ieslēgtu un tikai signāla režīmu izslēgtu. Rakstītiem tekstiem vajadzīga arī ieslēgta nolasīšana. Palieliniet modinātāja skaļumu; privātā atskaņošana izmanto austiņas vai klausuli.\n\nKlusuma stundas un atskaņošana bloķēšanas ekrānā var ietekmēt, kad dzirdat runu. Tos varat pārskatīt iestatījumos.</string>
+    <string name="quick_actions_title">Gatavs, Atlikt vai Apklusināt?</string>
+    <string name="quick_actions_body">“Atlikt” aizkavē pašreizējo brīdinājumu; atkārtots grafiks pēc tam turpinās. “Apklusināt” aptur skaņu, bet atgādinājums paliek neizpildīts.\n\n“Gatavs” brīdinājumā pabeidz šo reizi un aptur tās papildu pārbaudes. Atkārtoti atgādinājumi turpinās nākamajā laikā.\n\nCilnē “Gaidāmie”, atzīmējot atkārtota atgādinājuma reizi kā izpildītu, tā nākamā reize tiek izlaista. Viss grafiks netiek pauzēts. Vienreizējs atgādinājums pārvietojas uz “Izpildītie”, kur to var ieplānot no jauna.</string>
+    <string name="quick_try_title">Izmēģiniet, pirms paļaujaties</string>
+    <string name="quick_try_body">Izveidojiet atgādinājumu pēc divām minūtēm. Bloķējiet tālruni un gaidiet paziņojumu un balsi. Tad izmēģiniet “Atlikt” un “Gatavs”.\n\nJa paziņojums parādās bez balss, mēģiniet “Atskaņot” vai “Atkārtot”. Pārbaudiet atskaņošanas iestatījumus, skaļumu un pievienotās austiņas. “Nokavētie” rāda atgādinājumus, kurus nevarēja piegādāt parasti; nokavētam atgādinājumam var būt jāpieskaras “Atskaņot”.\n\nIzmantojiet palīdzību sākuma ekrānā vai lietotnes ceļvedi iestatījumos, lai jebkurā laikā atvērtu šos soļus.</string>
+    <string name="quick_settings_title">Pielāgojiet iestatījumus sev</string>
+    <string name="quick_review_settings">Pārskatīt iestatījumus</string>
+    <string name="quick_settings_body">Veltiet brīdi iestatījumu pārskatīšanai. Varat paturēt noklusējumus un mainīt tos vēlāk.\n\nAtgādinājumu pārbaude augšā rāda, vai atgādinājumi var atskanēt laikā. Labojiet visu, ko tā atzīmē.\n\nValoda un izskats iestata lietotnes valodu, motīvu un laika formātu.\n\nKad atgādinājums zvana: izvēlieties balsi vai signālu, skaļumu, runas valodu un privāto atskaņošanu, tad atskaņojiet testa atgādinājumu.\n\nAtlikšana un papildu pārbaude iestata atlikšanas ilgumu, papildu pārbaudes un klusuma stundas. Atgādinājuma veidlapa nosaka redzamās ievades, un dublēšana saglabā atgādinājumus un ierakstus.</string>
+</resources>

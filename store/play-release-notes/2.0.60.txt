@@ -1,0 +1,54 @@
+<en-US>
+• New: the app is now also in Latvian (Latviešu), at a user's request. Settings › Language & appearance
+</en-US>
+<ar>
+• جديد: أصبح التطبيق متوفرًا أيضًا باللغة اللاتفية (Latviešu) بناءً على طلب أحد المستخدمين
+</ar>
+<bn-BD>
+• নতুন: একজন ব্যবহারকারীর অনুরোধে অ্যাপটি এখন লাটভিয়ান (Latviešu) ভাষাতেও
+</bn-BD>
+<de-DE>
+• Neu: Die App gibt es jetzt auch auf Lettisch (Latviešu), auf Wunsch eines Nutzers
+</de-DE>
+<el-GR>
+• Νέο: η εφαρμογή είναι πλέον και στα λετονικά (Latviešu), κατόπιν αιτήματος χρήστη
+</el-GR>
+<es-ES>
+• Nuevo: la app ya está también en letón (Latviešu), a petición de un usuario
+</es-ES>
+<fr-FR>
+• Nouveau : l'application est désormais aussi en letton (Latviešu), à la demande d'un utilisateur
+</fr-FR>
+<hi-IN>
+• नया: एक उपयोगकर्ता के अनुरोध पर ऐप अब लातवियाई (Latviešu) में भी
+</hi-IN>
+<id>
+• Baru: aplikasi kini juga tersedia dalam bahasa Latvia (Latviešu), atas permintaan pengguna
+</id>
+<ja-JP>
+• 新機能：ユーザーのご要望により、ラトビア語（Latviešu）に対応しました
+</ja-JP>
+<ml-IN>
+• പുതിയത്: ഒരു ഉപയോക്താവിന്റെ അഭ്യർത്ഥനപ്രകാരം ആപ്പ് ഇപ്പോൾ ലാത്വിയൻ (Latviešu) ഭാഷയിലും
+</ml-IN>
+<pt-BR>
+• Novo: o app agora também está em letão (Latviešu), a pedido de um usuário
+</pt-BR>
+<ru-RU>
+• Новое: по просьбе пользователя приложение теперь доступно и на латышском (Latviešu)
+</ru-RU>
+<ta-IN>
+• புதியது: ஒரு பயனரின் கோரிக்கையின்படி, ஆப் இப்போது லாட்வியன் (Latviešu) மொழியிலும்
+</ta-IN>
+<te-IN>
+• కొత్తది: ఒక వినియోగదారు అభ్యర్థన మేరకు యాప్ ఇప్పుడు లాట్వియన్ (Latviešu) భాషలోనూ
+</te-IN>
+<tr-TR>
+• Yeni: uygulama artık bir kullanıcının isteğiyle Letonca (Latviešu) olarak da kullanılabilir
+</tr-TR>
+<vi>
+• Mới: theo yêu cầu của người dùng, ứng dụng nay có thêm tiếng Latvia (Latviešu)
+</vi>
+<lv>
+• Jaunums: lietotne tagad ir pieejama arī latviešu valodā, pēc lietotāja lūguma. Iestatījumi › Valoda un izskats
+</lv>

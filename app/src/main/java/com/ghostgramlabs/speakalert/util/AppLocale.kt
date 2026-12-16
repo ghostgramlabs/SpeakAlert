@@ -56,6 +56,7 @@ object AppLocale {
         "te" to "తెలుగు",
         "ta" to "தமிழ்",
         "el" to "Ελληνικά",
+        "lv" to "Latviešu",
         "ml" to "മലയാളം"
     )
 

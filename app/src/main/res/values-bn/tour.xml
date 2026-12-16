@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">রেকর্ড করার পর একটি টিপ দেখায় যে %1$s আপনার কণ্ঠ আরও জোরালো ও পরিষ্কার করতে পারে। এক ট্যাপেই চালু হয়।</string>
     <string name="wn_simplehelp_title">সহজ সাহায্য</string>
     <string name="wn_simplehelp_desc">সাহায্য এখন প্রশ্নের একটি ছোট তালিকা। একটি প্রশ্নে ট্যাপ করুন, ছোট উত্তরে দেখাবে সেটিংসে ঠিক কোথায় যেতে হবে।</string>
+    <string name="wn_latvian_title">এখন লাটভিয়ান ভাষায়</string>
+    <string name="wn_latvian_desc">একজন ব্যবহারকারীর অনুরোধে অ্যাপটি এখন লাটভিয়ান (Latviešu) ভাষাতেও আছে। সেটিংস → %1$s থেকে বেছে নিন।</string>
 </resources>

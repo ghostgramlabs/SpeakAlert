@@ -32,4 +32,6 @@
     <string name="wn_voicetip_desc">రికార్డ్ చేసిన తర్వాత, %1$s మీ గొంతును బిగ్గరగా, స్పష్టంగా చేయగలదని ఒక చిట్కా చూపిస్తుంది. ఒక్క నొక్కుతో ఆన్ అవుతుంది.</string>
     <string name="wn_simplehelp_title">సులభమైన సహాయం</string>
     <string name="wn_simplehelp_desc">సహాయం ఇప్పుడు ప్రశ్నల చిన్న జాబితా. ఒకదాన్ని నొక్కితే, సెట్టింగ్‌లలో ఎక్కడికి వెళ్లాలో చెప్పే చిన్న సమాధానం కనిపిస్తుంది.</string>
+    <string name="wn_latvian_title">ఇప్పుడు లాట్వియన్‌లో</string>
+    <string name="wn_latvian_desc">ఒక వినియోగదారు అభ్యర్థన మేరకు యాప్ ఇప్పుడు లాట్వియన్ (Latviešu) భాషలోనూ ఉంది. సెట్టింగ్‌లు → %1$sలో ఎంచుకోండి.</string>
 </resources>
