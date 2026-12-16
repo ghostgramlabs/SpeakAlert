@@ -11,8 +11,8 @@ Output: build/store-screenshots/<Play language>/NN.png (not committed; regenerat
 render finds the heading band (above the first unbroken device edge), repaints it without text,
 draws the translated heading with Microsoft Edge (proper shaping for every script, Windows fonts),
 shrinks it if needed so it never reaches the device, and pastes the band back on the original.
-upload replaces each language's phone screenshots on Play (a dry run unless --commit; English is
-never touched).
+upload replaces each language's phone screenshots on Play (a dry run unless --commit). English is
+skipped unless named with --only en-US; it uploads store/screenshots-play/en-US.
 """
 import argparse
 import html
@@ -167,9 +167,9 @@ def upload(only, commit):
     try:
         for lang_dir in sorted(p for p in OUT.iterdir() if p.is_dir()):
             lang = lang_dir.name
-            if lang == "en-US" or (only and lang not in only):
+            if (lang == "en-US" and not (only and lang in only)) or (only and lang not in only):
                 continue
-            files = sorted(lang_dir.glob("*.png"))
+            files = sorted((SRC if lang == "en-US" else lang_dir).glob("*.png"))
             edits.images().deleteall(packageName=PACKAGE, editId=edit_id, language=lang,
                                      imageType="phoneScreenshots").execute()
             for f in files:
