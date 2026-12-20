@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ghostgramlabs.github.io/SpeakAlert/sitemap.xml
+Sitemap: https://ghostgramlabs.com/SpeakAlert/sitemap.xml

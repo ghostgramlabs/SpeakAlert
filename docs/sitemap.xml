@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ghostgramlabs.github.io/SpeakAlert/</loc>
+    <loc>https://ghostgramlabs.com/SpeakAlert/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ghostgramlabs.github.io/SpeakAlert/faq.html</loc>
+    <loc>https://ghostgramlabs.com/SpeakAlert/faq.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ghostgramlabs.github.io/SpeakAlert/privacy.html</loc>
+    <loc>https://ghostgramlabs.com/SpeakAlert/privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ghostgramlabs.github.io/SpeakAlert/terms.html</loc>
+    <loc>https://ghostgramlabs.com/SpeakAlert/terms.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

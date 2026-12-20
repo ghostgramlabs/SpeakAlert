@@ -3,11 +3,11 @@
 SpeakAlert is an offline-first Android voice reminder app and voice alarm.
 
 ## Primary page
-- https://ghostgramlabs.github.io/SpeakAlert/
+- https://ghostgramlabs.com/SpeakAlert/
 
 ## Additional pages
-- https://ghostgramlabs.github.io/SpeakAlert/faq.html
-- https://ghostgramlabs.github.io/SpeakAlert/privacy.html
+- https://ghostgramlabs.com/SpeakAlert/faq.html
+- https://ghostgramlabs.com/SpeakAlert/privacy.html
 
 ## Install
 - https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert
