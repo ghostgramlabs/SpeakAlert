@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google tag (gtag.js) with Consent Mode: analytics cookies only after the visitor accepts -->
+<!-- Google Analytics: queued here, but gtag.js is loaded by /assets/site.js only after the visitor presses "Sure, count me" -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -16,7 +16,6 @@
   gtag('js', new Date());
   gtag('config', 'G-RXB5Q1WX6X');
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RXB5Q1WX6X"></script>
 <title>SpeakAlert: تذكير صوتي ومنبه | GhostGram Labs</title>
 <meta name="description" content="تذكير صوتي ومنبه ناطق: تذكيرات بصوتك أو بتحويل النص إلى كلام أو بأي ملف صوتي">
 <meta name="author" content="GhostGram Labs">
@@ -51,9 +50,9 @@
 <meta property="og:description" content="تذكير صوتي ومنبه ناطق: تذكيرات بصوتك أو بتحويل النص إلى كلام أو بأي ملف صوتي">
 <meta property="og:image" content="https://ghostgramlabs.com/SpeakAlert/icon-512.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css?v=20261220b">
 <link rel="stylesheet" href="/assets/style.css?v=20261122a">
 <script type="application/ld+json">
 {
@@ -215,6 +214,6 @@ https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert&amp;r
     <div class="footer-bottom">© 2026 GhostGram Labs. Google Play and the Google Play logo are trademarks of Google LLC.</div>
   </div>
 </footer>
-<script src="/assets/site.js?v=20261122a" defer></script>
+<script src="/assets/site.js?v=20261220b" defer></script>
 </body>
 </html>
